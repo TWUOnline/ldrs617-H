@@ -11,7 +11,7 @@ visible: false
 
 [Tedtalk "3 secrets of resilient people" ](https://www.ted.com/talks/lucy_hone_3_secrets_of_resilient_people)
 
-&nbsp;
+
 
 :fa-pencil: After completing the activity above, reflect and include your analysis in this week’s Compendium.
 

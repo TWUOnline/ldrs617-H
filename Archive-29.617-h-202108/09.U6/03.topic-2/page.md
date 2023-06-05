@@ -7,7 +7,7 @@ hide_git_sync_repo_link: false
 
 
 ## The Four Key Levels of Recognition and employee Engagement
-&nbsp;
+
 
 There are four basic areas of good leadership in which leaders need to be strong to lay a strong foundation for enhanced healthcare services. These four areas are:
 

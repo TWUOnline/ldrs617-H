@@ -10,7 +10,7 @@ cache_enable: false
 ## LDRS 617 Course Schedule
 _ _ _
 
-<p>&nbsp;</p>
+
 
 
 ## :fa-calendar-o: Pre-Course Work
@@ -22,7 +22,7 @@ _ _ _
 
 ______
 
-<p>&nbsp;</p>
+
 
 ## :fa-calendar-o: Unit 1
 
@@ -44,7 +44,7 @@ ______
 
 _ _ _
 
-<p>&nbsp;</p>
+
 
 ## :fa-calendar-o: Unit 2
 
@@ -68,7 +68,7 @@ _ _ _
 
 _ _ _
 
-<p>&nbsp;</p>
+
 
 ## :fa-calendar-o: Unit 3
 
@@ -120,7 +120,7 @@ _______
 > > > :fa-pencil: Submit Assignment 1.
 ___
 
-<p>&nbsp;</p>
+
 
 ## :fa-calendar-o: Unit 5
 
@@ -150,7 +150,7 @@ ___
 
 ______
 
-<p>&nbsp;</p>
+
 
 ## :fa-calendar-o: Unit 6
 
@@ -178,7 +178,7 @@ ______
 
 ______
 
-<p>&nbsp;</p>
+
 
 ## :fa-calendar-o: Unit 7
 
@@ -208,7 +208,7 @@ ______
 _ _ _
 
 
-<p>&nbsp;</p>
+
 
 ## :fa-calendar-o: Unit 8
 
@@ -236,7 +236,7 @@ _ _ _
 
 
 
-<p>&nbsp;</p>
+
 
 ## :fa-calendar-o: Unit 9
 
@@ -263,7 +263,7 @@ _ _ _
 
 _________
 
-<p>&nbsp;</p>
+
 
 ## :fa-calendar-o: Unit 10
 

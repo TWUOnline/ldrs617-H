@@ -4,11 +4,11 @@ title: 'assessment details'
 
 # Course Evaluation
 
-|Assignment |Activity |	Value |	Delivery |
+|Assignment |Activity | Value | Delivery |
 |-----------|---------|-------|----------|
-|Assignment 1 | Organization Assessment according to the Eleven Tao Factors |	15% |	Unit 4 |
-|Assignment 2	| Real life reflective paper |	20% |	Unit 7 |
-|Assignment 3	| Process and Analysis Tool design |	25%  |	Unit 10 |
+|Assignment 1 | Organization Assessment according to the Eleven Tao Factors | 15% | Unit 4 |
+|Assignment 2 | Real life reflective paper | 20% | Unit 7 |
+|Assignment 3 | Process and Analysis Tool design | 25%  | Unit 10 |
 
 # Compendium Delivery
 

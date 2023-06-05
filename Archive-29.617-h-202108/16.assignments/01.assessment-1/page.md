@@ -9,7 +9,7 @@ hide_git_sync_repo_link: false
 ## Assignment 1: Organization Assessment according to the Eleven Tao Factors
 _(Go to the bottom for the link to assignment submission)_
 
-&nbsp;
+
 
 ### Objective:
 This assignment will draw on Ajit Rao's research (book). You are to assess your organization according to the Eleven Tao Factors (drivers) & 87 questions on Appendix C (p. 241-248). For your convenience, you can find the file in the bottom of this page to download.
@@ -20,7 +20,7 @@ Begin by briefly describing your organization as one would do on a website page 
 
 Use Appendix C (pp. 241-248) to create a framework for the assessment of your organization. Use these three main sections and sub-headings.
 
-&nbsp;
+
 
 ### Part A: Task Factors (Yin)
 1. Job satisfaction
@@ -46,11 +46,11 @@ Use Appendix C (pp. 241-248) to create a framework for the assessment of your or
 
 4. Lastly, what two things can you implement immediately to improve employee engagement and thereby organizational performance?
 
-&nbsp;
+
 
 ---
 
-&nbsp;
+
 
 ## Grading Criteria
 

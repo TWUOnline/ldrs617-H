@@ -8,7 +8,7 @@ hide_git_sync_repo_link: false
 # The REAL framework
 _Source: [Center for Creative Leadership](https://www.ccl.org/articles/leading-effectively-articles/5-powerful-ways-to-take-real-action-on-dei-diversity-equity-inclusion/).-Para 1._
 
-&nbsp;
+
 
 **1. Reveal relevant opportunities** (paras. 4-6).
 The first step is about discovery — not setting an agenda or duplicating diversity initiatives that seemed effective in other organizations. It involves gaining awareness of the types of diversity within and across groups, and the context in which diversity, equity, and inclusion play out for individuals, teams, and the organization as a whole.

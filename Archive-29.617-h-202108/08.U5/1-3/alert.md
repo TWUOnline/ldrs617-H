@@ -9,7 +9,7 @@ visible: false
 
 Source: Hutama, J.A.N., Sagala, E.J. (2019). Influence of employee engagement and organizational culture towards employee performance. Journal of Manajemen Bisnis, 9(2), [https://doi.org/10.22219/jmb.v9i2.7939](https://doi.org/10.22219/jmb.v9i2.7939).
 
-&nbsp;
+
 
 ### After completing the activity above, consider the following questions:
 

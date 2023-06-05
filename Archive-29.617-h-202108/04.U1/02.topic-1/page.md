@@ -6,7 +6,7 @@ hide_git_sync_repo_link: false
 ---
 
 ##  Introduction to Employee Engagement
-&nbsp;
+
 
 Creating a great workplace that can motivate employees who know how to do their best for the organization/company and serve customers right is one of the most important tasks for any organization/company dedicated to Transformational Servant Leadership practices.
 

@@ -10,7 +10,7 @@ visible: false
 
 Source: LaGree, D., Houston, B., Duffy, M., Shin, H. (2021). The effect of respect: Respectful communication at work drives resiliency, engagement, and job satisfaction among early career employees. International Journal of Business Communication, 1(21), [https://journals.sagepub.com/doi/10.1177/23294884211016529](https://journals.sagepub.com/doi/10.1177/23294884211016529).
 
-&nbsp;
+
 
 ### After completing the activity above, consider the following questions:
 

@@ -8,13 +8,13 @@ hide_git_sync_repo_link: false
 
 # Unit 3: Employee Loyalty and Managerial Grid
 
-![alttext](617U3Overview.jpg "Several people sitting or working around a wooden table")
+![](617U3Overview.jpg "Several people sitting or working around a wooden table")
 Photo by fauxels from Pexels
 
 
-<p>&nbsp;</p>
 
-## Overview
+
+## Overview {-}
 Congratulations on completing Unit 2. This unit will be focused on management style and its impact on employee engagement and stewardship.
 
 The main challenge for any organization is how to effectively measure employee loyalty. What cannot be measured cannot effectively be addressed and maintained in the health/business industries. As such, there have been many measurements and assessment tools created over the years, for example, UWES (Utrecht Work Engagement Scale, 2010); ISA (2012), MBI (Maslach Burnout Inventory, 2001). We mentioned some of the measurement tools in Unit 2. In Unit 3, we will focus on the concepts of employee loyalty and the benefit of using Task and People factors related to Tao’s model (2006) of employee loyalty in the workplace.
@@ -27,9 +27,9 @@ This unit is divided into the following topics:
 
 
 
-<p>&nbsp;</p>
 
-## Learning Outcomes
+
+### Learning Outcomes {-}
 
 When you have completed this unit, you should be able to:
 - Examine the effectiveness and shortcomings of an organization and its current engagement and stewardship practice.
@@ -40,7 +40,7 @@ When you have completed this unit, you should be able to:
 
 
 
-<p>&nbsp;</p>
 
-## Resources
+
+### Resources {-}
 Online resources will be provided throughout this unit.

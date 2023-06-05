@@ -7,14 +7,14 @@ hide_git_sync_repo_link: false
 
 # Unit 4: Employee Loyalty + Leadership
 
-![alttext](617U4Overview.jpg "Taking notes are two women and a man in the center")
+![](617U4Overview.jpg "Taking notes are two women and a man in the center")
 Photo by Yan Krukov from Pexels
 
 
-&nbsp;
 
 
-## Overview
+
+## Overview {-}
 Congratulations on completing Unit 3. In unit 4, you will learn that employee loyalty and engagement are based on three primary levers. Organization Leadership (CEO), Human Resources (HR) Department, and Supervisory Leadership Team (MBS). A different approach is taken when it comes to assessing performance by HR. Employee engagement and performance are measured for effectiveness and efficiency depending on how HR defines performance in the organization. Peters' textbook (2019, pp. 207-214) suggests that HR in organizations must understand both the role of individuals and the collective construct of employee engagement before evaluating performance outcomes.
 
 
@@ -26,9 +26,9 @@ This unit is divided into the following topics:
 
 
 
-<p>&nbsp;</p>
 
-## Learning Outcomes
+
+### Learning Outcomes {-}
 
 When you have completed this unit, you should be able to:
 
@@ -42,7 +42,7 @@ Assess the role of the leadership team, the Human Resources Department, and imme
 
 
 
-<p>&nbsp;</p>
 
-## Resources
+
+### Resources {-}
 Online resources will be provided throughout this unit.

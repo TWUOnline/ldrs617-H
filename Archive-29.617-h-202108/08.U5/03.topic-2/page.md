@@ -7,11 +7,11 @@ hide_git_sync_repo_link: false
 
 
 ## The RESPECT model for leadership
-&nbsp;
+
 
 !!! Dr. Marciano (2010) states, Great leaders create compelling visions and inspire others to give high levels of discretionary effort to support that vision. Powerful leaders are powerful because they invoke strong followership. The single most important factor in a leader’s ability to engage others is the extent to  he/she treats followers with RESPECT. Followers who do not feel respected will rarely give more than the minimum necessary effort to meet expectations and collect their paycheck. No leader ever accomplished great things without the support of loyal and dedicated followers – and you only get such support when you treat others with RESPECT!
 
-&nbsp;
+
 
 For the leader the seven drivers of respect look as follows:
 
@@ -25,7 +25,7 @@ For the leader the seven drivers of respect look as follows:
 
   - Frequently gives “pats on the back” for a job well done.
 
-&nbsp;
+
 
  **Empowerment:** Provides others with the tools, training, resources, opportunities, and information to be successful
  Provides information and direction to help others be successful.
@@ -36,7 +36,7 @@ For the leader the seven drivers of respect look as follows:
 
   - Makes sure others have the tools, resources, and skills to succeed.
 
-&nbsp;
+
 
 **Supportive Feedback:** Delivers regular, constructive performance feedback in a positive and supportive manner
 
@@ -48,7 +48,7 @@ For the leader the seven drivers of respect look as follows:
 
  - Delivers corrective feedback in a constructive, helpful and positive manner.
 
-&nbsp;
+
 
 **Partnering:** Fosters collaborative working relationships at the individual, team and organizational level
 
@@ -60,7 +60,7 @@ For the leader the seven drivers of respect look as follows:
 
   - Negotiates and compromises with others.
 
-&nbsp;
+
 
 **Expectations:** Sets clear expectations and holds people accountable
 
@@ -72,7 +72,7 @@ For the leader the seven drivers of respect look as follows:
 
   - Clearly communicates goals and objectives.
 
-&nbsp;
+
 
 **Consideration:** Shows thoughtfulness and consideration toward others
 
@@ -84,7 +84,7 @@ For the leader the seven drivers of respect look as follows:
 
   - Follows-up with others in a timely manner.
 
-&nbsp;
+
 
 **Trust:** Demonstrates and engenders trust in others.
 
@@ -96,7 +96,7 @@ For the leader the seven drivers of respect look as follows:
 
   - Keeps promises and commitments.
 
-&nbsp;
+
 
 Overall, the leader demonstrates and practices respect for others by:
 

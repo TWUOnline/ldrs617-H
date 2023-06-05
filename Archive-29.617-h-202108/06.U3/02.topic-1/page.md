@@ -7,7 +7,7 @@ hide_git_sync_repo_link: false
 
 
 ## Tao of Loyalty Concepts and Employee Loyalty
-&nbsp;
+
 
 As per the perspective of positive psychology, employee engagement can be measured through ways that enable employees to bring more positive psychological resources to work, such as several forms of collective meaning-making communication, managerial communication, collegial communication, and the ability to find benefits; in other words, rather than measuring individual engagement as an asset to be built up and then utilized.
 
@@ -15,7 +15,7 @@ Using a management grid, Rao (2006) measures how tasks and people are prioritize
 
 The top-down or bottom-up approaches are associated with the archaic and ineffective "hierarchical" model of leadership. The point remains that an open, transparent, and receptive culture is fundamental to the creation and maintenance of high employee loyalty.
 
-&nbsp;
+
 
 ### The Task Bucket and the Hard Factors
 
@@ -25,7 +25,7 @@ In the Tao of Loyalty book, Rao (2006) points out the five “hard or tangible�
 
 In keeping with Rao’s Tao of Loyalty concept, the hard task factors are the Yang of Employee Loyalty. To have high-task orientation in an organization is necessary, but it is not enough to build high levels of loyalty. The organization must also be balanced with the soft people factors or the Ying of Employee Loyalty.
 
-&nbsp;
+
 
 ###The People  Bucket and the Soft Factors
 In the People bucket are all the "soft" or "intangible" elements, which are more difficult to measure and manage. An organization that manages "soft" factors well creates a positive and nurturing work environment for its employees. In addition, these factors allow an employee to be nurtured and developed so that they will be productive in the future.

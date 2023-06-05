@@ -10,7 +10,7 @@ visible: false
 Source: Mirvis, P. (2017). [Stewardship and human resource management: Achieving sustainable
 effectiveness - From me to we to all of us. In Corporate Stewardship (pp.134-155). PA: Routledge publisher.](https://www.taylorfrancis.com/chapters/edit/10.4324/9781351285407-8/stewardship-human-resource-management-philip-mirvis).
 
-&nbsp;
+
 
 #### After completing the activity above, consider the following questions:
 

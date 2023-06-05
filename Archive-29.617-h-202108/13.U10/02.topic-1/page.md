@@ -6,7 +6,7 @@ hide_git_sync_repo_link: false
 ---
 
 # Workplace of the Future
-&nbsp;
+
 
 The COVID-19 pandemic disrupted labor markets globally during 2020 (McKinsey Global Institute, 2021). The following are trends indicated in the report on the workplace of the future to create a better work experience.
 

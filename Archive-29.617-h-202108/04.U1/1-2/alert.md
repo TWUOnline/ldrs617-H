@@ -10,7 +10,7 @@ visible: false
 ![](Activity1-2.jpg)
 Photo by Andrea Piacquadio from Pexels
 
-<p>&nbsp;</p>
+
 
 :fa-pencil: Next, respond to the following questions.
 [h5p id="287"]

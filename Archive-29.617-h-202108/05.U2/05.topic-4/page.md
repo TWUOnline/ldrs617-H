@@ -6,7 +6,7 @@ hide_git_sync_repo_link: false
 ---
 
 ## The Eleven Tao Factors
-&nbsp;
+
 
 Rao (2006) proposes that eleven key factors should be managed in order to establish and maintain a high percentage of loyal employees. Rao introduces a simple quiz to get a quick sense of an employee’s loyalty level.
 
@@ -30,5 +30,5 @@ Rao believes that **Employee Engagement and Employee Emotional Loyalty** are two
 
 In the case of emotional loyalty, the question is asked from the perspective of, what should I do to create a highly positive and nurturing environment for the employee, so that they will give everything they have to the organization? Creating and nurturing Employee Emotional Loyalty is in keeping with the values and practices of Transformational Servant Leadership (TSL). An organization's employees carry out its mission and vision every day. They are instrumental to the organization's success.
 
-&nbsp;
+
 :fa-bookmark: _If you are interested in the knowledge/understanding of TSL values and practices, you can consult materials from LDRS 500 and MA in Lead Resources on Moodle._

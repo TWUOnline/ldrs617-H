@@ -6,7 +6,7 @@ hide_git_sync_repo_link: false
 ---
 
 ## The 5th P of marketing
-&nbsp;
+
 
 As the world changes and businesses develop, there have been significant changes in the market and business / healthcare operations in recent years. A notable change is the structure and environment of organizations. As a result, the boundaries of the industry have been redrawn, which has not resulted in a clear definition for some industries.
 
@@ -28,7 +28,7 @@ As a result, businesses and organizations are forced to be more creative and inn
 - Promotion
 - Price
 
-&nbsp;
+
 
 ### So... What is the fifth "P"?
 

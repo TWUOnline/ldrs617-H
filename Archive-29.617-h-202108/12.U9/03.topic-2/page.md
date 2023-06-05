@@ -7,7 +7,7 @@ hide_git_sync_repo_link: false
 
 # The Benefit of Diversity, Equity, Inclusion and Employee Engagement
 
-&nbsp;
+
 
 ## Diversity, Equity, and Inclusion Analytics: Business Benefits
 
@@ -33,7 +33,7 @@ Simply put, diversity begets diversity. With equitable HR programs and diverse t
 
 Last on the list, but the key to sustainability, well-being, employment opportunities, and community investment, diverse companies deliver positive economic impact in the form of wages to underrepresented groups and taxes to all levels of government.
 
-&nbsp;
+
 
 ### Areas Could be Improved at an Organization
 - Employee creativity;
@@ -45,7 +45,7 @@ Last on the list, but the key to sustainability, well-being, employment opportun
 - productivity, and
 recruitment.
 
-&nbsp;
+
 
 ### Areas Could be Reduced at Your Organization
 - Employee absenteeism;

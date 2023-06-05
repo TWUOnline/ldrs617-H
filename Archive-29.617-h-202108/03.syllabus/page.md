@@ -5,9 +5,9 @@ show_sidebar: false
 hide_git_sync_repo_link: false
 ---
 
-![alttext](TWU_logo.jpg "TWU Logo")
+![](TWU_logo.jpg "TWU Logo")
 
-<p>&nbsp;</p>  
+  
 _____________
 
 
@@ -38,7 +38,7 @@ The modules of this course will guide the student to critically analyze and eval
 - Creating a Culture of Recognition;
 - Managing Recognition.
 
-&nbsp;
+
 
 ### Course Navigation
 
@@ -56,7 +56,7 @@ If you have any questions, do not hesitate to ask. We are here to help and be yo
 !! The syllabus includes key information about the course schedule, assignments, and policies. Please read the full course syllabus found at the bottom of this page.
 
 
-&nbsp;
+
 
 ### Course Learning Outcomes
 
@@ -70,7 +70,7 @@ This course will enhance leadership skills and facilitate learning whereby a stu
 7. Develop critical thinking skills and best practices application in relation to employee engagement and stewardship from the operational leader’s point of view.
 
 
-&nbsp;
+
 
 ### Texts and Reading Resources
 **Required**
@@ -94,7 +94,7 @@ recognition to engage their people, retain talent, and accelerate
 
 *Note:* Additional materials/articles may be assigned regularly to enhance in-depth learning for the course.
 
-&nbsp;
+
 
 ### Academic Integrity and Avoiding Plagiarism at TWU
 
@@ -104,7 +104,7 @@ As scholars pursuing higher education, academic integrity is a core value of the
 
 [button url="https://www.twu.ca/student-handbook/university-policies/academic-misconduct/procedures-dealing-acts-academic-0" target="_blank" label="Academic Dishonesty Policy" type="danger" classes="external-link"]_
 
-&nbsp;
+
 
 ### Late Assignments Policy
 
@@ -113,13 +113,13 @@ Assignments should be submitted on the due date in order to receive full credit.
 1. For each day or part thereof late, the instructor will reduce the assigned grade by one- third of a letter; e.g., “A” to “A-,” “B+” to “B.”
 2. Requests for extensions **must be communicated in advance** of the due date. Special circumstances may warrant additional consideration.
 
-&nbsp;
+
 
 ### Writing Centre Sessions
 
 Please note that you may be required to use the support of our writing center coaches for this course. Plan to book your appointments well in advance, so that the coaches have time to work with you on each of your assignments. The Writing Centre is available to assist all students with their academic writing assignments in any subject at any stage of the writing process. This is a free service. Online Writing Sessions are available, for more information visit [www.create.twu.ca/learningcommons](http://www.create.twu.ca/learningcommons) or contact [writingcentre@twu.ca](mailto:writingcentre@twu.ca)
 
-&nbsp;
+
 
 ### Program Grade Submission Policy
 
@@ -127,7 +127,7 @@ ALL course work must be submitted for final grading within 14 days following the
 
 ! :fa-bell:*Note:* **WC** = For students required to attend the Writing Centre.
 
-&nbsp;
+
 
 ### Online Learning Orientation
 

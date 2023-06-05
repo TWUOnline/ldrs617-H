@@ -8,7 +8,7 @@ hide_git_sync_repo_link: false
 # How to Implement Diversity and Inclusion at Work?
 
 
-&nbsp;
+
 
 In order to promote IED at work, employers have used a wide variety of strategies and initiatives. Initially, the motivation may be the obligation to do so, but when organizations are determined to do so to create diverse, equitable and inclusive environments, they gain enormous benefits that are reflected in the environment, development and performance of their departments.
 

@@ -6,7 +6,7 @@ hide_git_sync_repo_link: false
 ---
 
 ## Full Spectrum Leadership
-&nbsp;
+
 
 A company's leadership plays a critical role in creating an environment where employees can perform well. Good leadership provides opportunities for positive engagement experiences in three facets: intellectual, social, and affective (ISA) engagement.
 

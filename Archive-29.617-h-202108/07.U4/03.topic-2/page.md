@@ -6,11 +6,11 @@ hide_git_sync_repo_link: false
 ---
 
 ## MBS Leadership Team
-&nbsp;
+
 
 In an organization, MBS represents managers, bosses, and supervisors. From the very top, the Chief Executive Officer (CEO). It is the CEO and team's responsibility to build the company's vision and mission.
 
-&nbsp;
+
 
 The company's purpose and direction (roadmap) are established in three ways:
 
@@ -20,13 +20,13 @@ The company's purpose and direction (roadmap) are established in three ways:
 - Teamwork & Relationships going the same direction for the a common cause;
 - Constancy in how it manages both external and internal change.
 
-&nbsp;
+
 
 2. Identify and manage the core values of the organization. The values determine the way Business/Industry is conducted within the organization on a day-to-day basis, both internally and externally. They guide the practices that ensure the eleven factors are practiced and maintained. They ensure that all processes and policies are aligned with the values of the organization. These values can be placed into two categories:
 - **Organic Values:** which are the principles and or philosophies that guide the way in which the organization’s purpose will be met. These values never change.
 - **Operating Values** which define the way the organization will operate in the current business environment. These values can change when necessary.
 
-&nbsp;
+
 
 3.   Serve as Inspiring Role Models. Essentially the leadership practices what they preach, and live out in themselves what they expect of their organization and employees. They set the example for the team to follow. The ultimate goal of the MBS is to ensure that every person is giving their best in their job and to the organization. They do this in a number of ways, the following are some of them:
 

@@ -9,12 +9,12 @@ hide_git_sync_repo_link: false
 # Unit 9: Diversity and Inclusion in the Workplace
 
 
-![alttext](mhU9overview.jpg "People embracing from the side")
+![](mhU9overview.jpg "People embracing from the side")
 _Photo by fauxels from Pexels_
 
-<p>&nbsp;</p>
 
-## Overview
+
+## Overview {-}
 This is LDRS 617 unit 9! During COVID-19, diversity and inclusion (DI) in the workplace was a very popular topic.  In some cases, Diversity, Equity, and Inclusion (DEI) is used to cover the topic. Proverbs 2:9-10 says, "Then you will understand righteousness, justice, and equity, and every good way; for wisdom will enter your heart, and knowledge will please your soul.". Equal opportunity issues are important for individuals, teams, and organizations. The definition and benefits of DEI will be discussed during this Unit, along with how to implement DEI at work.  Let’s get started.    
 
 
@@ -26,9 +26,9 @@ This unit is divided into the following topics:
 
 
 
-<p>&nbsp;</p>
 
-## Learning Outcomes
+
+### Learning Outcomes {-}
 
 When you have completed this unit, you should be able to:
 
@@ -42,7 +42,7 @@ When you have completed this unit, you should be able to:
 
 
 
-<p>&nbsp;</p>
 
-## Resources
+
+### Resources {-}
 Online resources will be provided throughout this unit.

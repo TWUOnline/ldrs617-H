@@ -15,11 +15,11 @@ A compendium is a short but detailed collection of information. You are required
 
 You will find a submission button or dropbox to deliver your file in each corresponding unit.
 
-  &nbsp;
+  
 
 ----
 
-  &nbsp;
+  
 
 
 ### Grading Criteria

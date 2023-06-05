@@ -10,7 +10,7 @@ visible: false
 
 [Tedtalk "The puzzle of motivation" ](http://www.ted.com/talks/dan_pink_on_motivation.html )
 
-&nbsp;
+
 
 :fa-pencil: After completing the activity above, reflect and include your analysis in this week’s Compendium.
 

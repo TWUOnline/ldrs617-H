@@ -7,7 +7,7 @@ hide_git_sync_repo_link: false
 
 
 ## The RESPECT Model for Individual Employees
-&nbsp;
+
 
 In his book, “Carrots and Sticks Don’t Work”, Dr. Paul Marciano (2010) introduces the reader to his RESPECT Model. Marciano describes The RESPECT Model as an actionable philosophy supported by more than a century of research on employee motivation and performance. It is not a program, but an approach to leadership and corporate governance that appeals to and affects employees’ beliefs, values, and sense of worth.
 
@@ -24,7 +24,7 @@ Employees are proud to say, “I work for this company.”
 
 - Feel respected by the organization, supervisor and fellow team members.
 
-&nbsp;
+
 
 ### Critical Drivers
 

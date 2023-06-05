@@ -15,7 +15,7 @@ Today, it is challenging to find an organization that does not discuss Diversity
 
 Equity, inclusion, and diversity are more than just buzzwords or corporate values to aspire to, or a means to heightened business results. Most companies view DEI as one of their key cultural pillars. Many people believe that this is a human rights conversation. And in LDRS 617, we believe Diversity, Equity and Inclusion should be a focus because it is the right thing to do.
 
-&nbsp;
+
 
 ## What is diversity?
 
@@ -26,7 +26,7 @@ This data is sometimes found in your core systems, like your HR or your learning
 
 **How to measure diversity in your organization?** To be informative and actionable, this information has to come together into one, unified data set, which is very complex to do. Once one has access to the data, and it is being constantly fed and updated, one can develop a better understanding of how you are delivering on your diversity, equity, and inclusion goals.  
 
-&nbsp;
+
 
 ## What is equity?
 
@@ -35,7 +35,7 @@ This can be characterized by inequities or gaps in pay, promotions, opportunitie
 
 Equity involves looking at all processes in your business - from hiring, firing, promotions, task assignment, team creation, recognition to other less obvious aspects like how meetings are run and how groups interact. It looks at these processes for bias or inequity - either conscious or unconscious.
 
-&nbsp;
+
 
 ##What is inclusion?
 
@@ -45,7 +45,7 @@ While diversity is about differences, inclusion is about embracing those differe
 
 While diversity tends to be objectively assessed (how many, where), inclusion is more qualitative. Based on personal experience. Inclusion is about the lived experience of people and groups within your organization. It involves asking questions and observing people and processes with a critical lens. It’s about experience, perceptions, and feelings, and it’s necessary to create the right environment.
 
-&nbsp;
+
 
 ##Why diversity, equity, and inclusion are important for organizations?
 When diversity, equity, and inclusion are combined it creates a workforce with a sense of belonging. Belonging is the human emotional need to be an accepted member of a group. Belonging is part of our inherent desire to be part of something greater than ourselves.

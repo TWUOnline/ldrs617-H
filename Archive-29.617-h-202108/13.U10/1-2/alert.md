@@ -7,7 +7,7 @@ visible: false
 
 :fa-bullseye: To begin this learning activity, make sure you have done the reading of the assigned Report for this Unit.
 
-&nbsp;
+
 
 :fa-pencil: Assume that you are the leader of your organization and respond to the following questions. Please include your answers in your LDRS 617 final assignment (Assignment 3) due this week/Unit.
 

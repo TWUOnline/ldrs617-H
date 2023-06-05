@@ -10,12 +10,12 @@ hide_git_sync_repo_link: false
 
 
 
-![alttext](hU10overview.jpg "Woman smiling with her hands on laptop keyboard")
+![](hU10overview.jpg "Woman smiling with her hands on laptop keyboard")
 _Photo by Jopwell from Pexels_
 
-<p>&nbsp;</p>
 
-## Overview
+
+## Overview {-}
 Welcome back to the final unit of the LDRS 617 course. In this unit we will also learn about the workplace of the future.  COVID-19 has changed the workplace ever since it began.  Workplaces have changed since then, and we need to incorporate future workplace concepts into our practice of employee engagement and stewardship at work.  Let’s get started.    
 
 This unit is divided into the following topics:
@@ -25,9 +25,9 @@ This unit is divided into the following topics:
 
 
 
-<p>&nbsp;</p>
 
-## Learning Outcomes
+
+### Learning Outcomes {-}
 
 When you have completed this unit, you should be able to:
 
@@ -42,7 +42,7 @@ When you have completed this unit, you should be able to:
 
 
 
-<p>&nbsp;</p>
 
-## Resources
+
+### Resources {-}
 Online resources will be provided throughout this unit.

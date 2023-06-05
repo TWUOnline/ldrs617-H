@@ -9,12 +9,12 @@ hide_git_sync_repo_link: false
 # Unit 6: Employee Recognition
 
 
-![alttext](u6overviewh.jpg "Young people in an office apparently celebrating")
+![](u6overviewh.jpg "Young people in an office apparently celebrating")
 _Photo by Mikhail Nilov from Pexels_
 
-<p>&nbsp;</p>
 
-## Overview
+
+## Overview {-}
 To improve employee engagement at work, we learned the RESPECT model in our last unit.  Additionally, we discussed the role and function of stewardship in employee engagement. During this unit, we will discuss employee recognition and appreciation, and how we can use employee recognition and appreciation to further boost employee engagement. Furthermore, Units 6-10 are specifically designed for students in the healthcare stream of the MA Lead program.  Let's begin.   
 
 
@@ -24,9 +24,9 @@ This unit is divided into the following topics and a Case Study Analysis & Prese
 
 
 
-<p>&nbsp;</p>
 
-## Learning Outcomes
+
+### Learning Outcomes {-}
 
 When you have completed this unit, you should be able to:
 
@@ -39,7 +39,7 @@ When you have completed this unit, you should be able to:
 
 
 
-<p>&nbsp;</p>
 
-## Resources
+
+### Resources {-}
 Online resources will be provided throughout this unit.

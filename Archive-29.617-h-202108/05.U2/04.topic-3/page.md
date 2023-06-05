@@ -7,7 +7,7 @@ hide_git_sync_repo_link: false
 
 ## Loyalty Segmentation
 _Source: (Reading – Rao, 2006, p. 63) also read (Peters, 2019, pp. 33-35)_
-&nbsp;
+
 
 Emotional loyalty and the resulting behavior are a very powerful influence on an organization/business as well as an indicator of its health and its future potential. Consequently, an organization/business should be able to know what those indicators are and be able to measure employee loyalty.
 

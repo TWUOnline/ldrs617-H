@@ -6,7 +6,7 @@ hide_git_sync_repo_link: false
 ---
 
 ## Mindfulness-based Interventions for Better Employee Engagement & Stewardship
-&nbsp;
+
 
 
 In Mexico (2020), a National Mental Health Strategy was implemented to identify and find out the mental health repercussions of the COVID-19 pandemic. One of the treatment strategies was to provide compassion fatigue clinics.

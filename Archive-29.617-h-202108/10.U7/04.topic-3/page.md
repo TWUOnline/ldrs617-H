@@ -7,7 +7,7 @@ hide_git_sync_repo_link: false
 
 
 ## Mindfulness-based Interventions for Better Employee Engagement & Stewardship
-&nbsp;
+
 
 Please use burnout and work engagement two concepts to review the article in the following Learning Activity.  
 

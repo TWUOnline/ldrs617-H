@@ -6,8 +6,8 @@ show_sidebar: true
 hide_git_sync_repo_link: false
 ---
 
-## Assignment 2: 	Real life reflective paper
-&nbsp;
+## Assignment 2:  Real life reflective paper
+
 
 ### Instructions:
 Write about a situation (preferably real life) where you have experienced or are experiencing an employee or colleague who is “under-performing”. I suggest the following points to outline your paper, which should be 6-8 pages (double spaced).
@@ -29,9 +29,9 @@ b.  work situation: job title.
     b. As a servant leader and steward of the organization, discuss the situation in terms of potential discipline or termination of employment.
     c. How do your faith (or foundational core values) and servant leadership principles influence the action you would/will take with this employee?
 
-&nbsp;
+
 -----
-&nbsp;
+
 
 ## Grading Criteria
 

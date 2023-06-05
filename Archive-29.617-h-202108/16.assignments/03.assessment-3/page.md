@@ -10,7 +10,7 @@ hide_git_sync_repo_link: false
 
 Based on the content studied in this course, design a Process and Analysis Tool for “Employee Engagement and Stewardship” in an organization. You may choose to develop the proposal based on your present organization or for a previous organization you were involved with.
 
-&nbsp;
+
 
 **This tool should address three key areas:**
 1. Introduction ~ for new employees of the purpose, goals, and expectations of employee engagement in the organization.
@@ -18,7 +18,7 @@ Based on the content studied in this course, design a Process and Analysis Tool 
 3. Policy & Practices ~ for addressing any identified concerns and the ongoing development of Employee Engagement for long-term sustainability.
 The primary purpose of this assignment is for this to become a "working paper" for you to further develop and utilize within your organization and leadership practices.
 
-&nbsp;
+
 
 Your proposed "Process & Analysis Tool" should take into consideration all the key themes/focuses we have discussed throughout this course and should include the following info in your final assignment:
 
@@ -45,15 +45,15 @@ This would be the same information you would give to your new employee. (You may
 
 **Submission format:** The paper should be 10-12 pages, not including your references and appendix material.
 
-&nbsp;
+
 
 !!! The overall purpose of this final Assignment is to help you build a tool that can help you to intentionally apply what you have learned in this course towards becoming more effective in your leadership influence within your organization. This may be at a corporate level as you introduce this as a proposed company policy, or on a personal level as you apply it to your approach to employee engagement within your team.
 
-&nbsp;
+
 
 -----
 
-&nbsp;
+
 
 ## Grading Criteria
 

@@ -7,7 +7,7 @@ hide_git_sync_repo_link: false
 
 
 ## The Carrot Principle
-&nbsp;
+
 
 Most organizations strive to employ business leaders who set clear goals, communicate openly, treat people fairly, hold them accountable, and build trust. The most successful leaders also provide employees with frequent and effective recognition.
 Unfortunately, surveys show that something critical is often missing from the equation. A number of surveys conducted among millions of workers indicate that “feeling appreciated” is of great importance to them. In fact, it is ranked #1, #2, or #3, together with “doing work that has value” and “working for an employer that I respect.”

@@ -6,14 +6,14 @@ hide_git_sync_repo_link: false
 ---
 
 ## Framework for Crisis Intervention Management at Work
-&nbsp;
+
 
 ### Definition and Types of Crises
 !!! A "crisis" involves a disruption of an individual's/organization’s normal or stable state. More specifically, a crisis occurs when a person/organization faces an obstacle to important life goals that is, for a time, insurmountable through the utilization of his customary methods of problem-solving. Source: [catholiccharitiesla.org](http://catholiccharitiesla.org/wp-content/uploads/Crisis-Intervention-An-Overview-MH-11-06.pdf)
 
 Crises are usually categorized as being either situational or maturational. Situational crises involve an unexpected event (such as COVID-19) that is usually beyond the individual's/organization’s control. Examples of situational crises include natural disasters, loss of a job, assault, and the sudden death of a loved one. Maturational crises occur when a person is unable to cope with the natural process of development. Maturational crises usually occur at times of transition, such as when the first child is born, when a child reaches adolescence, and when the head-of-the-household retires.
 
-&nbsp;
+
 
 ### Stages of Crises
 
@@ -25,7 +25,7 @@ A crisis situation involves a sequence of events that leads individuals from equ
 4. Active Crisis State: The active crisis state is characterized by disequilibrium and normally involves the following: physical and psychological agitation (e.g., disturbed appetite and/or sleep, impaired concentration and problem-solving ability, anxiety, or depression), preoccupation with the events that led to the crisis, and, finally, a gradual return to a state of equilibrium. The individual ordinarily recognizes during the active crisis stage that his/her usual coping mechanisms are inadequate and, thus, is usually highly motivated to seek and accept outside help.
 5.  Reintegration: Successful reintegration (restoration of equilibrium) is dependent on many factors including the individual's ability to objectively evaluate the crisis situation and to develop and utilize effective coping strategies.
 
-&nbsp;
+
 
 ### Crisis Management in Healthcare and Employee Engagement – Adapting to COVID-19
 

@@ -6,7 +6,7 @@ hide_git_sync_repo_link: false
 ---
 
 ## The Tao of Loyalty
-&nbsp;
+
 
 An organization's key challenge is measuring, developing, and managing its employees' loyalty. "Employee loyalty" is composed of two key elements: Emotional and Behavioral. Often, it begins with a cognition of the organization's vision and mission.
 
@@ -18,7 +18,7 @@ This is where Rao introduces his concept of the Tao of Loyalty. The Tao is a sch
 
 !!! “Those employees who feel emotional contentment in the workplace, feeling of doing one’s personal best to address the organization’s concerns as one’s own, a feeling of pride that the organization brings out the best in them as individuals as well as professionals, and are also willing to stay in the organization for longer periods of time” (Rao, 2006, p. 39)
 
-&nbsp;
+
 
 ### Emotional Loyalty Behavior
 

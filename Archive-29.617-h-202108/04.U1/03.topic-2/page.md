@@ -6,7 +6,7 @@ hide_git_sync_repo_link: false
 ---
 
 ## Engagement and Employee Loyalty: a preamble
-&nbsp;
+
 
 As an organization grows, it is critical to measure how committed employees are to the company and how well they collaborate. The best way to determine if employees are engaged in their jobs is to check employee engagement and see whether your team-building activities and human resources practices are contributing to positive business results or if they need to be changed. According to Gallup research, only 15% of workers are engaged in their jobs. In other words, engaged employees are hard to find.
 
@@ -52,7 +52,7 @@ the high standards people set for themselves in terms of their conduct at work, 
 
 We will continue to explore employee engagement in the units that follow and how Stewardship practices can create loyalty within any organization.
 
-&nbsp;
+
 
 ## Employee Loyalty
 

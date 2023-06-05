@@ -6,9 +6,9 @@ hide_git_sync_repo_link: false
 ---
 
 ## Managerial Grid: The task and People Factors
-&nbsp;
 
-![alttext](U3_T2.jpg)
+
+![](U3_T2.jpg)
 Source: Peters, J. (2019). Employee Engagement: Creating High Positive Energy at Work. (p.5)
 
 As Peters points out in the figure above, Tao's employee loyalty model is highly connected to customer experience in organizations. The concepts will be connected to the Managerial Grid developed by Blake and Mouton.
@@ -18,7 +18,7 @@ Concern for people, in this context, means how committed an individual is to goa
 
 This figure illustrates the five leadership styles identified by the managerial grid based on two behavioral dimensions:
 
-![alttext](U3_T2_2.jpg)
+![](U3_T2_2.jpg)
 
 In the figure, there are 81 possible categories where the leader’s style may fall.
 
