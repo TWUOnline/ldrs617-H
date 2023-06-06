@@ -4,7 +4,7 @@ author: "Name"
 site: bookdown::bookdown_site
 documentclass: book
 bibliography: [book.bib]
-url: https://ma-lead.github.io/ldrs664
+url: https://ma-lead.github.io/ldrs617
 biblio-style: apalike
 ---
 
@@ -12,15 +12,13 @@ biblio-style: apalike
 
 # Welcome {-}
 
-This is the course book for [insert]. This book is divided into 10 units of study to help you engage with administrative concepts. The course resources and learning activities are designed not only to help prepare you for the course assessments, but also to give you opportinities to practice various skills.
+This is the course book for *Leadership 617: Employee Engagement & Stewardship*. This book is divided into 10 units of study to help you engage with administrative concepts. The course resources and learning activities are designed not only to help prepare you for the course assessments, but also to give you opportinities to practice various skills.
 
 On the next page you will find a summary of the course syllabus, as well as how to navigate this book. Please also refer the schedule in Moodle, as well as the Asseessment section in Moodle for instructions on required readings and assignments.
 
 I hope you enjoy the course.
 
-
 ## Course Notes{-}
-
 
 ### How To Navigate This Book {-}
 
