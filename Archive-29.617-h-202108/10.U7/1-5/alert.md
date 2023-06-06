@@ -7,9 +7,9 @@ visible: false
 
 
 
-:fa-pencil: After completing the readings above, reflect and respond the following questions.
+- After completing the readings above, reflect and respond the following questions.
 
 [h5p id="371"]
 
 
-:fa-comments: _Note that this question will help you prepare for session discussion._
+*Note that this question will help you prepare for session discussion.*

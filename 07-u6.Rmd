@@ -45,7 +45,17 @@ Leaders who express appreciation are drawing on the most significant accelerator
 
 According to Gostick and Elton, organizations that can provide managers with a formal way (i.e. a structure) to recognize their employees and teams will win gratitude and increased productivity, as appreciation is a critical motivator of performance. Recognition gives co- workers a vision of what’s possible to achieve and the rewards that go with it.
 
-## The Four Key Levels of Recognition and employee Engagement
+### Learning Activity: Reflect about Employee Recognition {-}
+
+```{block2, type='reflect'}
+
+- In this learning activity, you will reflect on the learned topic.
+
+<iframe src="https://create.twu.ca/h5p/wp-admin/admin-ajax.php?action=h5p_embed&id=356" width="928" height="877" frameborder="0" allowfullscreen="allowfullscreen" title="617 Reflect 6.1"></iframe><script src="https://create.twu.ca/h5p/wp-content/plugins/h5p/h5p-php-library/js/h5p-resizer.js" charset="UTF-8"></script>
+
+```
+
+## The Four Key Levels of Recognition and Employee Engagement
 
 There are four basic areas of good leadership in which leaders need to be strong to lay a strong foundation for enhanced healthcare services. These four areas are:
 
@@ -85,21 +95,42 @@ With these statistics and findings as their foundation, Gostick and Elton presen
 
 We would like to explore further the Four Basics of Leadership and how they can be used to increase employee engagement. It is difficult to recognize and reward something that cannot be seen or measured (both quantitatively and qualitatively). With this in mind, how do you see leadership in your organization in terms of the Four Basics?
 
+### Learning Activity: Watch and Reflect – Ted Talk: The Puzzle of Employee’s Motivation {-}
+
+```{block2, type='reflect'}
+
+To begin this learning activity, watch the following video (_Note: this video is 18 minutes in length_)
+
+[Watch: The puzzle of motivation](https://www.youtube.com/watch?v=rrkrvAUbU9Y){target="_blank"}
+
+<div class="video-container">
+
+<iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/rrkrvAUbU9Y" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+
+</div>
+
+- After completing the activity above, reflect and include your analysis in this week’s Compendium.
+
+<iframe src="https://create.twu.ca/h5p/wp-admin/admin-ajax.php?action=h5p_embed&id=358" width="928" height="621" frameborder="0" allowfullscreen="allowfullscreen" title="617 Reflect 6.2"></iframe><script src="https://create.twu.ca/h5p/wp-content/plugins/h5p/h5p-php-library/js/h5p-resizer.js" charset="UTF-8"></script>
+
+*Note that this question will help you prepare for session discussion.*
+
+```
+
 ### Learning Activity: Watch and Analyze - Case Study: Employee Motivation and Employee Voice in Healthcare {-}
 
 ```{block2, type='reflect'}
 
-- To begin this learning activity, watch the following video (*Note: this video is 32 minutes in length*)  
+- To begin this learning activity, watch the following video (*Note: this video is 32 minutes in length*)
 
-[Watch:The UCHealth Story_Waggl Webinar](https://www.youtube.com/watch?v=c2Mvjuxmk-Y){target="_blank"}
-
+[Watch: The UCHealth Story_Waggl Webinar](https://www.youtube.com/watch?v=c2Mvjuxmk-Y)
 <div class="video-container">
 
 <iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/c2Mvjuxmk-Y" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
 
 </div>
 
-- After watching the video, analyze.  
+- After watching the video, analyze.
 
 *Note that this question will help you prepare for session discussion.*
 
@@ -159,10 +190,6 @@ There could be potentially 5 keys to meaningful employee recognition programs:
 Writing handwritten notes, or using the intranet to promote the good behaviors of individuals, can help instill a regular culture of employee recognition. These thank-you and shout-outs don’t have to come from managers alone; some employees may find recognition more motivating when it comes from their peers rather than from leadership.
 
 1. Connect to the bigger picture: Recognition helps employees see that their company values them and their contributions to the success of their team and the company overall. This is particularly key when organizations grow or change. It helps employees build a sense of security in their value to the company, motivating them to continue great work. Regularly share news about how the company is striving to reach the mission, and explain how individual employee goals relate to that vision.
-
-## Assessment {-}
-
-<span class="prote">No Content</span>
 
 ### References {-}
 

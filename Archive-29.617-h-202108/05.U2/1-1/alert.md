@@ -7,7 +7,7 @@ visible: false
 
 
 
-:fa-book: For this learning activity please read chapter 1 of textbook (Peters, 2019), pp. 23 - 24.
+- For this learning activity please read chapter 1 of textbook (Peters, 2019), pp. 23 - 24.
 
 !!! Background: Schaufeli, Bakker and Salanova developed a questionnaire to measure work engagement, the Utrecht Work Engagement Scale (UWES). The 20 questions that follow are based on their three aspects of engagement: Vigor, dedication, and absorption.
 
@@ -18,7 +18,7 @@ visible: false
 
 
 
-:fa-pencil: Now, you will reflect about the following items and rate yourself out of 10 on each of the following criteria.  Make notes on these and your total score to discuss during session.
+- Now, you will reflect about the following items and rate yourself out of 10 on each of the following criteria.  Make notes on these and your total score to discuss during session.
 
 - Energy score
 - Dedication score

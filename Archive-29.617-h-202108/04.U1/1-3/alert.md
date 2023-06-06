@@ -5,11 +5,11 @@ published: true
 visible: false
 ---
 
-:fa-bullseye: In this learning activity, you will begin by looking at the following picture.
+- In this learning activity, you will begin by looking at the following picture.
 ![](Activity1-3.jpg)
 Photo by fauxels from Pexels
 
 
 
-:fa-pencil: Next, respond to the following questions.
+- Next, respond to the following questions.
 [h5p id="289"]

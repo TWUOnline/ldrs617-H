@@ -6,7 +6,7 @@ visible: false
 ---
 
 
-:fa-pencil: After reading the topic Tao of Loyalty Concepts and Employee Loyalty, reflect on the following questions.
+- After reading the topic Tao of Loyalty Concepts and Employee Loyalty, reflect on the following questions.
 
 [h5p id="355"]
 

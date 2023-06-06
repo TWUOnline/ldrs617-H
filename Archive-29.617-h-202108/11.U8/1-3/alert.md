@@ -5,9 +5,9 @@ published: true
 visible: false
 ---
 
-:fa-book: Read assigned 2 Articles by “Pas et al.” and “Liu et al.”.
+- Read assigned 2 Articles by “Pas et al.” and “Liu et al.”.
 
-:fa-bullseye: In Pas et al. article, use the following Table 2 to guide your reading. It shows for each sector the prevalence of implemented mental health measures (‘continuous or often’) aimed at the prevention of high workload and at the promotion of work engagement (p. 82).
+- In Pas et al. article, use the following Table 2 to guide your reading. It shows for each sector the prevalence of implemented mental health measures (‘continuous or often’) aimed at the prevention of high workload and at the promotion of work engagement (p. 82).
 
 ![Alt text](Table.JPG)
 

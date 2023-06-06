@@ -60,6 +60,26 @@ Rao suggests “great experiences” are now critical in building customer/patie
 
 Keeping loyal employees requires understanding their needs and wants, setting targets, and measuring their engagement levels. Thus, customers, management, and the staff are all considered to be part of the People element.  
 
+### Learning Activity: Rate your work engagement - UWES {-}
+
+```{block2, type='reflect'}
+
+- For this learning activity please read chapter 1 of textbook (Peters, 2019), pp. 23 - 24.
+
+Background: Schaufeli, Bakker and Salanova developed a questionnaire to measure work engagement, the Utrecht Work Engagement Scale (UWES). The 20 questions that follow are based on their three aspects of engagement: Vigor, dedication, and absorption.
+
+```
+
+### Learning Activity: Respond - Questions to Consider {-}
+
+```{block2, type='reflect'}
+
+- For this learning activity please complete Learning Activity, with your results ready you will reflect on the following questions.  
+
+<iframe src="https://create.twu.ca/h5p/wp-admin/admin-ajax.php?action=h5p_embed&id=365" width="804" height="721" frameborder="0" allowfullscreen="allowfullscreen" title="617 Questions to consider 2.2"></iframe><script src="https://create.twu.ca/h5p/wp-content/plugins/h5p/h5p-php-library/js/h5p-resizer.js" charset="UTF-8"></script>
+
+```
+
 ## The Tao of Loyalty
 
 An organization's key challenge is measuring, developing, and managing its employees' loyalty. "Employee loyalty" is composed of two key elements: Emotional and Behavioral. Often, it begins with a cognition of the organization's vision and mission.
@@ -138,10 +158,6 @@ The construct of employee engagement consists of personal and professional compo
 The relational dimensions of personal engagement at work include meaningfulness (deepened purposes and heightened belongingness), safety (holding environments and group patterns of interaction), and availability (energizing and high-quality connections and interactions, emotional relief, and depletion (to feel for themselves and others).
 
 Truss et.al. (2014) also point out that three constructs are highly associated with employee engagement: engagement, burnout, and workaholism. In Schaufeli's study (2008), he showed that rather than being three of a kind, workaholism, burnout, and engagement are three different types of employee well-being factors.
-
-## Assessment {-}
-
-<span class="prote">No content</span>
 
 ### References {-}
 

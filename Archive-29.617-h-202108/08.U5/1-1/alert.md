@@ -6,6 +6,6 @@ visible: false
 ---
 
 
-:fa-bullseye: After completing the reading, consider the following questions:
+- After completing the reading, consider the following questions:
 
 [h5p id="367"]

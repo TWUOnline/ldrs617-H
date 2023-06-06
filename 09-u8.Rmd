@@ -132,6 +132,16 @@ Additionally, employers can:
 - Ask the worker representative(s) on the committee to bring forward general workplace mental health issues that affect their workforce rather than any individual's particular situation. Require that individual privacy and confidentiality be respected at all times.  
 - Develop substance abuse policies (i.e., use of illicit drugs at work, alcohol consumption at work, inappropriate Internet use, etc.) and make sure that all employees are aware of them.  
 
+### Learning Activity: Questions to Consider {-}
+
+```{block2, type='reflect'}
+
+- After completing the reading of the topic, reflect on the statement and respond to the following question:
+
+<iframe src="https://create.twu.ca/h5p/wp-admin/admin-ajax.php?action=h5p_embed&id=376" width="1108" height="603" frameborder="0" allowfullscreen="allowfullscreen" title="617 Reflect 8.1"></iframe><script src="https://create.twu.ca/h5p/wp-content/plugins/h5p/h5p-php-library/js/h5p-resizer.js" charset="UTF-8"></script>
+
+```
+
 ## Guarding Minds at Work
 
 In order to create a safe work environment, it is crucial to evaluate psychological health and safety. In addition to providing a report that identifies areas for improvement and suggests a process for action planning, Guarding Minds at Work is used for reviewing leadership processes through surveys and stress scans.  Furthermore, it serves as a tool for evaluating progress.
@@ -139,6 +149,16 @@ In order to create a safe work environment, it is crucial to evaluate psychologi
 To ensure that employees' mental health is protected, Guarding Minds at Work promotes civility and respect in the workplace. In an effort to ensure employee safety, employers are required to ensure psychologically safe workplaces. Employers wishing to meet these new standards must implement policies and programs that comply with these new legal standards.
 
 Find out more details of this resource at [https://www.guardingmindsatwork.ca/](https://www.guardingmindsatwork.ca/){target="_blank"} and [https://www.guardingmindsatwork.ca/about/about-psychosocial-factor](https://www.guardingmindsatwork.ca/about/about-psychosocial-factors){target="_blank"}.
+
+### Learning Activity: Reflect about mental health {-}
+
+```{block2, type='reflect'}
+
+- After completing the reading of the topic, and exploring the information on Guarding Minds @ work website, respond to the following questions:
+
+<iframe src="https://create.twu.ca/h5p/wp-admin/admin-ajax.php?action=h5p_embed&id=364" width="1108" height="1075" frameborder="0" allowfullscreen="allowfullscreen" title="617 Reflect 8.2."></iframe><script src="https://create.twu.ca/h5p/wp-content/plugins/h5p/h5p-php-library/js/h5p-resizer.js" charset="UTF-8"></script>
+
+```
 
 ## Mental Wellness and Resilience at Work
 
@@ -178,15 +198,44 @@ Remain hopeful. You can't change the past, but you can always look toward the fu
 Becoming more resilient takes time and practice. In most organizations, there are Employee Assistance Program (EAP) and/or Employee and Family Assistance Program (EFAP) available for employees.  If you don't feel you're making progress — or you don't know where to start — consider talking to a mental health professional through the EAP or EFAP programs. With guidance, you can improve your resiliency and mental well-being.
 Activity 8.4 Read the following assigned 2 Articles by “Pas et al.” and “Liu et al.”.
 
-### Learning Activity {-}
+### Learning Activity: Reflect and Respond - Prevention of high workload {-}
 
 ```{block2, type='reflect'}
 
-- To begin this learning activity, watch the following video (*Note: this video is 15 minutes in length*)  
-  - [Tedtalk "3 secrets of resilient people"](https://www.ted.com/talks/lucy_hone_3_secrets_of_resilient_people){target="_blank"}  
-- After completing the activity above, reflect and include your analysis in this week’s Compendium.
+- Read assigned 2 Articles by “[Pas et al.](assets/u8/Pas-Mental_Health_and_EE.pdf){target="_blank"}” and “[Liu et al.](assets/u8/Liu-Psychological_Safety_Creativity.pdf){target="_blank"}”.  
+- In Pas et al. article, use the following Table 2 to guide your reading. It shows for each sector the prevalence of implemented mental health measures (‘continuous or often’) aimed at the prevention of high workload and at the promotion of work engagement (p. 82).  
 
-<iframe src="https://create.twu.ca/h5p/wp-admin/admin-ajax.php?action=h5p_embed&id=273" width="804" height="573" frameborder="0" allowfullscreen="allowfullscreen" title="631 Reflective Journal 4.1"></iframe><script src="https://create.twu.ca/h5p/wp-content/plugins/h5p/h5p-php-library/js/h5p-resizer.js" charset="UTF-8"></script>
+![](assets/u8/Table.JPG)
+
+*Image source: Pas et al.*
+
+In Liu et al. article, use the following model to guide your reading.  The three variables in the analysis  are: Psychological Safety (PS); Work Engagement (WE); Employee Creativity (p. 4).
+
+
+
+**What is the relationship between PS, WE, EC? Any take away points from this article?**
+
+![](assets/u8/model.JPG)
+
+```
+
+### Learning Activity: Watch and Respond - Secrets of resilient people {-}
+
+```{block2, type='reflect'}
+
+To begin this learning activity, watch the following video (_Note: this video is 15 minutes in length_)
+
+[Watch: 3 secrets of resilient people | Lucy Hone](https://www.youtube.com/watch?v=9-5SMpg7Q0k){target="_blank"}
+
+<div class="video-container">
+
+<iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/9-5SMpg7Q0k" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+
+</div>
+
+- After completing the activity above, reflect and include your analysis in this week’s Compendium.  
+
+<iframe src="https://create.twu.ca/h5p/wp-admin/admin-ajax.php?action=h5p_embed&id=372" width="928" height="932" frameborder="0" allowfullscreen="allowfullscreen" title="617 Reflect 8.4"></iframe><script src="https://create.twu.ca/h5p/wp-content/plugins/h5p/h5p-php-library/js/h5p-resizer.js" charset="UTF-8"></script>
 
 ```
 
@@ -195,10 +244,6 @@ Activity 8.4 Read the following assigned 2 Articles by “Pas et al.” and “L
 We examined psychological safety, mental health, and employee engagement in this unit.  The Psychological Safety concept and application aim to prevent harm to the mental well-being of employees. In a psychologically safe and healthy workplace, workers' mental health is protected and no harm is done to their mental well-being through negligence, recklessness, or intentional actions, such as too much workload, no support, or not providing necessary resources for their work.
 
 Employees value small gestures. Make support systems accessible to all employees, such as mental health days in the workplace, physical fitness promotion at work, supervisor check-ins, and more personal and flexible approaches to prevent and promote mental well-being at work. Thus, it may ultimately motivate employees' work productivity and creativity.  Improving employee mental wellbeing at work for everyone's benefit.
-
-## Assessment {-}
-
-<span class="prote">No content</span>
 
 ### References {-}
 

@@ -47,13 +47,34 @@ The COVID-19 pandemic disrupted labor markets globally during 2020 (McKinsey Glo
 
 The recommended reading for this week by “Deloitte Insights” (2021) will provide more information on the above trends.
 
+### Learning Activity: Read about Tech Trends 2021 {-}
+
+```{block2, type='reflect'}
+
+- Please read the assigned article by “Brodzia et al.” on [“Tech Trends 2021”](https://www2.deloitte.com/content/dam/insights/articles/6730_TT-Landing-page/DI_2021-Tech-Trends.pdf){target="_blank"} published by “Deloitte Insight”.  
+- Please use the framework on page 2 to read the Report. You will also find an Executive Summary on page 6.  
+
+```
+
+### Learning Activity: Reflect and Respond - Questions to Consider {-}
+
+```{block2, type='reflect'}
+
+- To begin this learning activity, make sure you have done the reading of the assigned Report for this Unit.  
+- Assume that you are the leader of your organization and respond to the following questions. Please include your answers in your LDRS 617 final assignment (Assignment 3) due this week/Unit.  
+
+*For Online students, request the final submission date to your instructor or facilitator.*
+
+<iframe src="https://create.twu.ca/h5p/wp-admin/admin-ajax.php?action=h5p_embed&id=377" width="928" height="985" frameborder="0" allowfullscreen="allowfullscreen" title="617 Questions to consider 10.2"></iframe><script src="https://create.twu.ca/h5p/wp-content/plugins/h5p/h5p-php-library/js/h5p-resizer.js" charset="UTF-8"></script>
+
+*Note that this question will help you prepare for session discussion.*
+
+```
+
 ## Summary {-}
 
 Congratulations on completing unit 10 and reaching this stage of the course. You will now complete your final assignment (Assignment 3).  You will use the contents of LDRS 617 to organize your final project after reviewing everything you learned in class and through your readings.  You can find the Assignment 3 guidelines under the Assessments tab to help you with your final project.  Moreover, the workplace for the future assigned reading could help you develop a deeper understanding of employee engagement and stewardship.
 
-## Assessment {-}
-
-<span class="prote">No content</span>
 
 ### References {-}
 

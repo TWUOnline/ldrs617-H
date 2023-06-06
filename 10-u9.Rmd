@@ -75,6 +75,17 @@ Even more, the benefits of belonging extend beyond the individual to the health 
 
 All of this points to an imperative to strive for belonging in the workplace. Especially in today’s world where we spend more time at work than at home or any other place, fostering a true sense of belonging can have huge payoffs. At the individual level, a sense of workplace belonging can contribute to your employees' mental and physical health, and it can make for happier people. Not only does this benefit the company in terms of reduced absenteeism, increased engagement, higher productivity, and a company culture that attracts top and like-minded candidates, it benefits the larger community through a ripple effect.
 
+
+### Learning Activity: Reflect about Diversity, Equity, and Inclusion - Questions to Consider {-}
+
+```{block2, type='reflect'}
+
+- In this learning activity, you will reflect on the learned topic.
+
+<iframe src="https://create.twu.ca/h5p/wp-admin/admin-ajax.php?action=h5p_embed&id=373" width="928" height="901" frameborder="0" allowfullscreen="allowfullscreen" title="617 Questions to consider 9.1"></iframe><script src="https://create.twu.ca/h5p/wp-content/plugins/h5p/h5p-php-library/js/h5p-resizer.js" charset="UTF-8"></script>
+
+```
+
 ## The Benefit of Diversity, Equity, Inclusion and Employee Engagement
 
 ### Diversity, Equity, and Inclusion Analytics: Business Benefits {-}
@@ -121,6 +132,16 @@ Last on the list, but the key to sustainability, well-being, employment opportun
 - Presenteeism.  
 - Workplace injuries and accidents, and Work time lost.  
 
+### Learning Activity: Reflect about implementing DEI - Questions to Consider {-}
+
+```{block2, type='reflect'}
+
+- In this learning activity, you will reflect on the learned topic.
+
+<iframe src="https://create.twu.ca/h5p/wp-admin/admin-ajax.php?action=h5p_embed&id=374" width="928" height="985" frameborder="0" allowfullscreen="allowfullscreen" title="617 Questions to consider 9.2"></iframe><script src="https://create.twu.ca/h5p/wp-content/plugins/h5p/h5p-php-library/js/h5p-resizer.js" charset="UTF-8"></script>
+
+```
+
 ## How to Implement Diversity and Inclusion at Work?
 
 In order to promote IED at work, employers have used a wide variety of strategies and initiatives. Initially, the motivation may be the obligation to do so, but when organizations are determined to do so to create diverse, equitable and inclusive environments, they gain enormous benefits that are reflected in the environment, development and performance of their departments.
@@ -130,6 +151,50 @@ Within the previous topic, we discussed what diversity is and what inclusion mea
 Diversity and inclusion (D&I) is challenging to implement despite its clear benefits. There are already many companies that place a high priority on diversity and inclusion, but that belief is not widespread. Most employees agree that their manager encourages the concepts of an inclusive workplace, but only 40 percent report their manager takes action in that direction. See [https://www.achievers.com/blog/diversity-and-inclusion/](https://www.achievers.com/blog/diversity-and-inclusion/){targt="_blank"}.
 
 In order to determine one of the routes to implementing these concepts in the workplace, you must view Learning activity 9.3 and read Downey et al. 's article which explains how trust and employee engagement are both crucial to fostering diversity and inclusion.
+
+### Learning Activity: Reading - The role of diversity practices and inclusion in promoting trust and employee engagement {-}
+
+```{block2, type='reflect'}
+
+- In this learning activity, you will read the assigned article by “Downey et al.” on “The role of diversity practices and inclusion in promoting trust and employee engagement”.
+
+Please use the following framework to review this article (p.41).
+
+![](assets/u9/inclusion.JPG)
+
+```
+
+### Learning Activity: Reading - How co-creation increases employee corporate social responsibility and organizational engagement: The moderating role of self-construal {-}
+
+```{block2, type='reflect'}
+
+- In this learning activity, you will read the assigned article by “Simpson et al.” on "How co-creation increases employee corporate social responsibility and organizational engagement: The moderating role of self-construal”.
+
+Please use the following theoretical model to review this article (p. 332).
+
+![](assets/u9/csr.JPG)
+
+```
+
+### Learning Activity: Watch and Reflect - Color blind or color brave {-}
+
+```{block2, type='reflect'}
+
+To begin this learning activity, watch the following video (_Note: this video is 14 minutes in length_)
+
+[Watch: Color blind or color brave? | Mellody Hobson](https://www.youtube.com/watch?v=oKtALHe3Y9Q){target="_blank"}
+
+<div class="video-container">
+
+<iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/oKtALHe3Y9Q" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+
+</div>
+
+- After completing the activity above, reflect and include your analysis in this week’s Compendium.
+
+<iframe src="https://create.twu.ca/h5p/wp-admin/admin-ajax.php?action=h5p_embed&id=375" width="928" height="1195" frameborder="0" allowfullscreen="allowfullscreen" title="617 Reflect 9.5"></iframe><script src="https://create.twu.ca/h5p/wp-content/plugins/h5p/h5p-php-library/js/h5p-resizer.js" charset="UTF-8"></script>
+
+```
 
 ## The REAL framework
 

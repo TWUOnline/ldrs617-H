@@ -6,11 +6,11 @@ visible: false
 ---
 
 
-:fa-bullseye: In this learning activity, you will reflect on the impact of employee engagement on the productivity of your organization.
+- In this learning activity, you will reflect on the impact of employee engagement on the productivity of your organization.
 ![](Activity1-5.jpg)
 Photo by Lukas from Pexels
 
 
 
-:fa-pencil: Next, respond to the following questions.
+- Next, respond to the following questions.
 [h5p id="291"]

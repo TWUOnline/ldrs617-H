@@ -47,6 +47,16 @@ Each level of consciousness has a corresponding leadership style and each leader
 
 The most successful leaders are those who have learned to master all levels of consciousness. They create a climate of trust, have the ability to manage complexity, and can respond or rapidly adapt to all situations, all the while keeping a strong and sustainable vision of the future. People that work with full spectrum leaders operate with honesty and integrity, because they are encouraged to do so. The leaders act as role-models and they set up systems and processes that encourage ethical behavior, collaboration and effort towards common good.
 
+### Learning Activity: Reflect and Respond - Questions to consider {-}
+
+```{block2, type='reflect'}
+
+- Reflect on the seven levels of the full spectrum of leadership based on your reading from the topic and respond to the following questions.
+
+<iframe src="https://create.twu.ca/h5p/wp-admin/admin-ajax.php?action=h5p_embed&id=366" width="928" height="608" frameborder="0" allowfullscreen="allowfullscreen" title="617 Questions to consider 4.1"></iframe><script src="https://create.twu.ca/h5p/wp-content/plugins/h5p/h5p-php-library/js/h5p-resizer.js" charset="UTF-8"></script>
+
+```
+
 ## MBS Leadership Team
 
 In an organization, MBS represents managers, bosses, and supervisors. From the very top, the Chief Executive Officer (CEO). It is the CEO and team's responsibility to build the company's vision and mission.
@@ -78,6 +88,18 @@ The HR department for organizations plays an important role as well although the
 - HR facilitates the organization to form a culture aligned with the vision/purpose/values of the organization.  
 - HR is responsible for the outcome measurement process for the organization to ensure the outcome measurement process (for example, employee performance outcome) is implemented according to the mission/purpose/values of the organization.  
 
+### Learning Activity: Reflect and respond - Complete free full spectrum leadership assessment and personal values {-}
+
+```{block2, type='reflect'}
+
+After reading the topic about MBS leadership, reflect on the following questions.
+
+<iframe src="https://create.twu.ca/h5p/wp-admin/admin-ajax.php?action=h5p_embed&id=357" width="928" height="717" frameborder="0" allowfullscreen="allowfullscreen" title="Learning Activity 617 Reflect 4.2"></iframe><script src="https://create.twu.ca/h5p/wp-content/plugins/h5p/h5p-php-library/js/h5p-resizer.js" charset="UTF-8"></script>
+
+- Compare your reflection results with to those from the first learning activity in this unit.
+
+```
+
 ## Organizational culture, Leadership, and Employee Performance and Satisfaction
 
 An organization's culture plays an important role. Think about the impact of culture on employee performance and satisfaction using the following.  An organization's culture plays a major role in employee engagement.  The culture of an organization may be supportive/unsupportive or positive/negative. In organizations with a positive culture, employees are rewarded and an enabling environment is created where they can grow, develop, and perform at their best (Robbins & Judge, 2012).
@@ -101,19 +123,21 @@ The third graph is shown to help you understand the complexity of leadership, in
 
 _Source: Crowell, D. (2016). Complexity leadership: Nursing’s role in healthcare delivery (2nd Ed.). (page 5). F.A. Advis Company._ [https://eds.a.ebscohost.com](https://eds.a.ebscohost.com/eds/ebookviewer/ebook/bmxlYmtfXzEwODMxMTBfX0FO0?sid=710738ed-2932-46cb-b502-e0937a42006f@sessionmgr4007&vid=0&format=EB&rid=7)
 
-Please complete Learning Activity 4.3 and include your response to the questions in the Assignment 1 submission.
+### Learning Activity: Reflect and Respond {-}
 
-<span class="prot">Where is this learning activity?</span>
+```{block2, type='reflect'}
+
+- You have learned about Organizational culture, Leadership, and Employee Performance and Satisfaction as a potential TSL leader. Additionally have learned the skills to observe and examine the signs of engagement, disengagement, culture, MBS leadership, and your leadership style. Answer to the following questions.
+
+<iframe src="https://create.twu.ca/h5p/wp-admin/admin-ajax.php?action=h5p_embed&id=360" width="928" height="727" frameborder="0" allowfullscreen="allowfullscreen" title="617 Reflect 4.3"></iframe><script src="https://create.twu.ca/h5p/wp-content/plugins/h5p/h5p-php-library/js/h5p-resizer.js" charset="UTF-8"></script>
+
+```
 
 ## Summary {-}
 
 The success of any organization and its employee engagement ultimately hinges on those who lead and manage the team/company/organization. In this unit, the definition of MBS and their functions are clearly defined and discussed in Topic 1 and Topic 2. The identification and declaration of an organization’s mission/values/purpose is not enough.
 
  The leadership team of any organization must embrace, encourage, and model to their employees within the organization and to the key external stakeholders that include the customer, investors, suppliers, and community at large. In addition, the HR for organizations plays a critical role to ensure the functions of the leadership team can be implemented for effective employee engagement/loyalty/culture for the organization. As a potential TSL leader, your leadership skills can be practiced at any level regardless of the title you have. They are important skills to have because a good leader can bring out the best abilities in his/her team members and motivate them to work together in achieving a shared goal. The outcome of good leadership generates positive and meaningful employee engagement and corporate culture for all employees and the organization.
-
-## Assessment {-}
-
-<span class="prote">No Content</span>
 
 ### References {-}
 

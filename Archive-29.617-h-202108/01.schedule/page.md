@@ -30,7 +30,7 @@ ______
 
 :fa-desktop: Starting on Monday work through the content and learning activities in Unit 1 on your own time.
 
-:fa-book: Required Readings:
+- Required Readings:
 
 :fa-check-square-o: Peters, J. (2019). Chapter 1. Employee engagement: Creating high positive energy at work (eBook). KR Publishing company.
 
@@ -40,7 +40,7 @@ ______
 
 :fa-users: Attend a class meeting.
 
-> > > :fa-pencil: Work on the corresponding Learning Activities for Unit 1.
+> > > - Work on the corresponding Learning Activities for Unit 1.
 
 _ _ _
 
@@ -52,7 +52,7 @@ _ _ _
 
 :fa-desktop: Starting on Monday work through the content and learning activities in Unit 2 on your own time.
 
-:fa-book: Required Readings:
+- Required Readings:
 
 :fa-check-square-o: Peters, J. (2019). Chapter 1. Employee engagement: Creating high positive energy at work (eBook). KR Publishing company.
 
@@ -62,9 +62,9 @@ _ _ _
 
 :fa-users: Attend a class meeting.
 
-> > > :fa-pencil: Work on the corresponding Learning Activities for Unit 2.
+> > > - Work on the corresponding Learning Activities for Unit 2.
 
-> > > :fa-pencil: Submit your Compendium for Unit 2.
+> > > - Submit your Compendium for Unit 2.
 
 _ _ _
 
@@ -76,7 +76,7 @@ _ _ _
 
 :fa-desktop: On your own time: Work through the content and learning activities in Unit 3
 
-:fa-book:  Required readings:
+-  Required readings:
 
 :fa-check-square-o: Blake, R.; Mouton, J. (1985). The Managerial Grid III: The Key to Leadership Excellence. Houston: Gulf Publishing Co.
 
@@ -90,9 +90,9 @@ _ _ _
 
 :fa-users: Attend a class meeting.
 
-> > > :fa-pencil: Work on the corresponding Learning Activities for Unit 3.
+> > > - Work on the corresponding Learning Activities for Unit 3.
 
-> > > :fa-pencil: Submit your Compendium for Unit 3.
+> > > - Submit your Compendium for Unit 3.
 _______
 
 ## :fa-calendar-o: Unit 4
@@ -101,7 +101,7 @@ _______
 
 :fa-desktop: On your own time: Work through the content and learning activities in Unit 4  
 
-:fa-book: Required Readings:
+- Required Readings:
 
 :fa-check-square-o: Ariussanto, K., Tarigani, Z., Sitepu, R., & Singh, S. (2020). Leadership style, employee engagement, and work environment to employee performance in manufacturing companies. SHS Web of Conferences, 76(01020). Link here
 
@@ -115,9 +115,9 @@ _______
 
 :fa-users: Attend a class meeting.
 
-> > > :fa-pencil: Work on the corresponding Learning Activities for Unit 4.
+> > > - Work on the corresponding Learning Activities for Unit 4.
 
-> > > :fa-pencil: Submit Assignment 1.
+> > > - Submit Assignment 1.
 ___
 
 
@@ -128,7 +128,7 @@ ___
 
 :fa-desktop: On your own time: Work through the content and learning activities in Unit 5
 
-:fa-book: Required readings:
+- Required readings:
 
 :fa-check-square-o: Bridger, E. (2018) (Chapter 2) - Employee engagement: A practical introduction.
 
@@ -144,9 +144,9 @@ ___
 
 :fa-users: Attend a class meeting.
 
-> > > :fa-pencil: Work on the corresponding Learning Activities for Unit 5.
+> > > - Work on the corresponding Learning Activities for Unit 5.
 
-> > > :fa-pencil: Submit your Compendium for Unit 5.
+> > > - Submit your Compendium for Unit 5.
 
 ______
 
@@ -158,7 +158,7 @@ ______
 
 :fa-desktop: On your own time: Work through the content and learning activities in Unit 6
 
-:fa-book: Required readings:
+- Required readings:
 
 :fa-check-square-o: Bridger, E. (2018). Employee engagement: A practical introduction.
 
@@ -171,9 +171,9 @@ ______
 
 :fa-users: Attend a class meeting.
 
-> > > :fa-pencil: Work on the corresponding Learning Activities for Unit 6.
+> > > - Work on the corresponding Learning Activities for Unit 6.
 
-> > > :fa-pencil: Submit your Compendium for Unit 6.
+> > > - Submit your Compendium for Unit 6.
 
 
 ______
@@ -186,7 +186,7 @@ ______
 
 :fa-desktop: On your own time: Work through the content and learning activities in Unit 7
 
-:fa-book: Required readings:
+- Required readings:
 
 :fa-check-square-o: Blake, H., Yildirim, M., Wood, B., Knowles, S., Mancini, H., Covya, E., Cooper, J. (2020). [Covid- well: Evaluation of the implementation of supported Wellbeing Centres for hospital employees during the Covid-19 pandemic](https://pubmed.ncbi.nlm.nih.gov/33333913). International Journal of Environmental Research and Public Health. 17(24), 1-23.
 
@@ -202,9 +202,9 @@ ______
 
 :fa-users: Attend a class meeting.
 
-> > > :fa-pencil: Work on the corresponding Learning Activities for Unit 7.
+> > > - Work on the corresponding Learning Activities for Unit 7.
 
-> > > :fa-pencil: Submit Assignment 2.
+> > > - Submit Assignment 2.
 _ _ _
 
 
@@ -216,7 +216,7 @@ _ _ _
 
 :fa-desktop: On your own time: Work through the content and learning activities in Unit 8  
 
-:fa-book: Required readings:
+- Required readings:
 
 :fa-check-square-o: Bridger, E. (2018) (Chapter 8) - Employee engagement: A practical introduction.
 
@@ -228,9 +228,9 @@ _ _ _
 
 :fa-users: Attend a class meeting.
 
-> > > :fa-pencil: Work on the corresponding Learning Activities for Unit 8.
+> > > - Work on the corresponding Learning Activities for Unit 8.
 
-> > > :fa-pencil: Submit your Compendium for Unit 8.
+> > > - Submit your Compendium for Unit 8.
 
 _ _ _
 
@@ -244,7 +244,7 @@ _ _ _
 
 :fa-desktop: On your own time: Work through the content and learning activities in Unit 9  
 
-:fa-book: Required readings:
+- Required readings:
 
 :fa-check-square-o: Bridger, E. (2018) (Chapter 8) - Employee engagement: A practical introduction.
 
@@ -256,9 +256,9 @@ _ _ _
 
 :fa-users: Attend a class meeting.
 
-> > > :fa-pencil: Work on the corresponding Learning Activities for Unit 9.
+> > > - Work on the corresponding Learning Activities for Unit 9.
 
-> > > :fa-pencil: Submit your Compendium for Unit 9.
+> > > - Submit your Compendium for Unit 9.
 
 
 _________
@@ -270,7 +270,7 @@ _________
 ## Workplace of the Future
 
 
-:fa-book: Required readings:
+- Required readings:
 
 :fa-check-square-o: Bridger, E. (2018) (Chapter 8) - Employee engagement: A practical introduction.
 
@@ -280,6 +280,6 @@ _________
 
 :fa-users: Attend a class meeting.
 
-> > > :fa-pencil: Work on the corresponding Learning Activities for Unit 10.
+> > > - Work on the corresponding Learning Activities for Unit 10.
 
-> > > :fa-pencil: Submit Assignment 3.
+> > > - Submit Assignment 3.

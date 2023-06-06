@@ -6,6 +6,6 @@ visible: false
 ---
 
 
-:fa-pencil: After reading the topic about MBS leadership, reflect on the following questions.
+- After reading the topic about MBS leadership, reflect on the following questions.
 
 [h5p id="357"]
