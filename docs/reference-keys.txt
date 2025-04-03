@@ -41,4 +41,14 @@ assignment-1-organization-assessment-according-to-the-eleven-tao-factors
 assignment-2-real-life-reflective-paper
 assignment-3-process-and-analysis-tool-design
 compendium
+ldrs-617-evaluation-overview-1
+assignment-1-organization-assessment-according-to-the-eleven-tao-factors-1
+assignment-2-real-life-reflective-paper-1
+assignment-3-process-and-analysis-tool-design-1
+compendium-1
+ldrs-617-evaluation-overview-2
+assignment-1-organization-assessment-according-to-the-eleven-tao-factors-2
+assignment-2-real-life-reflective-paper-2
+assignment-3-process-and-analysis-tool-design-2
+compendium-2
 course-development-team
