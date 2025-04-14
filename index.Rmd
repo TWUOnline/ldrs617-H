@@ -1,6 +1,6 @@
 ---
 title: "Leadership 617: Employee Engagement & Stewardship"
-author: "Name"
+author: "TWU Online"
 site: bookdown::bookdown_site
 documentclass: book
 bibliography: [book.bib]
