@@ -66,7 +66,62 @@ Keeping loyal employees requires understanding their needs and wants, setting ta
 
 - For this learning activity please read chapter 1 of textbook (Peters, 2019), pp. 23 - 24.
 
-Background: Schaufeli, Bakker and Salanova developed a questionnaire to measure work engagement, the Utrecht Work Engagement Scale (UWES). The 20 questions that follow are based on their three aspects of engagement: Vigor, dedication, and absorption.
+Background: Schaufeli, Bakker and Salanova developed a questionnaire to measure work engagement, the Utrecht Work Engagement Scale (UWES). The questions that follow are based on their three aspects of engagement: Vigor, dedication, and absorption.
+
+**Work & Well-being Survey (UWES)© **
+
+The following 17 statements are about how you feel at work. Please read each statement carefully and decide if you ever feel this way about your job. If you have never had this feeling, cross the ‘0’ (zero) in the space after the statement. If you have had this feeling, indicate how often you feel it by crossing the number (from 1 to 6\) that best describes how frequently you feel that way.  
+
+| Never  | Almost never  | Rarely  | Sometimes  | Often  | Very often  | Always  |
+| :---- | :---- | :---- | :---- | :---- | :---- | :---- |
+| 0  | 1  | 2  | 3  | 4  | 5  | 6  |
+| Never  | A few times a year or less  | Once a month or less  | A few times a month  | Once a week  | A few times a week  | Every day  |
+
+
+1\. \_\_\_\_\_\_\_\_ At my work, I feel bursting with energy\* (VI1)  
+
+2\. \_\_\_\_\_\_\_\_ I find the work that I do full of meaning and purpose (DE1)  
+
+3\. \_\_\_\_\_\_\_\_ Time flies when I'm working (AB1)  
+
+4\. \_\_\_\_\_\_\_\_ At my job, I feel strong and vigorous (VI2)\*  
+
+5\. \_\_\_\_\_\_\_\_ I am enthusiastic about my job (DE2)\*  
+
+6\. \_\_\_\_\_\_\_\_ When I am working, I forget everything else around me (AB2)  
+
+7\. \_\_\_\_\_\_\_\_ My job inspires me (DE3)\*  
+
+8\. \_\_\_\_\_\_\_\_ When I get up in the morning, I feel like going to work (VI3)\*  
+
+9\. \_\_\_\_\_\_\_\_ I feel happy when I am working intensely (AB3)\*  
+
+10\. \_\_\_\_\_\_\_\_ I am proud on the work that I do (DE4)\*  
+
+11\. \_\_\_\_\_\_\_\_ I am immersed in my work (AB4)\*  
+
+12\. \_\_\_\_\_\_\_\_ I can continue working for very long periods at a time (VI4)  
+
+13\. \_\_\_\_\_\_\_\_ To me, my job is challenging (DE5)  
+
+14\. \_\_\_\_\_\_\_\_ I get carried away when I’m working (AB5)\*  
+
+15\. \_\_\_\_\_\_\_\_ At my job, I am very resilient, mentally (VI5)  
+
+16\. \_\_\_\_\_\_\_\_ It is difficult to detach myself from my job (AB6)  
+
+17\. \_\_\_\_\_\_\_\_ At my work I always persevere, even when things do not go well (VI6) 
+
+
+**Scoring **
+
+Add up the total for of the scores you put for the questions. 
+
+V = Vigor \_\_\_\_\_\_\_ 
+
+D = Dedication \_\_\_\_\_\_ 
+
+AB = Absorbtion \_\_\_\_\_ 
 
 ```
 

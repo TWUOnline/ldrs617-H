@@ -117,20 +117,22 @@ To begin this learning activity, watch the following video (_Note: this video is
 
 ```
 
-### Learning Activity: Watch and Analyze - Case Study: Employee Motivation and Employee Voice in Healthcare {-}
+### Learning Activity: Reach and Analyze - Case Study: Employee Motivation and Employee Voice in Healthcare {-}
 
 ```{block2, type='reflect'}
 
-- To begin this learning activity, watch the following video (*Note: this video is 32 minutes in length*)
+<!-- - To begin this learning activity, watch the following video (*Note: this video is 32 minutes in length*) -->
 
-[Watch: The UCHealth Story_Waggl Webinar](https://www.youtube.com/watch?v=c2Mvjuxmk-Y)
+<!-- [Watch: The UCHealth Story_Waggl Webinar](https://www.youtube.com/watch?v=c2Mvjuxmk-Y)
 <div class="video-container">
 
 <iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/c2Mvjuxmk-Y" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
 
-</div>
+</div> -->
 
-- After watching the video, analyze.
+- Visit the webpage: [UCHealth Customer Sotry](https://go.perceptyx.com/customer-stories/uchealth){target="_blank"}
+
+- After reading the article, analyze.
 
 *Note that this question will help you prepare for session discussion.*
 

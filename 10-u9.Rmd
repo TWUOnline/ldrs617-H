@@ -156,7 +156,7 @@ In order to determine one of the routes to implementing these concepts in the wo
 
 ```{block2, type='reflect'}
 
-- In this learning activity, you will read the assigned article by “Downey et al.” on “The role of diversity practices and inclusion in promoting trust and employee engagement”.
+- In this learning activity, you will read the assigned article by “Downey et al.” on “[The role of diversity practices and inclusion in promoting trust and employee engagement](https://onlinelibrary-wiley-com.twu.idm.oclc.org/share/EXQZTWB8SCFSRWZVEAWI?target=10.1111/jasp.12273){targt="_blank"}”.
 
 Please use the following framework to review this article (p.41).
 
@@ -168,7 +168,7 @@ Please use the following framework to review this article (p.41).
 
 ```{block2, type='reflect'}
 
-- In this learning activity, you will read the assigned article by “Simpson et al.” on "How co-creation increases employee corporate social responsibility and organizational engagement: The moderating role of self-construal”.
+- In this learning activity, you will read the assigned article by “Simpson et al.” on "[How co-creation increases employee corporate social responsibility and organizational engagement: The moderating role of self-construal](https://ir.lib.uwo.ca/cgi/viewcontent.cgi?article=1017&context=mospub){targt="_blank"}”.
 
 Please use the following theoretical model to review this article (p. 332).
 
