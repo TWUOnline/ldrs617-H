@@ -1,0 +1,842 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.5.41">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+
+<title>LDRS 617 – 2&nbsp; Employee Loyalty</title>
+<style>
+code{white-space: pre-wrap;}
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: min(4vw, 1.5em);}
+div.column{flex: auto; overflow-x: auto;}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+  width: 0.8em;
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  vertical-align: middle;
+}
+</style>
+
+
+<script src="site_libs/quarto-nav/quarto-nav.js"></script>
+<script src="site_libs/quarto-nav/headroom.min.js"></script>
+<script src="site_libs/clipboard/clipboard.min.js"></script>
+<script src="site_libs/quarto-search/autocomplete.umd.js"></script>
+<script src="site_libs/quarto-search/fuse.min.js"></script>
+<script src="site_libs/quarto-search/quarto-search.js"></script>
+<meta name="quarto:offset" content="./">
+<link href="./u3.html" rel="next">
+<link href="./u1.html" rel="prev">
+<script src="site_libs/quarto-html/quarto.js"></script>
+<script src="site_libs/quarto-html/popper.min.js"></script>
+<script src="site_libs/quarto-html/tippy.umd.min.js"></script>
+<script src="site_libs/quarto-html/anchor.min.js"></script>
+<link href="site_libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<script src="site_libs/bootstrap/bootstrap.min.js"></script>
+<link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="site_libs/bootstrap/bootstrap.min.css" rel="stylesheet" id="quarto-bootstrap" data-mode="light">
+<script id="quarto-search-options" type="application/json">{
+  "location": "sidebar",
+  "copy-button": false,
+  "collapse-after": 3,
+  "panel-placement": "start",
+  "type": "textbox",
+  "limit": 50,
+  "keyboard-shortcut": [
+    "f",
+    "/",
+    "s"
+  ],
+  "show-item-context": false,
+  "language": {
+    "search-no-results-text": "No results",
+    "search-matching-documents-text": "matching documents",
+    "search-copy-link-title": "Copy link to search",
+    "search-hide-matches-text": "Hide additional matches",
+    "search-more-match-text": "more match in this document",
+    "search-more-matches-text": "more matches in this document",
+    "search-clear-button-title": "Clear",
+    "search-text-placeholder": "",
+    "search-detached-cancel-button-title": "Cancel",
+    "search-submit-button-title": "Submit",
+    "search-label": "Search"
+  }
+}</script>
+<script type="application/javascript" src="https://twuonline.github.io/course-materials/quarto/twu_global_header.js"></script>
+<link rel="shortcut icon" href="https://twuonline.github.io/course-materials/quarto/favicon.ico">
+
+
+<link rel="stylesheet" href="https://twuonline.github.io/course-materials/quarto/twu_styles.css">
+</head>
+
+<body class="nav-sidebar floating">
+
+<div id="quarto-search-results"></div>
+  <header id="quarto-header" class="headroom fixed-top quarto-banner">
+  <nav class="quarto-secondary-nav">
+    <div class="container-fluid d-flex">
+      <button type="button" class="quarto-btn-toggle btn" data-bs-toggle="collapse" role="button" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+        <i class="bi bi-layout-text-sidebar-reverse"></i>
+      </button>
+        <nav class="quarto-page-breadcrumbs" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="./u2.html"><span class="chapter-number">2</span>&nbsp; <span class="chapter-title">Employee Loyalty</span></a></li></ol></nav>
+        <a class="flex-grow-1" role="navigation" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">      
+        </a>
+      <button type="button" class="btn quarto-search-button" aria-label="Search" onclick="window.quartoOpenSearch();">
+        <i class="bi bi-search"></i>
+      </button>
+    </div>
+  </nav>
+</header>
+<!-- content -->
+<header id="title-block-header" class="quarto-title-block default page-columns page-full">
+    <div class="quarto-title-banner page-columns page-full">
+        <div class="quarto-title page-columns page-full">
+            <h1 class="title column-body"><span class="chapter-number">2</span>&nbsp; <span class="chapter-title">Employee Loyalty</span></h1>
+            
+        </div>
+        <div class="quarto-title-meta">
+            
+              
+        </div>
+    </div>
+</header><div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article">
+<!-- sidebar -->
+  <nav id="quarto-sidebar" class="sidebar collapse collapse-horizontal quarto-sidebar-collapse-item sidebar-navigation floating overflow-auto">
+    <div class="pt-lg-2 mt-2 text-left sidebar-header">
+    <div class="sidebar-title mb-0 py-0">
+      <a href="./">LDRS 617</a> 
+    </div>
+      </div>
+        <div class="mt-2 flex-shrink-0 align-items-center">
+        <div class="sidebar-search">
+        <div id="quarto-search" class="" title="Search"></div>
+        </div>
+        </div>
+    <div class="sidebar-menu-container"> 
+    <ul class="list-unstyled mt-1">
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./index.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Welcome</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./u1.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">1</span>&nbsp; <span class="chapter-title">Course Introduction</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./u2.html" class="sidebar-item-text sidebar-link active">
+ <span class="menu-text"><span class="chapter-number">2</span>&nbsp; <span class="chapter-title">Employee Loyalty</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./u3.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">3</span>&nbsp; <span class="chapter-title">Employee Loyalty and Managerial Grid</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./u4.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">4</span>&nbsp; <span class="chapter-title">Employee Loyalty + Leadership</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./u5.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">5</span>&nbsp; <span class="chapter-title">Employee RESPECT model</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./u6.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">6</span>&nbsp; <span class="chapter-title">Employee Recognition</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./u7.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">7</span>&nbsp; <span class="chapter-title">COVID-19 (Crisis Intervention Management)</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./u8.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">8</span>&nbsp; <span class="chapter-title">Mental Health</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./u9.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">9</span>&nbsp; <span class="chapter-title">Diversity and Inclusion in the Workplace</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./u10.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">10</span>&nbsp; <span class="chapter-title">Workplace of the Future</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./course-assessment.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">11</span>&nbsp; <span class="chapter-title">LDRS 617 Evaluation Overview</span></span></a>
+  </div>
+</li>
+    </ul>
+    </div>
+</nav>
+<div id="quarto-sidebar-glass" class="quarto-sidebar-collapse-item" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item"></div>
+<!-- margin-sidebar -->
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
+        <nav id="TOC" role="doc-toc" class="toc-active">
+    <h2 id="toc-title">On This Page</h2>
+   
+  <ul>
+  <li><a href="#overview" id="toc-overview" class="nav-link active" data-scroll-target="#overview">Overview</a>
+  <ul>
+  <li><a href="#learning-outcomes" id="toc-learning-outcomes" class="nav-link" data-scroll-target="#learning-outcomes">Learning Outcomes</a></li>
+  <li><a href="#resources" id="toc-resources" class="nav-link" data-scroll-target="#resources">Resources</a></li>
+  </ul></li>
+  <li><a href="#the-5th-p-of-marketing" id="toc-the-5th-p-of-marketing" class="nav-link" data-scroll-target="#the-5th-p-of-marketing"><span class="header-section-number">2.1</span> The 5th “P” of Marketing</a>
+  <ul>
+  <li><a href="#so-what-is-the-fifth-p" id="toc-so-what-is-the-fifth-p" class="nav-link" data-scroll-target="#so-what-is-the-fifth-p">So… What is the fifth “P”?</a></li>
+  <li><a href="#activity-rate-your-work-engagement---uwes" id="toc-activity-rate-your-work-engagement---uwes" class="nav-link" data-scroll-target="#activity-rate-your-work-engagement---uwes"><span class="header-section-number">2.1.1</span> Activity: Rate your work engagement - UWES</a></li>
+  <li><a href="#activity-respond---questions-to-consider" id="toc-activity-respond---questions-to-consider" class="nav-link" data-scroll-target="#activity-respond---questions-to-consider"><span class="header-section-number">2.1.2</span> Activity: Respond - Questions to Consider</a></li>
+  </ul></li>
+  <li><a href="#the-tao-of-loyalty" id="toc-the-tao-of-loyalty" class="nav-link" data-scroll-target="#the-tao-of-loyalty"><span class="header-section-number">2.2</span> The Tao of Loyalty</a>
+  <ul>
+  <li><a href="#emotional-loyalty-behavior" id="toc-emotional-loyalty-behavior" class="nav-link" data-scroll-target="#emotional-loyalty-behavior">Emotional Loyalty Behavior</a></li>
+  </ul></li>
+  <li><a href="#loyalty-segmentation" id="toc-loyalty-segmentation" class="nav-link" data-scroll-target="#loyalty-segmentation"><span class="header-section-number">2.3</span> Loyalty Segmentation</a></li>
+  <li><a href="#the-eleven-tao-factors" id="toc-the-eleven-tao-factors" class="nav-link" data-scroll-target="#the-eleven-tao-factors"><span class="header-section-number">2.4</span> The Eleven Tao Factors</a></li>
+  <li><a href="#summary" id="toc-summary" class="nav-link" data-scroll-target="#summary">Summary</a></li>
+  <li><a href="#references" id="toc-references" class="nav-link" data-scroll-target="#references">References</a></li>
+  </ul>
+</nav>
+    </div>
+<!-- main -->
+<main class="content quarto-banner-title-block" id="quarto-document-content">
+
+
+
+
+<p><img src="assets/u2/Unit2image.jpg" title="Woman handing papers over to another" class="img-fluid"></p>
+<p><em>Photo by Andrea Piacquadio from Pexels</em></p>
+<section id="overview" class="level2 unnumbered">
+<h2 class="unnumbered anchored" data-anchor-id="overview">Overview</h2>
+<p>During this unit, you will be introduced to the concept of loyalty and its relationship with employment engagement. Why is loyalty important for employee engagement? What is the definition for employee loyalty? What are the factors involved in Tao of loyalty?</p>
+<p>This unit is divided into the following topics:</p>
+<ol type="1">
+<li>The Fifth P of marketing;</li>
+<li>The Tao of Loyalty;</li>
+<li>Loyalty Segmentation;</li>
+<li>The Eleven Tao Factors.</li>
+</ol>
+<section id="learning-outcomes" class="level3 unnumbered">
+<h3 class="unnumbered anchored" data-anchor-id="learning-outcomes">Learning Outcomes</h3>
+<p>When you have completed this unit, you should be able to:</p>
+<ul>
+<li>Assess the effectiveness and shortcomings of an organization’s engagement and stewardship practices.</li>
+<li>Utilize best practices to foster employee loyalty within an organization.</li>
+<li>Differentiate between the emotional and behavioral factors of Employee loyalty.</li>
+<li>Measure work engagement based on vigor, dedication and absorption.</li>
+<li>Understand Walker’s emotional and behavioral loyalty level measuring tool to help organizations assess employee loyalty.</li>
+</ul>
+</section>
+<section id="resources" class="level3 unnumbered">
+<h3 class="unnumbered anchored" data-anchor-id="resources">Resources</h3>
+<p>Online resources will be provided throughout this unit.</p>
+</section>
+</section>
+<section id="the-5th-p-of-marketing" class="level2" data-number="2.1">
+<h2 data-number="2.1" class="anchored" data-anchor-id="the-5th-p-of-marketing"><span class="header-section-number">2.1</span> The 5th “P” of Marketing</h2>
+<p>As the world changes and businesses develop, there have been significant changes in the market and business / healthcare operations in recent years. A notable change is the structure and environment of organizations. As a result, the boundaries of the industry have been redrawn, which has not resulted in a clear definition for some industries.</p>
+<p>Today’s technology, such as the Internet, mobile phones, and constant access, has changed the way business is conducted, how communication occurs, and how decisions are made. Furthermore, in recent years it has been evident that with the economic crises and the recent health crises, organizations have been forced to adapt in order to survive the chaos.</p>
+<p>Companies, have been affected by culture from the outside in, which has required leaders to reveal in a transparent manner what the organization believes. This transparent approach must be followed by adaptation of new strategies and thoughtful actions.</p>
+<p>Clients, patients and consumers have also changed, and these changes have been accompanied by organizations that have adapted to these changes, and with some of the new communication channels it is evident that they are very different from the previous decade in many ways:</p>
+<ul>
+<li>They are far more educated and knowledgeable.</li>
+<li>They know what they want, they know what is available, and they know where to get it.</li>
+<li>They are more aggressive and assertive. much less passive.</li>
+</ul>
+<p>They are more aware of their (purchasing) options, and power.</p>
+<p>As a result, businesses and organizations are forced to be more creative and innovative to not only get the customer/patient but to keep them as loyal customers/patients. Traditionally, businesses have paid close attention to the Four “P”s of Marketing to earn and keep their fair share of the market. The four “P”s being:</p>
+<ul>
+<li>Product</li>
+<li>Place</li>
+<li>Promotion</li>
+<li>Price</li>
+</ul>
+<section id="so-what-is-the-fifth-p" class="level3 unnumbered">
+<h3 class="unnumbered anchored" data-anchor-id="so-what-is-the-fifth-p">So… What is the fifth “P”?</h3>
+<p>With the fast-changing market, these are no longer adequate to run and grow a business. Ajit Rao, in his book, “The Tao of Loyalty” (2006), suggests a critical fifth “P” - <strong>People</strong>, be added to the list, and that it needs to take precedence over the other four “P”s of marketing. As the world gets smaller, technology and innovation are now available to the masses. Our people, our truly loyal employees, are the key for organization to distinguish themselves in the marketplace.</p>
+<p>Rao suggests “great experiences” are now critical in building customer/patient loyalty. The other four “P”s may bring the customer/patient in, but it will be their experience that will keep them. This “great experience” cannot happen without highly committed and loyal employees and every level of the organization.</p>
+<p>Keeping loyal employees requires understanding their needs and wants, setting targets, and measuring their engagement levels. Thus, customers, management, and the staff are all considered to be part of the People element.</p>
+</section>
+<section id="activity-rate-your-work-engagement---uwes" class="level3" data-number="2.1.1">
+<h3 data-number="2.1.1" class="anchored" data-anchor-id="activity-rate-your-work-engagement---uwes"><span class="header-section-number">2.1.1</span> Activity: Rate your work engagement - UWES</h3>
+<div class="callout callout-style-default callout-note no-icon callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon no-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<ul>
+<li>For this learning activity please read chapter 1 of textbook (Peters, 2019), pp.&nbsp;23 - 24.</li>
+</ul>
+<p>Background: Schaufeli, Bakker and Salanova developed a questionnaire to measure work engagement, the Utrecht Work Engagement Scale (UWES). The 20 questions that follow are based on their three aspects of engagement: Vigor, dedication, and absorption.</p>
+</div>
+</div>
+</section>
+<section id="activity-respond---questions-to-consider" class="level3" data-number="2.1.2">
+<h3 data-number="2.1.2" class="anchored" data-anchor-id="activity-respond---questions-to-consider"><span class="header-section-number">2.1.2</span> Activity: Respond - Questions to Consider</h3>
+<div class="callout callout-style-default callout-note no-icon callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon no-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<ul>
+<li>For this learning activity please complete Learning Activity, with your results ready you will reflect on the following questions.</li>
+</ul>
+<iframe src="https://create.twu.ca/h5p/wp-admin/admin-ajax.php?action=h5p_embed&amp;id=365" width="804" height="721" frameborder="0" allowfullscreen="allowfullscreen" title="617 Questions to consider 2.2">
+</iframe>
+<script src="https://create.twu.ca/h5p/wp-content/plugins/h5p/h5p-php-library/js/h5p-resizer.js" charset="UTF-8"></script>
+</div>
+</div>
+</section>
+</section>
+<section id="the-tao-of-loyalty" class="level2" data-number="2.2">
+<h2 data-number="2.2" class="anchored" data-anchor-id="the-tao-of-loyalty"><span class="header-section-number">2.2</span> The Tao of Loyalty</h2>
+<p>An organization’s key challenge is measuring, developing, and managing its employees’ loyalty. “Employee loyalty” is composed of two key elements: Emotional and Behavioral. Often, it begins with a cognition of the organization’s vision and mission.</p>
+<p><strong>Emotional:</strong> The employee’s attitude and psychological feeling towards the organization. (internal)</p>
+<p><strong>Behavioral:</strong> The employee’s actions and/or reactions to an object or event. (external)</p>
+<p>This is where Rao introduces his concept of the Tao of Loyalty. The Tao is a school of Chinese philosophy that teaches that life is full of contradictions, such as male and female, hot and cold, soft and hard. It is through understanding these contradictions that one can better manage and respond to life. Employee engagement within organizations is an understanding of the contradiction between the emotional and behavioral aspects of loyalty. Using the Tao of Loyalty concept, Rao measures and manages the loyalty levels of their employees.</p>
+<blockquote class="blockquote">
+<p>“Those employees who feel emotional contentment in the workplace, feeling of doing one’s personal best to address the organization’s concerns as one’s own, a feeling of pride that the organization brings out the best in them as individuals as well as professionals, and are also willing to stay in the organization for longer periods of time” (Rao, 2006, p.&nbsp;39)</p>
+</blockquote>
+<section id="emotional-loyalty-behavior" class="level3 unnumbered">
+<h3 class="unnumbered anchored" data-anchor-id="emotional-loyalty-behavior">Emotional Loyalty Behavior</h3>
+<p>Employees who are emotionally loyal stay with an organization because they enjoy what they do, feel productive, and believe their workplace is a nurturing environment. Such a person will go out of their way to promote the organization as a great place to work and to attract customers/patients and other potential employees. Their commitment to the organization will make them a valuable employee and an effective marketer for the company.</p>
+<p>Non-loyal employees erode brand equity and drive customers/patients away. A front-line employee can have a significant impact on an organization’s bottom line. They will leave the organization quickly and easily and they will strongly advocate to potential customers/patients and employees that the organization is a bad place to work.</p>
+</section>
+</section>
+<section id="loyalty-segmentation" class="level2" data-number="2.3">
+<h2 data-number="2.3" class="anchored" data-anchor-id="loyalty-segmentation"><span class="header-section-number">2.3</span> Loyalty Segmentation</h2>
+<p><em>Source: (Reading – Rao, 2006, p.&nbsp;63) also read (Peters, 2019, pp.&nbsp;33-35)</em></p>
+<p>Emotional loyalty and the resulting behavior are a very powerful influence on an organization/business as well as an indicator of its health and its future potential. Consequently, an organization/business should be able to know what those indicators are and be able to measure employee loyalty.</p>
+<p>Walker Information (1994) created a tool that measures the emotional and behavioral loyalty levels of employees in an organization and places them on a matrix that allows the organization to assess their overall employee loyalty.</p>
+<p>Employees are placed in one of four quadrants:</p>
+<ol type="1">
+<li>High/High (I) -Truly Loyal: Happy, fulfilled, settled employees:</li>
+</ol>
+<p>They are emotionally and behaviorally loyal to the organization. They come to work because they want to and desire to continue to work in the organization. They are very positive about the organization both internally and externally. The organization needs to have most of its employees in this quadrant.</p>
+<ol start="2" type="1">
+<li>High/Low (II) -Accessible: Value-seekers, opportunists’ employees:</li>
+</ol>
+<p>They are emotionally loyal to the organization but in behavior, they are likely to leave shortly at the first chance for something perceived to be a better opportunity or with greater value to them. Some of it can be due to organizational issues, but most there are external influences.</p>
+<ol start="3" type="1">
+<li>Low/High (III) -Trapped: Unhappy, unmotivated, fearful employees:</li>
+</ol>
+<p>They are not emotionally loyal to the organization, but they will not leave the organization. They usually are minimum contributors to the organization, to prevent being fired. They are not motivated or productive, are unhappy but will not move out due to fear. Fear of the unknown, change, loss of income, age considerations, debt load, etc. Their unhappiness, lack of motivation, and productivity cost the organization.</p>
+<ol start="4" type="1">
+<li>Low/Low (IV) -High Risk: Disillusioned, already gone in their heads.</li>
+</ol>
+<p>They are not emotionally loyal to the organization and have no desire to stay. The organization has disillusioned them and they are ready to leave at any moment. It is a high-risk for them to leave, as well as a high-risk for the company while they are still working there.</p>
+<p>Segmenting customers in this way is very practical and flexible. To improve business performance in each of these quadrants, specific action plans can be developed.</p>
+</section>
+<section id="the-eleven-tao-factors" class="level2" data-number="2.4">
+<h2 data-number="2.4" class="anchored" data-anchor-id="the-eleven-tao-factors"><span class="header-section-number">2.4</span> The Eleven Tao Factors</h2>
+<p>Rao (2006) proposes that eleven key factors should be managed in order to establish and maintain a high percentage of loyal employees. Rao introduces a simple quiz to get a quick sense of an employee’s loyalty level.</p>
+<p><strong>The percentage of employee loyalty will be high if the organization scores highly with all eleven factors.</strong></p>
+<p>Job Satisfaction, Role Clarity, Buy-in to Vision/Mission/Values, Resources, Accomplishments, Appreciation, Valued, Fairness, Trust, Care, Concern, and Communication make up the 11 key factors.</p>
+<p>These eleven factors fall into two categories, Task-oriented and People-oriented. They represent the yin and yang of employee loyalty that must be understood, addressed, and managed in order to produce truly loyal employees.</p>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="assets/u2/11TAOF.jpg" class="img-fluid figure-img"></p>
+</figure>
+</div>
+<p><em>Image by: Mara Chequer</em></p>
+<p>In the new and fast-changing marketplace, organizations must make the fifth “P” -People, specifically their employees a high priority to succeed. Identifying, measuring, and understanding their Employee Loyalty Levels is a critical first step.</p>
+<p>Rao believes that <strong>Employee Engagement and Employee Emotional Loyalty</strong> are two sides of the same coin. Both are measurables of how to get the best out of each employee. However, there are two significant differences worth noting:</p>
+<ol type="1">
+<li>Engagement focuses on effectively engaging the employee in the workplace, thereby getting the most efficiency out of them, making them more effective for the organization. Rao (2006) calls this an “inside-out view, focusing on the employee first. Emotional Loyalty focuses on the organization from the employee’s perspective, asking”Why should the employee feel bonded with the organization?” Rao says this is an outside-in view.</li>
+<li>If engagement is a selfish view where the organization is asking, “How can I get the best out of my employee?</li>
+</ol>
+<p>In the case of emotional loyalty, the question is asked from the perspective of, what should I do to create a highly positive and nurturing environment for the employee, so that they will give everything they have to the organization? Creating and nurturing Employee Emotional Loyalty is in keeping with the values and practices of Transformational Servant Leadership (TSL). An organization’s employees carry out its mission and vision every day. They are instrumental to the organization’s success.</p>
+<p><em>If you are interested in the knowledge/understanding of TSL values and practices, you can consult materials from LDRS 500 and MA in Lead Resources on Moodle.</em></p>
+</section>
+<section id="summary" class="level2 unnumbered">
+<h2 class="unnumbered anchored" data-anchor-id="summary">Summary</h2>
+<p>The construct of employee engagement consists of personal and professional components (Truss, Delbridge, Alfes, Shantz, Soane, 2014). A combination of “job satisfaction, job involvement, and affective organizational commitment” (Newman et al., 2010). Despite relational contexts being undervalued in employee engagement practices, employee engagement thrives in some relationships and wilts in others. “Relationships affect how work gets done –how individuals and teams coordinate, share knowledge, and accomplish tasks” (Bechky, 2006, as cited in Truss et.al., 2014).</p>
+<p>The relational dimensions of personal engagement at work include meaningfulness (deepened purposes and heightened belongingness), safety (holding environments and group patterns of interaction), and availability (energizing and high-quality connections and interactions, emotional relief, and depletion (to feel for themselves and others).</p>
+<p>Truss et.al. (2014) also point out that three constructs are highly associated with employee engagement: engagement, burnout, and workaholism. In Schaufeli’s study (2008), he showed that rather than being three of a kind, workaholism, burnout, and engagement are three different types of employee well-being factors.</p>
+</section>
+<section id="references" class="level2 unnumbered">
+<h2 class="unnumbered anchored" data-anchor-id="references">References</h2>
+<ul>
+<li>Peters, J. (2019). Chapter 1. Employee engagement: Creating high positive energy at work (eBook). KR Publishing company.</li>
+<li>Bridger, E. (2018). Chapter 1. Employee engagement: A practical introduction. Kogan Page Limited.</li>
+<li>LDRS 617 W2 mini-lecture notes. Unpublished manuscript. Master of Arts in Leadership. Trinity Western University.</li>
+</ul>
+
+
+</section>
+
+</main> <!-- /main -->
+<script id="quarto-html-after-body" type="application/javascript">
+window.document.addEventListener("DOMContentLoaded", function (event) {
+  const toggleBodyColorMode = (bsSheetEl) => {
+    const mode = bsSheetEl.getAttribute("data-mode");
+    const bodyEl = window.document.querySelector("body");
+    if (mode === "dark") {
+      bodyEl.classList.add("quarto-dark");
+      bodyEl.classList.remove("quarto-light");
+    } else {
+      bodyEl.classList.add("quarto-light");
+      bodyEl.classList.remove("quarto-dark");
+    }
+  }
+  const toggleBodyColorPrimary = () => {
+    const bsSheetEl = window.document.querySelector("link#quarto-bootstrap");
+    if (bsSheetEl) {
+      toggleBodyColorMode(bsSheetEl);
+    }
+  }
+  toggleBodyColorPrimary();  
+  const icon = "";
+  const anchorJS = new window.AnchorJS();
+  anchorJS.options = {
+    placement: 'right',
+    icon: icon
+  };
+  anchorJS.add('.anchored');
+  const isCodeAnnotation = (el) => {
+    for (const clz of el.classList) {
+      if (clz.startsWith('code-annotation-')) {                     
+        return true;
+      }
+    }
+    return false;
+  }
+  const onCopySuccess = function(e) {
+    // button target
+    const button = e.trigger;
+    // don't keep focus
+    button.blur();
+    // flash "checked"
+    button.classList.add('code-copy-button-checked');
+    var currentTitle = button.getAttribute("title");
+    button.setAttribute("title", "Copied!");
+    let tooltip;
+    if (window.bootstrap) {
+      button.setAttribute("data-bs-toggle", "tooltip");
+      button.setAttribute("data-bs-placement", "left");
+      button.setAttribute("data-bs-title", "Copied!");
+      tooltip = new bootstrap.Tooltip(button, 
+        { trigger: "manual", 
+          customClass: "code-copy-button-tooltip",
+          offset: [0, -8]});
+      tooltip.show();    
+    }
+    setTimeout(function() {
+      if (tooltip) {
+        tooltip.hide();
+        button.removeAttribute("data-bs-title");
+        button.removeAttribute("data-bs-toggle");
+        button.removeAttribute("data-bs-placement");
+      }
+      button.setAttribute("title", currentTitle);
+      button.classList.remove('code-copy-button-checked');
+    }, 1000);
+    // clear code selection
+    e.clearSelection();
+  }
+  const getTextToCopy = function(trigger) {
+      const codeEl = trigger.previousElementSibling.cloneNode(true);
+      for (const childEl of codeEl.children) {
+        if (isCodeAnnotation(childEl)) {
+          childEl.remove();
+        }
+      }
+      return codeEl.innerText;
+  }
+  const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+    text: getTextToCopy
+  });
+  clipboard.on('success', onCopySuccess);
+  if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+    // For code content inside modals, clipBoardJS needs to be initialized with a container option
+    // TODO: Check when it could be a function (https://github.com/zenorocha/clipboard.js/issues/860)
+    const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+      text: getTextToCopy,
+      container: window.document.getElementById('quarto-embedded-source-code-modal')
+    });
+    clipboardModal.on('success', onCopySuccess);
+  }
+    var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+    var mailtoRegex = new RegExp(/^mailto:/);
+      var filterRegex = new RegExp('/' + window.location.host + '/');
+    var isInternal = (href) => {
+        return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+    }
+    // Inspect non-navigation links and adorn them if external
+ 	var links = window.document.querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+    for (var i=0; i<links.length; i++) {
+      const link = links[i];
+      if (!isInternal(link.href)) {
+        // undo the damage that might have been done by quarto-nav.js in the case of
+        // links that we want to consider external
+        if (link.dataset.originalHref !== undefined) {
+          link.href = link.dataset.originalHref;
+        }
+      }
+    }
+  function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+    const config = {
+      allowHTML: true,
+      maxWidth: 500,
+      delay: 100,
+      arrow: false,
+      appendTo: function(el) {
+          return el.parentElement;
+      },
+      interactive: true,
+      interactiveBorder: 10,
+      theme: 'quarto',
+      placement: 'bottom-start',
+    };
+    if (contentFn) {
+      config.content = contentFn;
+    }
+    if (onTriggerFn) {
+      config.onTrigger = onTriggerFn;
+    }
+    if (onUntriggerFn) {
+      config.onUntrigger = onUntriggerFn;
+    }
+    window.tippy(el, config); 
+  }
+  const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+  for (var i=0; i<noterefs.length; i++) {
+    const ref = noterefs[i];
+    tippyHover(ref, function() {
+      // use id or data attribute instead here
+      let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+      try { href = new URL(href).hash; } catch {}
+      const id = href.replace(/^#\/?/, "");
+      const note = window.document.getElementById(id);
+      if (note) {
+        return note.innerHTML;
+      } else {
+        return "";
+      }
+    });
+  }
+  const xrefs = window.document.querySelectorAll('a.quarto-xref');
+  const processXRef = (id, note) => {
+    // Strip column container classes
+    const stripColumnClz = (el) => {
+      el.classList.remove("page-full", "page-columns");
+      if (el.children) {
+        for (const child of el.children) {
+          stripColumnClz(child);
+        }
+      }
+    }
+    stripColumnClz(note)
+    if (id === null || id.startsWith('sec-')) {
+      // Special case sections, only their first couple elements
+      const container = document.createElement("div");
+      if (note.children && note.children.length > 2) {
+        container.appendChild(note.children[0].cloneNode(true));
+        for (let i = 1; i < note.children.length; i++) {
+          const child = note.children[i];
+          if (child.tagName === "P" && child.innerText === "") {
+            continue;
+          } else {
+            container.appendChild(child.cloneNode(true));
+            break;
+          }
+        }
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(container);
+        }
+        return container.innerHTML
+      } else {
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(note);
+        }
+        return note.innerHTML;
+      }
+    } else {
+      // Remove any anchor links if they are present
+      const anchorLink = note.querySelector('a.anchorjs-link');
+      if (anchorLink) {
+        anchorLink.remove();
+      }
+      if (window.Quarto?.typesetMath) {
+        window.Quarto.typesetMath(note);
+      }
+      // TODO in 1.5, we should make sure this works without a callout special case
+      if (note.classList.contains("callout")) {
+        return note.outerHTML;
+      } else {
+        return note.innerHTML;
+      }
+    }
+  }
+  for (var i=0; i<xrefs.length; i++) {
+    const xref = xrefs[i];
+    tippyHover(xref, undefined, function(instance) {
+      instance.disable();
+      let url = xref.getAttribute('href');
+      let hash = undefined; 
+      if (url.startsWith('#')) {
+        hash = url;
+      } else {
+        try { hash = new URL(url).hash; } catch {}
+      }
+      if (hash) {
+        const id = hash.replace(/^#\/?/, "");
+        const note = window.document.getElementById(id);
+        if (note !== null) {
+          try {
+            const html = processXRef(id, note.cloneNode(true));
+            instance.setContent(html);
+          } finally {
+            instance.enable();
+            instance.show();
+          }
+        } else {
+          // See if we can fetch this
+          fetch(url.split('#')[0])
+          .then(res => res.text())
+          .then(html => {
+            const parser = new DOMParser();
+            const htmlDoc = parser.parseFromString(html, "text/html");
+            const note = htmlDoc.getElementById(id);
+            if (note !== null) {
+              const html = processXRef(id, note);
+              instance.setContent(html);
+            } 
+          }).finally(() => {
+            instance.enable();
+            instance.show();
+          });
+        }
+      } else {
+        // See if we can fetch a full url (with no hash to target)
+        // This is a special case and we should probably do some content thinning / targeting
+        fetch(url)
+        .then(res => res.text())
+        .then(html => {
+          const parser = new DOMParser();
+          const htmlDoc = parser.parseFromString(html, "text/html");
+          const note = htmlDoc.querySelector('main.content');
+          if (note !== null) {
+            // This should only happen for chapter cross references
+            // (since there is no id in the URL)
+            // remove the first header
+            if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
+              note.children[0].remove();
+            }
+            const html = processXRef(null, note);
+            instance.setContent(html);
+          } 
+        }).finally(() => {
+          instance.enable();
+          instance.show();
+        });
+      }
+    }, function(instance) {
+    });
+  }
+      let selectedAnnoteEl;
+      const selectorForAnnotation = ( cell, annotation) => {
+        let cellAttr = 'data-code-cell="' + cell + '"';
+        let lineAttr = 'data-code-annotation="' +  annotation + '"';
+        const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
+        return selector;
+      }
+      const selectCodeLines = (annoteEl) => {
+        const doc = window.document;
+        const targetCell = annoteEl.getAttribute("data-target-cell");
+        const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
+        const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
+        const lines = annoteSpan.getAttribute("data-code-lines").split(",");
+        const lineIds = lines.map((line) => {
+          return targetCell + "-" + line;
+        })
+        let top = null;
+        let height = null;
+        let parent = null;
+        if (lineIds.length > 0) {
+            //compute the position of the single el (top and bottom and make a div)
+            const el = window.document.getElementById(lineIds[0]);
+            top = el.offsetTop;
+            height = el.offsetHeight;
+            parent = el.parentElement.parentElement;
+          if (lineIds.length > 1) {
+            const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+            const bottom = lastEl.offsetTop + lastEl.offsetHeight;
+            height = bottom - top;
+          }
+          if (top !== null && height !== null && parent !== null) {
+            // cook up a div (if necessary) and position it 
+            let div = window.document.getElementById("code-annotation-line-highlight");
+            if (div === null) {
+              div = window.document.createElement("div");
+              div.setAttribute("id", "code-annotation-line-highlight");
+              div.style.position = 'absolute';
+              parent.appendChild(div);
+            }
+            div.style.top = top - 2 + "px";
+            div.style.height = height + 4 + "px";
+            div.style.left = 0;
+            let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+            if (gutterDiv === null) {
+              gutterDiv = window.document.createElement("div");
+              gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+              gutterDiv.style.position = 'absolute';
+              const codeCell = window.document.getElementById(targetCell);
+              const gutter = codeCell.querySelector('.code-annotation-gutter');
+              gutter.appendChild(gutterDiv);
+            }
+            gutterDiv.style.top = top - 2 + "px";
+            gutterDiv.style.height = height + 4 + "px";
+          }
+          selectedAnnoteEl = annoteEl;
+        }
+      };
+      const unselectCodeLines = () => {
+        const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
+        elementsIds.forEach((elId) => {
+          const div = window.document.getElementById(elId);
+          if (div) {
+            div.remove();
+          }
+        });
+        selectedAnnoteEl = undefined;
+      };
+        // Handle positioning of the toggle
+    window.addEventListener(
+      "resize",
+      throttle(() => {
+        elRect = undefined;
+        if (selectedAnnoteEl) {
+          selectCodeLines(selectedAnnoteEl);
+        }
+      }, 10)
+    );
+    function throttle(fn, ms) {
+    let throttle = false;
+    let timer;
+      return (...args) => {
+        if(!throttle) { // first call gets through
+            fn.apply(this, args);
+            throttle = true;
+        } else { // all the others get throttled
+            if(timer) clearTimeout(timer); // cancel #2
+            timer = setTimeout(() => {
+              fn.apply(this, args);
+              timer = throttle = false;
+            }, ms);
+        }
+      };
+    }
+      // Attach click handler to the DT
+      const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
+      for (const annoteDlNode of annoteDls) {
+        annoteDlNode.addEventListener('click', (event) => {
+          const clickedEl = event.target;
+          if (clickedEl !== selectedAnnoteEl) {
+            unselectCodeLines();
+            const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
+            if (activeEl) {
+              activeEl.classList.remove('code-annotation-active');
+            }
+            selectCodeLines(clickedEl);
+            clickedEl.classList.add('code-annotation-active');
+          } else {
+            // Unselect the line
+            unselectCodeLines();
+            clickedEl.classList.remove('code-annotation-active');
+          }
+        });
+      }
+  const findCites = (el) => {
+    const parentEl = el.parentElement;
+    if (parentEl) {
+      const cites = parentEl.dataset.cites;
+      if (cites) {
+        return {
+          el,
+          cites: cites.split(' ')
+        };
+      } else {
+        return findCites(el.parentElement)
+      }
+    } else {
+      return undefined;
+    }
+  };
+  var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+  for (var i=0; i<bibliorefs.length; i++) {
+    const ref = bibliorefs[i];
+    const citeInfo = findCites(ref);
+    if (citeInfo) {
+      tippyHover(citeInfo.el, function() {
+        var popup = window.document.createElement('div');
+        citeInfo.cites.forEach(function(cite) {
+          var citeDiv = window.document.createElement('div');
+          citeDiv.classList.add('hanging-indent');
+          citeDiv.classList.add('csl-entry');
+          var biblioDiv = window.document.getElementById('ref-' + cite);
+          if (biblioDiv) {
+            citeDiv.innerHTML = biblioDiv.innerHTML;
+          }
+          popup.appendChild(citeDiv);
+        });
+        return popup.innerHTML;
+      });
+    }
+  }
+});
+</script>
+<nav class="page-navigation">
+  <div class="nav-page nav-page-previous">
+      <a href="./u1.html" class="pagination-link" aria-label="Course Introduction">
+        <i class="bi bi-arrow-left-short"></i> <span class="nav-page-text"><span class="chapter-number">1</span>&nbsp; <span class="chapter-title">Course Introduction</span></span>
+      </a>          
+  </div>
+  <div class="nav-page nav-page-next">
+      <a href="./u3.html" class="pagination-link" aria-label="Employee Loyalty and Managerial Grid">
+        <span class="nav-page-text"><span class="chapter-number">3</span>&nbsp; <span class="chapter-title">Employee Loyalty and Managerial Grid</span></span> <i class="bi bi-arrow-right-short"></i>
+      </a>
+  </div>
+</nav>
+</div> <!-- /content -->
+
+
+
+
+</body></html>
