@@ -224,7 +224,7 @@ Across levels and functions, leaders need to learn what is now required, interpr
 
 During this unit, we explored Diversity, Equity, and Inclusion (DEI) - the definition and differences of Diversity, Equity, and Inclusion concepts; why DEI practices are important for organizations; and how to make DEI practical for organizations. [The Center for Creative Leadership (CCL)](https://www.ccl.org/articles/leading-effectively-articles/5-powerful-ways-to-take-real-action-on-dei-diversity-equity-inclusion/){target="_blank"} promotes the REAL framework to encourage individuals, teams, and organizations to practice "inclusive leadership". The REAL framework has four steps: Reveal relevant opportunities; Elevate equity; Activate diversity; Lead inclusively.
 
-## Refereneces {.unnumbered}
+## References {.unnumbered}
 
 - Bridger, E. (2018) (Chapter 8) - Employee engagement: A practical introduction.
 - Downey, S., van der Werff, L., Thomas, K., Plaut, V. (2015). The role of diversity practices and inclusion in promoting trust and employee engagement. Journal of Applied Social Psychology, 45, 35-44.
