@@ -17,7 +17,7 @@ This unit is divided into the following topics:
 
 ### Learning Outcomes {.unnumbered}
 
-When you have completed this unit, you should be able to:
+When you have completed this unit, you will be able to:
 
 - Critically reflect upon engagement practices and stewardship responsibilities of leaders in relation to their organization’s human resources (people), including addressing both the task and people factors within an organizational culture.
 - Examine the effectiveness and shortcomings of an organization and its current engagement and stewardship practice.
@@ -176,21 +176,11 @@ Please use the following theoretical model to review this article (p. 332).
 
 ::: {.learning-activity}
 
-To begin this learning activity, watch the following video (_Note: this video is 14 minutes in length_)
-
-[Watch: Color blind or color brave? | Mellody Hobson](https://www.youtube.com/watch?v=oKtALHe3Y9Q){target="_blank"}
-
-{{< video https://www.youtube-nocookie.com/embed/oKtALHe3Y9Q >}}
-
-::: {.prote}
-
-Bleep bloop: The above video was auto embedded. If it was just a link, I added a title. If you don't like the title, change it, and I'll leave it alone if I come across it again.
-
-:::
+To begin this learning activity, watch the following video *Color blind or color brave? | Mellody Hobson*(14 minutes)
 
 <div class="video-container">
 
-<iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/oKtALHe3Y9Q" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+{{< video https://www.youtube-nocookie.com/embed/oKtALHe3Y9Q >}}
 
 </div>
 
@@ -233,14 +223,6 @@ Across levels and functions, leaders need to learn what is now required, interpr
 ## Summary {.unnumbered}
 
 During this unit, we explored Diversity, Equity, and Inclusion (DEI) - the definition and differences of Diversity, Equity, and Inclusion concepts; why DEI practices are important for organizations; and how to make DEI practical for organizations. [The Center for Creative Leadership (CCL)](https://www.ccl.org/articles/leading-effectively-articles/5-powerful-ways-to-take-real-action-on-dei-diversity-equity-inclusion/){target="_blank"} promotes the REAL framework to encourage individuals, teams, and organizations to practice "inclusive leadership". The REAL framework has four steps: Reveal relevant opportunities; Elevate equity; Activate diversity; Lead inclusively.
-
-## Assessment {.unnumbered}
-
-::: {.prote}
-
-No content
-
-:::
 
 ## Refereneces {.unnumbered}
 

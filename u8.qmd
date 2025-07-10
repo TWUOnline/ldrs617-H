@@ -16,7 +16,7 @@ This unit is divided into the following topics:
 
 ### Learning Outcomes {.unnumbered}
 
-When you have completed this unit, you should be able to:
+When you have completed this unit, you will be able to:
 
 - Reflect critically on engagement practices and stewardship responsibilities of leaders in relation to their organization's human resources (people), including addressing both task and people factors in organizational culture.
 - Analyze the effectiveness and shortcomings of an organization's engagement and stewardship practices.
@@ -215,21 +215,13 @@ In Liu et al. article, use the following model to guide your reading. The three 
 
 ::: {.learning-activity}
 
-To begin this learning activity, watch the following video (_Note: this video is 15 minutes in length_)
+To begin this learning activity, watch the following video *3 secrets of resilient people | Lucy Hone* (15 minutes)
 
-[Watch: 3 secrets of resilient people | Lucy Hone](https://www.youtube.com/watch?v=9-5SMpg7Q0k){target="_blank"}
-
-{{< video https://www.youtube-nocookie.com/embed/9-5SMpg7Q0k >}}
-
-::: {.prote}
-
-Bleep bloop: The above video was auto embedded. If it was just a link, I added a title. If you don't like the title, change it, and I'll leave it alone if I come across it again.
-
-:::
+[Watch: ](https://www.youtube.com/watch?v=9-5SMpg7Q0k){target="_blank"}
 
 <div class="video-container">
 
-<iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/9-5SMpg7Q0k" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+{{< video https://www.youtube-nocookie.com/embed/9-5SMpg7Q0k >}}
 
 </div>
 

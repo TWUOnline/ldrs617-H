@@ -15,7 +15,7 @@ This unit is divided into the following topics and a Case Study Analysis & Prese
 
 ### Learning Outcomes {.unnumbered}
 
-When you have completed this unit, you should be able to:
+When you have completed this unit, you will be able to:
 
 - Assess an organization's engagement and stewardship practices and identify its strengths and weaknesses.
 - Ensure high levels of employee loyalty within your organization by using best practices.
@@ -95,21 +95,11 @@ We would like to explore further the Four Basics of Leadership and how they can 
 
 ::: {.learning-activity}
 
-To begin this learning activity, watch the following video (_Note: this video is 18 minutes in length_)
-
-[Watch: The puzzle of motivation](https://www.youtube.com/watch?v=rrkrvAUbU9Y){target="_blank"}
-
-{{< video https://www.youtube-nocookie.com/embed/rrkrvAUbU9Y >}}
-
-::: {.prote}
-
-Bleep bloop: The above video was auto embedded. If it was just a link, I added a title. If you don't like the title, change it, and I'll leave it alone if I come across it again.
-
-:::
+To begin this learning activity, watch the following video *The puzzle of motivation* (18 minutes)
 
 <div class="video-container">
 
-<iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/rrkrvAUbU9Y" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+{{< video https://www.youtube-nocookie.com/embed/rrkrvAUbU9Y >}}
 
 </div>
 
@@ -117,17 +107,17 @@ Bleep bloop: The above video was auto embedded. If it was just a link, I added a
 
 <iframe src="https://create.twu.ca/h5p/wp-admin/admin-ajax.php?action=h5p_embed&id=358" width="928" height="621" frameborder="0" allowfullscreen="allowfullscreen" title="617 Reflect 6.2"></iframe><script src="https://create.twu.ca/h5p/wp-content/plugins/h5p/h5p-php-library/js/h5p-resizer.js" charset="UTF-8"></script>
 
-*Note that this question will help you prepare for session discussion.*
+*Note:* This question will help you prepare for session discussion.
 
 :::
 
-### Activity: Watch and Analyze - Case Study: Employee Motivation and Employee Voice in Healthcare
+<!-- ### Activity: Watch and Analyze - Case Study: Employee Motivation and Employee Voice in Healthcare
 
 ::: {.learning-activity}
 
-- To begin this learning activity, watch the following video (*Note: this video is 32 minutes in length*)
+- To begin this learning activity, watch the following video *The UCHealth Story_Waggl Webinar* (32 minutes)
 
-[Watch: The UCHealth Story_Waggl Webinar](https://www.youtube.com/watch?v=c2Mvjuxmk-Y){target="_blank"} <div class="video-container">
+<div class="video-container">
 
 <iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/c2Mvjuxmk-Y" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
 
@@ -135,9 +125,9 @@ Bleep bloop: The above video was auto embedded. If it was just a link, I added a
 
 - After watching the video, analyze.
 
-*Note that this question will help you prepare for session discussion.*
+*Note:* This question will help you prepare for session discussion.
 
-:::
+::: -->
 
 ## Summary {.unnumbered}
 
