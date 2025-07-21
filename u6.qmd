@@ -111,7 +111,7 @@ To begin this learning activity, watch the following video *The puzzle of motiva
 
 :::
 
-<!-- ### Activity: Watch and Analyze - Case Study: Employee Motivation and Employee Voice in Healthcare
+<!-- #11 ### Activity: Watch and Analyze - Case Study: Employee Motivation and Employee Voice in Healthcare
 
 ::: {.learning-activity}
 

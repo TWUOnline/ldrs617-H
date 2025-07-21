@@ -156,7 +156,7 @@ In order to determine one of the routes to implementing these concepts in the wo
 
 Please use the following framework to review this article (p.41).
 
-![](assets/u9/inclusion.JPG)
+![](assets/u9/diversity.gif)
 
 :::
 
@@ -168,7 +168,7 @@ Please use the following framework to review this article (p.41).
 
 Please use the following theoretical model to review this article (p. 332).
 
-![](assets/u9/csr.JPG)
+![](assets/u9/implement.gif)
 
 :::
 
