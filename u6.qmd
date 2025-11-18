@@ -32,7 +32,7 @@ Most organizations strive to employ business leaders who set clear goals, commun
 
 Unfortunately, surveys show that something critical is often missing from the equation. A number of surveys conducted among millions of workers indicate that "feeling appreciated" is of great importance to them. In fact, it is ranked #1, #2, or #3, together with "doing work that has value" and "working for an employer that I respect."
 
-Even so, a study conducted by the [O. C. Tanner Company](http://www.octanner.ca/insight/client-stories/){target="_blank"} indicates that 74% of leaders worldwide still don’t practice recognition with their employees. Some of the study’s other noteworthy points are:
+Even so, a study conducted by the [O. C. Tanner Company](https://www.octanner.com/){target="_blank"} indicates that 74% of leaders worldwide still don’t practice recognition with their employees. Some of the study’s other noteworthy points are:
 
 - 65% of respondents reported that they were not recognized at all in the preceding year.
 - 79% of people leaving an organization reported "lack of appreciation" as a key reason for their departure.
@@ -145,7 +145,7 @@ Employee recognition is the way organizations show how they value their employee
   - Increase employee engagement
   - Encourage employees for high performance
 
-O.C. Tanner (https://www.thanks.com/why-thanks){target="_blank"} studied employee engagement and how managers can tailor their workplaces to promote it. An employee survey conducted by O.C. Tanner (asked employees the following question - "What is the most important thing that your manager or company currently does that would cause you to produce great work?")
+O.C. Tanner [https://www.thanks.com/why-thanks](https://www.thanks.com/why-thanks){target="_blank"} studied employee engagement and how managers can tailor their workplaces to promote it. An employee survey conducted by O.C. Tanner (asked employees the following question - "What is the most important thing that your manager or company currently does that would cause you to produce great work?")
 
 Respondents answered in their own words, providing a variety of responses, but a clear pattern emerged. 37% of respondents said that more personal recognition would encourage them to produce better work more often.
 
@@ -153,7 +153,7 @@ Many themes were provided; however, autonomy and inspiration surfaced, recogniti
 
 By narrowing in on several statements in the Great Place to Work® Trust Index™ survey that measures how much employees feel recognized at work, we were able to see the impact of recognition culture on employee experience.
 
-Great Place to Work [https://www.greatplacetowork.com/solutions/employee-surveys](https://www.greatplacetowork.com/solutions/employee-surveys){target="_blank"} analyzed 1.7 million employee survey responses gathered between 2018 and 2020 across small, mid-sized and large companies. They concluded
+[Great Place to Work](https://www.greatplacetowork.com/solutions/employee-surveys){target="_blank"} analyzed 1.7 million employee survey responses gathered between 2018 and 2020 across small, mid-sized and large companies. They concluded
 
 - Recognition makes employees feel promotions are fair, spurs innovation and extra effort.
 - After comparing the overall experience of employees who received recognition to those who don’t, we found that recognition was strongly tied to several areas of positive company culture.

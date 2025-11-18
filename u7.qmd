@@ -32,7 +32,7 @@ Online resources will be provided throughout this unit.
 
 ### Definition and Types of Crises {.unnumbered}
 
-A "crisis" involves a disruption of an individual's/organization’s normal or stable state. More specifically, a crisis occurs when a person/organization faces an obstacle to important life goals that is, for a time, insurmountable through the utilization of his customary methods of problem-solving. Source: [catholiccharitiesla.org](http://catholiccharitiesla.org/wp-content/uploads/Crisis-Intervention-An-Overview-MH-11-06.pdf){target="_blank"}
+A "crisis" involves a disruption of an individual's/organization’s normal or stable state. More specifically, a crisis occurs when a person/organization faces an obstacle to important life goals that is, for a time, insurmountable through the utilization of his customary methods of problem-solving. (Source: [catholiccharitiesla.org](http://catholiccharitiesla.org/wp-content/uploads/Crisis-Intervention-An-Overview-MH-11-06.pdf){target="_blank"})
 
 Crises are usually categorized as being either situational or maturational. Situational crises involve an unexpected event (such as COVID-19) that is usually beyond the individual's/organization’s control. Examples of situational crises include natural disasters, loss of a job, assault, and the sudden death of a loved one. Maturational crises occur when a person is unable to cope with the natural process of development. Maturational crises usually occur at times of transition, such as when the first child is born, when a child reaches adolescence, and when the head-of-the-household retires.
 
@@ -61,8 +61,18 @@ In the Pan American Health Organization’s report (p. 2), the key principles go
 
 The Framework consists of four domains and four planning areas under each one of the domains:
 
-1. The four domains - Model of care: Interventions in response to COVID-19 outbreaks; Governance: Strategies for the Response to the epidemic; Organizational and management: Management capacity and conditions for the response to the epidemic; Financial allocations: Allocation of resources for the response to the epidemic. Under each domain, there would be four factors involved in the intervention planning.
-2. The four planning areas under each one of the domains a. Attributes adapted to the COVID-19 emergency. b. Essential actions for each attribute. c. Interventions according to the evolution of the emergency. d. Tools and instruments that support the verification of the implementation of actions and interventions for each attribute.
+1. The four domains:
+   a) Model of care: Interventions in response to COVID-19 outbreaks; 
+   b) Governance: Strategies for the Response to the epidemic; 
+   c) Organizational and management: Management capacity and conditions for the response to the epidemic; 
+   d) Financial allocations: Allocation of resources for the response to the epidemic.<br>
+   Under each domain, there would be four factors involved in the intervention planning.
+
+2. The four planning areas under each one of the domains:
+   a) Attributes adapted to the COVID-19 emergency. 
+   b) Essential actions for each attribute. 
+   c) Interventions according to the evolution of the emergency. 
+   d) Tools and instruments that support the verification of the implementation of actions and interventions for each attribute.
 
 The framework is a useful reference for crisis management in any healthcare organization such as COVID-19. Please refer to this week’s assigned article for more details.
 
@@ -88,13 +98,7 @@ During COVID-19, 5 national virtual clinics in Mexico provided daily online mind
 
 - Read the assigned article by "Real-Ramirez et al." entitled Well-being status and post-traumatic stress symptoms in health workers attending mindfulness sessions during the early stage of the COVID-19 epidemic in Mexico.
 
-Real-Ramirez, J., Garcia-Bella, L., Rbles-Garcia, R., Martinez, M., Adame-Rivas, K., Ralderas-Pliego, B., Garcia-Alfaro, C., Perez-Cabanas, E., Sierra-Medina, S., Romero-Gonzalez, M., Alcocer-Castillejos, N. (2020). [Well-being status and post-traumatic stress symptoms in health workers attending mindfulness sessions during the early stage of the COVID-19 epidemic in Mexico](http://doi/10.17711/SM.0185-3325.2020.041){target="_blank"}. Salud Mental, 43(6), 303-310.
-
-::: {.prote}
-
-above link is dead
-
-:::
+Real-Ramirez, J., Garcia-Bella, L., Rbles-Garcia, R., Martinez, M., Adame-Rivas, K., Ralderas-Pliego, B., Garcia-Alfaro, C., Perez-Cabanas, E., Sierra-Medina, S., Romero-Gonzalez, M., Alcocer-Castillejos, N. (2020). [*Well-being status and post-traumatic stress symptoms in health workers attending mindfulness sessions during the early stage of the COVID-19 epidemic in Mexico*](https://revistasaludmental.mx/index.php/salud_mental/article/view/SM.0185-3325.2020.041){target="_blank"}. Salud Mental, 43(6), 303-310.
 
 - Next reflect on the following questions.
 
@@ -172,4 +176,4 @@ How can healthcare institutions maximize employee engagement and stewardship dur
 integrated health service delivery networks to COVID-19. [https://iris.paho.org/bitstream/handle/10665.2/52269/PAHOIMSHSSHSCOVID-19200021_eng.pdf?sequence=1&isAllowed=y](https://iris.paho.org/bitstream/handle/10665.2/52269/PAHOIMSHSSHSCOVID-19200021_eng.pdf?sequence=1&isAllowed=y){target="_blank"}
 - Peters, J. (2019). Employee Engagement: Creating High Positive Energy at Work (eBook).
 - Poelmann, F., Koceter, T., Steinkamp, P., Vriens, M., Verhoeven, B., Kruijff, S. (2021). The immediate impact of the Covonavirus disease 2019 (COVID-19) pandemic on burn-out, work engagement, and surgical training in the Netherlands. Elservier Inc. 170(3), 719-726. [https://doi.org/10.1016/j.surg.2021.02.061](https://doi.org/10.1016/j.surg.2021.02.061){target="_blank"}
-- Real-Ramirez, J., Garcia-Bella, L., Rbles-Garcia, R., Martinez, M., Adame-Rivas, K., Ralderas-Pliego, B., Garcia-Alfaro, C., Perez-Cabanas, E., Sierra-Medina, S., Romero-Gonzalez, M., Alcocer-Castillejos, N. (2020). Well-being status and post-traumatic stress symptoms in health workers attending mindfulness sessions during the early stage of the COVID-19 epidemic in Mexico. Salud Mental, 43(6), 303-310. [http://doi/10.17711/SM.0185-3325.2020.041](http://doi/10.17711/SM.0185-3325.2020.041){target="_blank"}
+- Real-Ramirez, J., Garcia-Bella, L., Rbles-Garcia, R., Martinez, M., Adame-Rivas, K., Ralderas-Pliego, B., Garcia-Alfaro, C., Perez-Cabanas, E., Sierra-Medina, S., Romero-Gonzalez, M., Alcocer-Castillejos, N. (2020). Well-being status and post-traumatic stress symptoms in health workers attending mindfulness sessions during the early stage of the COVID-19 epidemic in Mexico. Salud Mental, 43(6), 303-310.

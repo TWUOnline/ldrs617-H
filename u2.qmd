@@ -11,7 +11,7 @@ During this unit, you will be introduced to the concept of loyalty and its relat
 This unit is divided into the following topics:
 
 1. The Fifth P of marketing;
-2. The Tao of Loyalty;
+2. <span class="nolink">The Tao of Loyalty</span>;
 3. Loyalty Segmentation;
 4. The Eleven Tao Factors.
 
@@ -54,7 +54,7 @@ As a result, businesses and organizations are forced to be more creative and inn
 
 ### So... What is the fifth "P"? {.unnumbered}
 
-With the fast-changing market, these are no longer adequate to run and grow a business. Ajit Rao, in his book, "The Tao of Loyalty" (2006), suggests a critical fifth "P" - **People**, be added to the list, and that it needs to take precedence over the other four "P"s of marketing. As the world gets smaller, technology and innovation are now available to the masses. Our people, our truly loyal employees, are the key for organization to distinguish themselves in the marketplace.
+With the fast-changing market, these are no longer adequate to run and grow a business. Ajit Rao, in his book, "<span class="nolink">The Tao of Loyalty</span>" (2006), suggests a critical fifth "P" - **People**, be added to the list, and that it needs to take precedence over the other four "P"s of marketing. As the world gets smaller, technology and innovation are now available to the masses. Our people, our truly loyal employees, are the key for organization to distinguish themselves in the marketplace.
 
 Rao suggests "great experiences" are now critical in building customer/patient loyalty. The other four "P"s may bring the customer/patient in, but it will be their experience that will keep them. This "great experience" cannot happen without highly committed and loyal employees and every level of the organization.
 
@@ -88,7 +88,7 @@ An organization's key challenge is measuring, developing, and managing its emplo
 
 **Behavioral:** The employee’s actions and/or reactions to an object or event. (external)
 
-This is where Rao introduces his concept of the Tao of Loyalty. The Tao is a school of Chinese philosophy that teaches that life is full of contradictions, such as male and female, hot and cold, soft and hard. It is through understanding these contradictions that one can better manage and respond to life. Employee engagement within organizations is an understanding of the contradiction between the emotional and behavioral aspects of loyalty. Using the Tao of Loyalty concept, Rao measures and manages the loyalty levels of their employees.
+This is where Rao introduces his concept of <span class="nolink">the Tao of Loyalty</span>. The Tao is a school of Chinese philosophy that teaches that life is full of contradictions, such as male and female, hot and cold, soft and hard. It is through understanding these contradictions that one can better manage and respond to life. Employee engagement within organizations is an understanding of the contradiction between the emotional and behavioral aspects of loyalty. Using <span class="nolink">the Tao of Loyalty</span> concept, Rao measures and manages the loyalty levels of their employees.
 
 > "Those employees who feel emotional contentment in the workplace, feeling of doing one’s personal best to address the organization’s concerns as one’s own, a feeling of pride that the organization brings out the best in them as individuals as well as professionals, and are also willing to stay in the organization for longer periods of time" (Rao, 2006, p. 39)
 
@@ -155,7 +155,7 @@ In the case of emotional loyalty, the question is asked from the perspective of,
 
 The construct of employee engagement consists of personal and professional components (Truss, Delbridge, Alfes, Shantz, Soane, 2014). A combination of "job satisfaction, job involvement, and affective organizational commitment" (Newman et al., 2010). Despite relational contexts being undervalued in employee engagement practices, employee engagement thrives in some relationships and wilts in others. "Relationships affect how work gets done –how individuals and teams coordinate, share knowledge, and accomplish tasks" (Bechky, 2006, as cited in Truss et.al., 2014).
 
-The relational dimensions of personal engagement at work include meaningfulness (deepened purposes and heightened belongingness), safety (holding environments and group patterns of interaction), and availability (energizing and high-quality connections and interactions, emotional relief, and depletion (to feel for themselves and others).
+The relational dimensions of personal engagement at work include meaningfulness (deepened purposes and heightened belongingness), safety (holding environments and group patterns of interaction), and availability (energizing and high-quality connections and interactions), emotional relief, and depletion (to feel for themselves and others).
 
 Truss et.al. (2014) also point out that three constructs are highly associated with employee engagement: engagement, burnout, and workaholism. In Schaufeli's study (2008), he showed that rather than being three of a kind, workaholism, burnout, and engagement are three different types of employee well-being factors.
 
@@ -163,4 +163,4 @@ Truss et.al. (2014) also point out that three constructs are highly associated w
 
 - Peters, J. (2019). Chapter 1. Employee engagement: Creating high positive energy at work (eBook). KR Publishing company.
 - Bridger, E. (2018). Chapter 1. Employee engagement: A practical introduction. Kogan Page Limited.
-- LDRS 617 W2 mini-lecture notes. Unpublished manuscript. Master of Arts in Leadership. Trinity Western University.
+<!-- - LDRS 617 W2 mini-lecture notes. Unpublished manuscript. Master of Arts in Leadership. Trinity Western University. -->

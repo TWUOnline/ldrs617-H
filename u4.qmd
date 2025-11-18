@@ -33,7 +33,7 @@ Online resources will be provided throughout this unit.
 
 A company's leadership plays a critical role in creating an environment where employees can perform well. Good leadership provides opportunities for positive engagement experiences in three facets: intellectual, social, and affective (ISA) engagement.
 
-Full Spectrum Leadership (Peters, p. 152) was introduced by Richard Barrett (2011) in his book "The New Leadership Paradigm" and researched and embedded into full-scale leadership development programs by the Barrett Values Centre. Full Spectrum Leadership is about mastering and displaying the attributes of the seven levels of organizational consciousness: (also see [this link](https://lets-talk-more.com/full-spectrum-leadership/){target="_blank"}, para(s). 1-5)
+Full Spectrum Leadership (Peters, p. 152) was introduced by Richard Barrett (2011) in his book "The New Leadership Paradigm" and researched and embedded into full-scale leadership development programs by the Barrett Values Centre. Full Spectrum Leadership is about mastering and displaying the attributes of the seven levels of organizational consciousness: (also see [*How to Lead From Full-Spectrum Values*](https://www.clearchangegroup.com/lead-full-spectrum-values/){target="_blank"}, para(s). 1-5)
 
 1. Survival Level: mastering survival consciousness by focusing on financial stability and employee health and safety (both physical and psychological).
 2. Relationship Level: mastering relationship consciousness by focusing on open communication, employee recognition, and customer satisfaction.
@@ -43,7 +43,7 @@ Full Spectrum Leadership (Peters, p. 152) was introduced by Richard Barrett (201
 6. Making a Difference Level: mastering making a difference consciousness by building strategic alliances with like‐minded partners, developing mentoring, coaching and leadership development programs for their managers and leaders, and embracing environmental stewardship.
 7. Service Level: mastering service consciousness by focusing on social responsibility, ethics, global thinking, and keeping a long‐term perspective on their business and its impact on future generations.
 
-Each level of consciousness has a corresponding leadership style and each leadership style is governed by certain primary motivations. Primary motivations are the immediate and conscious focus of the leader, which will critically determine where his/her energy will be focused. Here’s a visual representation: (Source from [Let's - talk](https://lets-talk-more.com/full-spectrum-leadership/){target="_blank"}).
+Each level of consciousness has a corresponding leadership style and each leadership style is governed by certain primary motivations. Primary motivations are the immediate and conscious focus of the leader, which will critically determine where his/her energy will be focused. Here’s a visual representation: (Source from [*How to Lead From Full-Spectrum Values*](https://www.clearchangegroup.com/lead-full-spectrum-values/){target="_blank"}).
 
 The most successful leaders are those who have learned to master all levels of consciousness. They create a climate of trust, have the ability to manage complexity, and can respond or rapidly adapt to all situations, all the while keeping a strong and sustainable vision of the future. People that work with full spectrum leaders operate with honesty and integrity, because they are encouraged to do so. The leaders act as role-models and they set up systems and processes that encourage ethical behavior, collaboration and effort towards common good.
 
@@ -105,19 +105,20 @@ After reading the topic about MBS leadership, reflect on the following questions
 An organization's culture plays an important role. Think about the impact of culture on employee performance and satisfaction using the following. An organization's culture plays a major role in employee engagement. The culture of an organization may be supportive/unsupportive or positive/negative. In organizations with a positive culture, employees are rewarded and an enabling environment is created where they can grow, develop, and perform at their best (Robbins & Judge, 2012).
 
 View the graph below to understand the possible dimensions of organizational culture.
-![](assets/u4/1fig.jpg "Organizations culture diagram")
+
+![](assets/u4/1fig.jpg "Organizations culture diagram"){.lightbox}
 
 _Source: Robins, S., Coulter, M. (2007). Organizational culture and environment: The constraints. Management (11th Ed.), (p. 3). US: Prentice Hall Publishing.7_
 
 The following graph, is a to understand the role organizational culture plays in employee engagement and job satisfaction.
 
-![](assets/u4/2fig.JPG "Organizations culture - Organizational behavior")
+![](assets/u4/2fig.JPG "Organizations culture - Organizational behavior"){.lightbox}
 
 _Source: Source: Robins, S., Judge, T. (2011). Organizational culture. in Organizational Behavior (14th Ed.), Power Point Slides (p.18). US: Prentice Hall Publishing._
 
 The third graph is shown to help you understand the complexity of leadership, including self-awareness and leadership style in the process of changing organizational culture.
 
-![](assets/u4/3fig.JPG "Leadership complexity diagram")
+![](assets/u4/3fig.JPG "Leadership complexity diagram"){.lightbox}
 
 _Source: Crowell, D. (2016). Complexity leadership: Nursing’s role in healthcare delivery (2nd Ed.). (page 5). F.A. Advis Company._ [https://eds.a.ebscohost.com](https://eds.a.ebscohost.com/eds/ebookviewer/ebook/bmxlYmtfXzEwODMxMTBfX0FO0?sid=710738ed-2932-46cb-b502-e0937a42006f@sessionmgr4007&vid=0&format=EB&rid=7){target="_blank"}
 
@@ -140,7 +141,7 @@ The success of any organization and its employee engagement ultimately hinges on
 ## References {.unnumbered}
 
 - Ariussanto, K., Tarigani, Z., Sitepu, R., & Singh, S. (2020). Leadership style, employee engagement, and work environment to employee performance in manufacturing companies. SHS Web of Conferences, 76(01020). [https://doi.org/10.1051/shsconf/20207601020](https://doi.org/10.1051/shsconf/20207601020){target="_blank"}
-- Block, P. (2013). Stewardship: Choosing service over self-interest (2nd ed.). Berrett-Koehler Publishers. [https://www.bkconnection.com/static/Stewardship_2nd_EXCERPT.pdf](https://www.bkconnection.com/static/Stewardship_2nd_EXCERPT.pdf){target="_blank"}
+- Block, P. (2013). Stewardship: Choosing service over self-interest (2nd ed.). Berrett-Koehler Publishers. <!--[https://www.bkconnection.com/static/Stewardship_2nd_EXCERPT.pdf](https://www.bkconnection.com/static/Stewardship_2nd_EXCERPT.pdf){target="_blank"}-->
 - Bridger, E. (2018). Employee engagement: A practical introduction.
 - Grimm, R. (2017). The link between leadership style and job satisfaction in the Don Civilian Workforce. Doctorate dissertation, Liberty University [https://digitalcommons.liberty.edu/cgi/viewcontent.cgi?referer=https://scholar.google.com/&httpsredir=1&article=2696&context=doctoral](https://digitalcommons.liberty.edu/cgi/viewcontent.cgi?referer=https://scholar.google.com/&httpsredir=1&article=2696&context=doctoral){target="_blank"}
 - Peregrym, D. (2011). The consideration of spiritual leadership. Summary of [Unpublished doctoral dissertation]. Trinity Western University.

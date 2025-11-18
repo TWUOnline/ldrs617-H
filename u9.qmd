@@ -44,7 +44,9 @@ Diversity can be defined as the presence of differences. It can include demograp
 
 This information is often embedded in HR and talent data and can be related to gender, race, ethnicity, sexual orientation, education, socio-economic status, experience, skills, certifications, and geographical location. This data is sometimes found in your core systems, like your HR or your learning management system, other times it’s found in surveys or qualitative data.
 
-**How to measure diversity in your organization?** To be informative and actionable, this information has to come together into one, unified data set, which is very complex to do. Once one has access to the data, and it is being constantly fed and updated, one can develop a better understanding of how you are delivering on your diversity, equity, and inclusion goals.
+#### How to measure diversity in your organization? {.unnumbered} 
+
+To be informative and actionable, this information has to come together into one, unified data set, which is very complex to do. Once one has access to the data, and it is being constantly fed and updated, one can develop a better understanding of how you are delivering on your diversity, equity, and inclusion goals.
 
 ### What is equity? {.unnumbered}
 
@@ -56,7 +58,9 @@ Equity involves looking at all processes in your business - from hiring, firing,
 
 While diversity is about differences, inclusion is about embracing those differences. Inclusion is the deliberate action aimed at creating a workplace culture where all differences are welcomed, accepted, and appreciated. It’s about creating an environment where people feel valued, leveraged, and welcome. In an inclusive organization, all people are respected and appreciated for their unique contributions. You can spend hundreds of thousands or millions even on building a diverse workforce, but if you don’t invest in the inclusion practice at your organization, you’re missing out.
 
-**How to measure inclusion at your organization?** Information about inclusiveness tends to be driven by experience data and surveys which can be mostly qualitative; however, can also exist in a hybrid where qualitative and quantitative data are combined.
+#### How to measure inclusion at your organization? {.unnumbered}
+
+Information about inclusiveness tends to be driven by experience data and surveys which can be mostly qualitative; however, can also exist in a hybrid where qualitative and quantitative data are combined.
 
 While diversity tends to be objectively assessed (how many, where), inclusion is more qualitative. Based on personal experience. Inclusion is about the lived experience of people and groups within your organization. It involves asking questions and observing people and processes with a critical lens. It’s about experience, perceptions, and feelings, and it’s necessary to create the right environment.
 
@@ -125,8 +129,9 @@ Last on the list, but the key to sustainability, well-being, employment opportun
 - Grievances;
 - Health costs;
 - Medical leave/disability;
-- Presenteeism.
-- Workplace injuries and accidents, and Work time lost.
+- Presenteeism;
+- Workplace injuries and accidents;
+- and Work time lost
 
 ### Activity: Reflect about implementing DEI - Questions to Consider
 
@@ -146,7 +151,7 @@ Within the previous topic, we discussed what diversity is and what inclusion mea
 
 Diversity and inclusion (D&I) is challenging to implement despite its clear benefits. There are already many companies that place a high priority on diversity and inclusion, but that belief is not widespread. Most employees agree that their manager encourages the concepts of an inclusive workplace, but only 40 percent report their manager takes action in that direction. See [https://www.achievers.com/blog/diversity-and-inclusion/](https://www.achievers.com/blog/diversity-and-inclusion/){target="_blank"}.
 
-In order to determine one of the routes to implementing these concepts in the workplace, you must view Learning activity 9.3 and read Downey et al. 's article which explains how trust and employee engagement are both crucial to fostering diversity and inclusion.
+In order to determine one of the routes to implementing these concepts in the workplace, you must view Learning activity 9.3.1 and read Downey et al. 's article which explains how trust and employee engagement are both crucial to fostering diversity and inclusion.
 
 ### Activity: Reading - The role of diversity practices and inclusion in promoting trust and employee engagement
 
@@ -164,7 +169,7 @@ Please use the following framework to review this article (p.41).
 
 ::: {.learning-activity}
 
-- In this learning activity, you will read the assigned article by "Simpson et al." on "How co-creation increases employee corporate social responsibility and organizational engagement: The moderating role of self-construal".
+- In this learning activity, you will read the assigned article by ["Simpson et al."](https://onlinelibrary-wiley-com.twu.idm.oclc.org/doi/full/10.1111/jasp.12273){target="_blank"} on "How co-creation increases employee corporate social responsibility and organizational engagement: The moderating role of self-construal".
 
 Please use the following theoretical model to review this article (p. 332).
 
@@ -192,7 +197,7 @@ To begin this learning activity, watch the following video *Color blind or color
 
 ## The REAL framework
 
-*Source: [Center for Creative Leadership](https://www.ccl.org/articles/leading-effectively-articles/5-powerful-ways-to-take-real-action-on-dei-diversity-equity-inclusion/){target="_blank"}.-Para 1.*
+*Source: [Center for Creative Leadership](https://www.ccl.org/articles/leading-effectively-articles/5-powerful-ways-to-take-real-action-on-dei-diversity-equity-inclusion/){target="_blank"} - Para 1.*
 
 **1. Reveal relevant opportunities** (paras. 4-6).
 
