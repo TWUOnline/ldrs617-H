@@ -66,7 +66,7 @@ An environment where employees feel safe and nurtured is created through the man
 
 ::: {.learning-activity}
 
-- After reading the topic Tao of Loyalty Concepts and Employee Loyalty, reflect on the following questions.
+After reading the topic Tao of Loyalty Concepts and Employee Loyalty, reflect on the following questions.
 
 <iframe src="https://create.twu.ca/h5p/wp-admin/admin-ajax.php?action=h5p_embed&id=355" width="804" height="745" frameborder="0" allowfullscreen="allowfullscreen" title="617 Reflect 3.1"></iframe><script src="https://create.twu.ca/h5p/wp-content/plugins/h5p/h5p-php-library/js/h5p-resizer.js" charset="UTF-8"></script>
 
@@ -132,7 +132,7 @@ Use the following diagram to examine factors involved in the relationship betwee
 
 ::: {.learning-activity}
 
-- Reading the article (Assigned Article #2) linked below will help you better understand the topic of staff retention. An investigation into employee motivation and job satisfaction was conducted at a foreign exchange bank as a predictor of staff retention.
+Reading the article (Assigned Article #2) linked below will help you better understand the topic of staff retention. An investigation into employee motivation and job satisfaction was conducted at a foreign exchange bank as a predictor of staff retention.
 
 *Please note that you will need to log in with the institution credentials to access the full article.*
 

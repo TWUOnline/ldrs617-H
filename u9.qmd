@@ -80,7 +80,7 @@ All of this points to an imperative to strive for belonging in the workplace. Es
 
 ::: {.learning-activity}
 
-- In this learning activity, you will reflect on the learned topic.
+In this learning activity, you will reflect on the learned topic.
 
 <iframe src="https://create.twu.ca/h5p/wp-admin/admin-ajax.php?action=h5p_embed&id=373" width="928" height="901" frameborder="0" allowfullscreen="allowfullscreen" title="617 Questions to consider 9.1"></iframe><script src="https://create.twu.ca/h5p/wp-content/plugins/h5p/h5p-php-library/js/h5p-resizer.js" charset="UTF-8"></script>
 
@@ -137,7 +137,7 @@ Last on the list, but the key to sustainability, well-being, employment opportun
 
 ::: {.learning-activity}
 
-- In this learning activity, you will reflect on the learned topic.
+In this learning activity, you will reflect on the learned topic.
 
 <iframe src="https://create.twu.ca/h5p/wp-admin/admin-ajax.php?action=h5p_embed&id=374" width="928" height="985" frameborder="0" allowfullscreen="allowfullscreen" title="617 Questions to consider 9.2"></iframe><script src="https://create.twu.ca/h5p/wp-content/plugins/h5p/h5p-php-library/js/h5p-resizer.js" charset="UTF-8"></script>
 
@@ -157,7 +157,7 @@ In order to determine one of the routes to implementing these concepts in the wo
 
 ::: {.learning-activity}
 
-- In this learning activity, you will read the assigned article by "Downey et al." on "The role of diversity practices and inclusion in promoting trust and employee engagement".
+In this learning activity, you will read the assigned article by "Downey et al." on "The role of diversity practices and inclusion in promoting trust and employee engagement".
 
 Please use the following framework to review this article (p.41).
 
@@ -169,7 +169,7 @@ Please use the following framework to review this article (p.41).
 
 ::: {.learning-activity}
 
-- In this learning activity, you will read the assigned article by ["Simpson et al."](https://onlinelibrary-wiley-com.twu.idm.oclc.org/doi/full/10.1111/jasp.12273){target="_blank"} on "How co-creation increases employee corporate social responsibility and organizational engagement: The moderating role of self-construal".
+In this learning activity, you will read the assigned article by ["Simpson et al."](https://onlinelibrary-wiley-com.twu.idm.oclc.org/doi/full/10.1111/jasp.12273){target="_blank"} on "How co-creation increases employee corporate social responsibility and organizational engagement: The moderating role of self-construal".
 
 Please use the following theoretical model to review this article (p. 332).
 
@@ -189,7 +189,7 @@ To begin this learning activity, watch the following video *Color blind or color
 
 </div>
 
-- After completing the activity above, reflect and include your analysis in this week’s Compendium.
+After completing the activity above, reflect and include your analysis in this week’s Compendium.
 
 <iframe src="https://create.twu.ca/h5p/wp-admin/admin-ajax.php?action=h5p_embed&id=375" width="928" height="1195" frameborder="0" allowfullscreen="allowfullscreen" title="617 Reflect 9.5"></iframe><script src="https://create.twu.ca/h5p/wp-content/plugins/h5p/h5p-php-library/js/h5p-resizer.js" charset="UTF-8"></script>
 
@@ -197,7 +197,7 @@ To begin this learning activity, watch the following video *Color blind or color
 
 ## The REAL framework
 
-*Source: [Center for Creative Leadership](https://www.ccl.org/articles/leading-effectively-articles/5-powerful-ways-to-take-real-action-on-dei-diversity-equity-inclusion/){target="_blank"} - Para 1.*
+<!-- *Source: [Center for Creative Leadership](https://www.ccl.org/articles/leading-effectively-articles/5-powerful-ways-to-take-real-action-on-dei-diversity-equity-inclusion/){target="_blank"} - Para 1.* -->
 
 **1. Reveal relevant opportunities** (paras. 4-6).
 

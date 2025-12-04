@@ -51,7 +51,7 @@ The most successful leaders are those who have learned to master all levels of c
 
 ::: {.learning-activity}
 
-- Reflect on the seven levels of the full spectrum of leadership based on your reading from the topic and respond to the following questions.
+Reflect on the seven levels of the full spectrum of leadership based on your reading from the topic and respond to the following questions.
 
 <iframe src="https://create.twu.ca/h5p/wp-admin/admin-ajax.php?action=h5p_embed&id=366" width="928" height="608" frameborder="0" allowfullscreen="allowfullscreen" title="617 Questions to consider 4.1"></iframe><script src="https://create.twu.ca/h5p/wp-content/plugins/h5p/h5p-php-library/js/h5p-resizer.js" charset="UTF-8"></script>
 
@@ -96,7 +96,7 @@ After reading the topic about MBS leadership, reflect on the following questions
 
 <iframe src="https://create.twu.ca/h5p/wp-admin/admin-ajax.php?action=h5p_embed&id=357" width="928" height="717" frameborder="0" allowfullscreen="allowfullscreen" title="Learning Activity 617 Reflect 4.2"></iframe><script src="https://create.twu.ca/h5p/wp-content/plugins/h5p/h5p-php-library/js/h5p-resizer.js" charset="UTF-8"></script>
 
-- Compare your reflection results with to those from the first learning activity in this unit.
+Compare your reflection results with to those from the first learning activity in this unit.
 
 :::
 
@@ -126,7 +126,7 @@ _Source: Crowell, D. (2016). Complexity leadership: Nursing’s role in healthca
 
 ::: {.learning-activity}
 
-- You have learned about Organizational culture, Leadership, and Employee Performance and Satisfaction as a potential TSL leader. Additionally have learned the skills to observe and examine the signs of engagement, disengagement, culture, MBS leadership, and your leadership style. Answer to the following questions.
+You have learned about Organizational culture, Leadership, and Employee Performance and Satisfaction as a potential TSL leader. Additionally have learned the skills to observe and examine the signs of engagement, disengagement, culture, MBS leadership, and your leadership style. Answer to the following questions.
 
 <iframe src="https://create.twu.ca/h5p/wp-admin/admin-ajax.php?action=h5p_embed&id=360" width="928" height="727" frameborder="0" allowfullscreen="allowfullscreen" title="617 Reflect 4.3"></iframe><script src="https://create.twu.ca/h5p/wp-content/plugins/h5p/h5p-php-library/js/h5p-resizer.js" charset="UTF-8"></script>
 
@@ -136,7 +136,7 @@ _Source: Crowell, D. (2016). Complexity leadership: Nursing’s role in healthca
 
 The success of any organization and its employee engagement ultimately hinges on those who lead and manage the team/company/organization. In this unit, the definition of MBS and their functions are clearly defined and discussed in Topic 1 and Topic 2. The identification and declaration of an organization’s mission/values/purpose is not enough.
 
- The leadership team of any organization must embrace, encourage, and model to their employees within the organization and to the key external stakeholders that include the customer, investors, suppliers, and community at large. In addition, the HR for organizations plays a critical role to ensure the functions of the leadership team can be implemented for effective employee engagement/loyalty/culture for the organization. As a potential TSL leader, your leadership skills can be practiced at any level regardless of the title you have. They are important skills to have because a good leader can bring out the best abilities in his/her team members and motivate them to work together in achieving a shared goal. The outcome of good leadership generates positive and meaningful employee engagement and corporate culture for all employees and the organization.
+The leadership team of any organization must embrace, encourage, and model to their employees within the organization and to the key external stakeholders that include the customer, investors, suppliers, and community at large. In addition, the HR for organizations plays a critical role to ensure the functions of the leadership team can be implemented for effective employee engagement/loyalty/culture for the organization. As a potential TSL leader, your leadership skills can be practiced at any level regardless of the title you have. They are important skills to have because a good leader can bring out the best abilities in his/her team members and motivate them to work together in achieving a shared goal. The outcome of good leadership generates positive and meaningful employee engagement and corporate culture for all employees and the organization.
 
 ## References {.unnumbered}
 

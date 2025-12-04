@@ -49,7 +49,7 @@ According to Gostick and Elton, organizations that can provide managers with a f
 
 ::: {.learning-activity}
 
-- In this learning activity, you will reflect on the learned topic.
+In this learning activity, you will reflect on the learned topic.
 
 <iframe src="https://create.twu.ca/h5p/wp-admin/admin-ajax.php?action=h5p_embed&id=356" width="928" height="877" frameborder="0" allowfullscreen="allowfullscreen" title="617 Reflect 6.1"></iframe><script src="https://create.twu.ca/h5p/wp-content/plugins/h5p/h5p-php-library/js/h5p-resizer.js" charset="UTF-8"></script>
 
@@ -95,7 +95,7 @@ We would like to explore further the Four Basics of Leadership and how they can 
 
 ::: {.learning-activity}
 
-To begin this learning activity, watch the following video *The puzzle of motivation* (18 minutes)
+To begin this learning activity, watch the following video [*The puzzle of motivation* (18 minutes)](https://www.youtube-nocookie.com/embed/rrkrvAUbU9Y){target="_blank"}
 
 <div class="video-container">
 
@@ -115,7 +115,7 @@ To begin this learning activity, watch the following video *The puzzle of motiva
 
 ::: {.learning-activity}
 <!-- #11 --> 
-- To begin this learning activity, watch the following video *The UCHealth Story Waggl Webinar* (32 minutes)
+- To begin this learning activity, watch the following video [*The UCHealth Story Waggl Webinar* (32 minutes)](https://www.youtube-nocookie.com/embed/c2Mvjuxmk-Y){target="_blank"}
 
 <div class="video-container">
 
@@ -145,7 +145,7 @@ Employee recognition is the way organizations show how they value their employee
   - Increase employee engagement
   - Encourage employees for high performance
 
-O.C. Tanner [https://www.thanks.com/why-thanks](https://www.thanks.com/why-thanks){target="_blank"} studied employee engagement and how managers can tailor their workplaces to promote it. An employee survey conducted by O.C. Tanner (asked employees the following question - "What is the most important thing that your manager or company currently does that would cause you to produce great work?")
+[O.C. Tanner](https://www.thanks.com/why-thanks){target="_blank"} studied employee engagement and how managers can tailor their workplaces to promote it. An employee survey conducted by O.C. Tanner (asked employees the following question - "What is the most important thing that your manager or company currently does that would cause you to produce great work?")
 
 Respondents answered in their own words, providing a variety of responses, but a clear pattern emerged. 37% of respondents said that more personal recognition would encourage them to produce better work more often.
 

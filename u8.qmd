@@ -31,7 +31,7 @@ Online resources will be provided throughout this unit.
 
 ## What is Mental Health – Stress and Psychological Safety
 
-Source: [Canadian Center for Occupational Health and Safety](https://www.ccohs.ca/oshanswers/psychosocial/mentalhealth_address.html){target="_blank"}.
+<!-- Source: [Canadian Center for Occupational Health and Safety](https://www.ccohs.ca/oshanswers/psychosocial/mentalhealth_address.html){target="_blank"}. -->
 
 ### Why Should Employers Be Concerned About Mental Health? {.unnumbered}
 
@@ -137,7 +137,8 @@ Additionally, employers can:
 ### Activity: Questions to Consider
 
 ::: learning-activity
--   After completing the reading of the topic, reflect on the statement and respond to the following question:
+
+After completing the reading of the topic, reflect on the statement and respond to the following question:
 
 <iframe src="https://create.twu.ca/h5p/wp-admin/admin-ajax.php?action=h5p_embed&amp;id=376" width="1108" height="603" frameborder="0" allowfullscreen="allowfullscreen" title="617 Reflect 8.1">
 
@@ -159,7 +160,8 @@ Find out more details of this resource at [https://www.guardingmindsatwork.ca/](
 ### Activity: Reflect about mental health
 
 ::: learning-activity
--   After completing the reading of the topic, and exploring the information on Guarding Minds \@ work website, respond to the following questions:
+
+After completing the reading of the topic, and exploring the information on Guarding Minds \@ work website, respond to the following questions:
 
 <iframe src="https://create.twu.ca/h5p/wp-admin/admin-ajax.php?action=h5p_embed&amp;id=364" width="1108" height="1075" frameborder="0" allowfullscreen="allowfullscreen" title="617 Reflect 8.2.">
 
@@ -174,7 +176,7 @@ Find out more details of this resource at [https://www.guardingmindsatwork.ca/](
 
 ### Resilience: Build Skills to Endure Hardship {.unnumbered}
 
-*source: [Mayo Clinic](https://www.mayoclinic.org/tests-procedures/resilience-training/in-depth/resilience/art-20046311){target="_blank"}*
+<!-- *source: [Mayo Clinic](https://www.mayoclinic.org/tests-procedures/resilience-training/in-depth/resilience/art-20046311){target="_blank"}* -->
 
 > Resilience means being able to adapt to life's misfortunes and setbacks. Test your resilience level and get tips to build your own resilience [Mayo Clinic Staff, para 1](https://www.mayoclinic.org/tests-procedures/resilience-training/in-depth/resilience/art-20046311){target="_blank"}.
 
@@ -212,8 +214,14 @@ Becoming more resilient takes time and practice. In most organizations, there ar
 ### Activity: Reflect and Respond - Prevention of high workload
 
 ::: learning-activity
--   Read assigned 2 Articles by "[Pas et al.](assets/u8/Pas-Mental_Health_and_EE.pdf){target="_blank"}" and "[Liu et al.](assets/u8/Liu-Psychological_Safety_Creativity.pdf){target="_blank"}".
--   In Pas et al. article, use the following Table 2 to guide your reading. It shows for each sector the prevalence of implemented mental health measures (‘continuous or often’) aimed at the prevention of high workload and at the promotion of work engagement (p. 82).
+
+Read the following articles:
+
+- Pas et al. (2016). [*The prevalence of implementation of mental health measures in companies and its association with sickness absence.*](assets/u8/Pas-Mental_Health_and_EE.pdf){target="_blank"} Journal of Public Health, 132, 79-85.
+- Liu, K., & Ge, Y. (2020). [*How psychological safety influences employee creativity in China: Work engagement as a mediator.*](assets/u8/Liu-Psychological_Safety_Creativity.pdf){target="_blank"} Social Behavior and Personality: An International Journal, 48(8), e9211.
+<!-- Read assigned 2 Articles by "[Pas et al.](assets/u8/Pas-Mental_Health_and_EE.pdf){target="_blank"}" and "[Liu et al.](assets/u8/Liu-Psychological_Safety_Creativity.pdf){target="_blank"}". -->
+
+In Pas et al. article, use the following Table 2 to guide your reading. It shows for each sector the prevalence of implemented mental health measures (‘continuous or often’) aimed at the prevention of high workload and at the promotion of work engagement (p. 82).
 
 <!-- ![](assets/u8/Table.JPG) -->
 
@@ -256,7 +264,7 @@ To begin this learning activity, watch the following video *3 secrets of resilie
 {{< video https://www.youtube-nocookie.com/embed/9-5SMpg7Q0k >}}
 :::
 
--   After completing the activity above, reflect and include your analysis in this week’s Compendium.
+After completing the activity above, reflect and include your analysis in this week’s Compendium.
 
 <iframe src="https://create.twu.ca/h5p/wp-admin/admin-ajax.php?action=h5p_embed&amp;id=372" width="928" height="932" frameborder="0" allowfullscreen="allowfullscreen" title="617 Reflect 8.4">
 
