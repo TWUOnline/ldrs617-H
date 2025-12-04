@@ -111,11 +111,11 @@ To begin this learning activity, watch the following video *The puzzle of motiva
 
 :::
 
-<!-- #11 ### Activity: Watch and Analyze - Case Study: Employee Motivation and Employee Voice in Healthcare
+### Activity: Watch and Analyze - Case Study: Employee Motivation and Employee Voice in Healthcare
 
 ::: {.learning-activity}
-
-- To begin this learning activity, watch the following video *The UCHealth Story_Waggl Webinar* (32 minutes)
+<!-- #11 --> 
+- To begin this learning activity, watch the following video *The UCHealth Story Waggl Webinar* (32 minutes)
 
 <div class="video-container">
 
@@ -127,7 +127,7 @@ To begin this learning activity, watch the following video *The puzzle of motiva
 
 *Note:* This question will help you prepare for session discussion.
 
-::: -->
+:::
 
 ## Summary {.unnumbered}
 
