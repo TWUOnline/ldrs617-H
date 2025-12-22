@@ -6,7 +6,7 @@
 
 ## Overview {.unnumbered}
 
-Welcome back to the final unit of the LDRS 617 course. In this unit we will also learn about the workplace of the future. COVID-19 has changed the workplace ever since it began. Workplaces have changed since then, and we need to incorporate future workplace concepts into our practice of employee engagement and stewardship at work. Let’s get started.
+Welcome back to the final unit of the LDRS 617 course.
 
 This unit is divided into the following topics:
 
@@ -51,8 +51,8 @@ The recommended reading for this week by "Deloitte Insights" (2021) will provide
 
 ::: {.learning-activity}
 
-- Please read the assigned article by "Brodzia et al." on ["Tech Trends 2021"](https://www2.deloitte.com/content/dam/insights/articles/6730_TT-Landing-page/DI_2021-Tech-Trends.pdf){target="_blank"} published by "Deloitte Insight".
-- Please use the framework on page 2 to read the Report. You will also find an Executive Summary on page 6.
+- Please read the assigned article by "Brozik et al." on ["Tech Trends 2021"](https://www2.deloitte.com/content/dam/insights/articles/6730_TT-Landing-page/DI_2021-Tech-Trends.pdf){target="_blank"} published by "Deloitte Insight".
+- Please use the framework on page 2 to read the Report. You will also find an Executive Summary on pages 6-9.
 
 :::
 

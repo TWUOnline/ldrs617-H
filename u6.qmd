@@ -111,11 +111,11 @@ To begin this learning activity, watch the following video [*The puzzle of motiv
 
 :::
 
-### Activity: Watch and Analyze - Case Study: Employee Motivation and Employee Voice in Healthcare
+<!-- ### Activity: Watch and Analyze - Case Study: Employee Motivation and Employee Voice in Healthcare
 
-::: {.learning-activity}
+::: {.learning-activity} -->
 <!-- #11 --> 
-- To begin this learning activity, watch the following video [*The UCHealth Story Waggl Webinar* (32 minutes)](https://www.youtube-nocookie.com/embed/c2Mvjuxmk-Y){target="_blank"}
+<!-- - To begin this learning activity, watch the following video [*The UCHealth Story Waggl Webinar* (32 minutes)](https://www.youtube-nocookie.com/embed/c2Mvjuxmk-Y){target="_blank"}
 
 <div class="video-container">
 
@@ -127,11 +127,11 @@ To begin this learning activity, watch the following video [*The puzzle of motiv
 
 *Note:* This question will help you prepare for session discussion.
 
-:::
+::: -->
 
 ## Summary {.unnumbered}
 
-In Unit 6, we have covered the essential components for employee recognition – what and why of cognition at the workplace, and the outcome of practicing recognition at work. What is employee recognition?
+In Unit 6, we have covered the essential components for employee recognition – what and why of recognition at the workplace, and the outcome of practicing recognition at work. What is employee recognition?
 
 Employee recognition is the way organizations show how they value their employees. It can refer to how organizations show their appreciation for their employees’ contributions. There are many forms to express their appreciation over tangible or non-tangible rewards, for example, monetary compensation or non-monetary compensation. Organizations recognize employees for things like:
 
@@ -178,7 +178,7 @@ There could be potentially 5 keys to meaningful employee recognition programs:
 3. Recognition comes in many shapes and sizes: It is indicated that people are motivated by more than just cold hard cash. It is also important to note that everyone has their preference (the language of appreciation) or style when it comes to giving and receiving appreciation, and then, recognize your employee accordingly and personally.
 4. Little things go a long way: While it's crucial to recognize major accomplishments, don’t overlook the power of the everyday thank-you to motivate employees.
 
-Writing handwritten notes, or using the intranet to promote the good behaviors of individuals, can help instill a regular culture of employee recognition. These thank-you and shout-outs don’t have to come from managers alone; some employees may find recognition more motivating when it comes from their peers rather than from leadership.
+Writing handwritten notes, or using the internet to promote the good behaviors of individuals, can help instill a regular culture of employee recognition. These thank-you and shout-outs don’t have to come from managers alone; some employees may find recognition more motivating when it comes from their peers rather than from leadership.
 
 1. Connect to the bigger picture: Recognition helps employees see that their company values them and their contributions to the success of their team and the company overall. This is particularly key when organizations grow or change. It helps employees build a sense of security in their value to the company, motivating them to continue great work. Regularly share news about how the company is striving to reach the mission, and explain how individual employee goals relate to that vision.
 

@@ -6,7 +6,7 @@
 
 ## Overview {.unnumbered}
 
-This is LDRS 617 unit 9! During COVID-19, diversity and inclusion (DI) in the workplace was a very popular topic. In some cases, Diversity, Equity, and Inclusion (DEI) is used to cover the topic. Proverbs 2:9-10 says, "Then you will understand righteousness, justice, and equity, and every good way; for wisdom will enter your heart, and knowledge will please your soul.". Equal opportunity issues are important for individuals, teams, and organizations. The definition and benefits of DEI will be discussed during this Unit, along with how to implement DEI at work. Let’s get started.
+Welcome to LDRS 617 unit 9!
 
 This unit is divided into the following topics:
 
@@ -157,7 +157,7 @@ In order to determine one of the routes to implementing these concepts in the wo
 
 ::: {.learning-activity}
 
-In this learning activity, you will read the assigned article by "Downey et al." on "The role of diversity practices and inclusion in promoting trust and employee engagement".
+In this learning activity, you will read the assigned article [Downey et al. (2014)](https://openurl-ebsco-com.twu.idm.oclc.org/c/bljv25/openurl?sid=ebsco:plink&id=ebsco:a9h:100352243&crl=f&prompt=none){target="_blank"} on "The role of diversity practices and inclusion in promoting trust and employee engagement".
 
 Please use the following framework to review this article (p.41).
 

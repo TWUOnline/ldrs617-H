@@ -2,12 +2,12 @@
 <html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
 
 <meta charset="utf-8">
-<meta name="generator" content="quarto-1.6.42">
+<meta name="generator" content="quarto-1.5.41">
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
 
-<title>8&nbsp; Mental Health – LDRS 617</title>
+<title>LDRS 617 – 8&nbsp; Mental Health</title>
 <style>
 code{white-space: pre-wrap;}
 span.smallcaps{font-variant: small-caps;}
@@ -37,10 +37,10 @@ ul.task-list li input[type="checkbox"] {
 <script src="site_libs/quarto-html/tippy.umd.min.js"></script>
 <script src="site_libs/quarto-html/anchor.min.js"></script>
 <link href="site_libs/quarto-html/tippy.css" rel="stylesheet">
-<link href="site_libs/quarto-html/quarto-syntax-highlighting-2f5df379a58b258e96c21c0638c20c03.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="site_libs/bootstrap/bootstrap-626149efe8f5d16e1d391ba177679bf0.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap.min.css" rel="stylesheet" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "sidebar",
   "copy-button": false,
@@ -241,7 +241,7 @@ ul.task-list li input[type="checkbox"] {
 <p><em>Photo by cottonbro from Pexels</em></p>
 <section id="overview" class="level2 unnumbered">
 <h2 class="unnumbered anchored" data-anchor-id="overview">Overview</h2>
-<p>Welcome back to LDRS 617 for students in the healthcare stream! The eighth unit of 617 will focus on the impact of COVID-19 on employee mental health in healthcare organizations. We will discuss employee engagement, productivity, and mental health management for healthcare organizations. In this discussion, we will explore what and how healthcare organizations can address the mental health needs of their employees. A healthy workforce is more likely to attract and retain top talent. In the end, it motivates employees to become more engaged at work and become more productive. It is a win-win situation for everyone. So let’s get started.</p>
+<p>Welcome back to LDRS 617 for students in the healthcare stream!</p>
 <p>This unit is divided into the following topics:</p>
 <ol type="1">
 <li>What is mental health - Stress and Psychological Safety;</li>
@@ -275,11 +275,11 @@ ul.task-list li input[type="checkbox"] {
 </section>
 <section id="are-there-any-specific-issues-in-the-workplace-that-affect-employee-mental-health" class="level3 unnumbered">
 <h3 class="unnumbered anchored" data-anchor-id="are-there-any-specific-issues-in-the-workplace-that-affect-employee-mental-health">Are There Any Specific Issues in The Workplace That Affect Employee Mental Health?</h3>
-<p>Research has identified 13 workplace factors – known as psychosocial risk factors (PSR) – that can have an impact on organizational health, the health of individual employees, and the financial bottom line. The 13 PSR are listed in the following. The way work is carried out and the context in which work occurs can have a significant impact on an employee’s mental health – positively or negatively. When employees have a negative exposure to these factors, there is potential for the development of stress, demoralization, depressed mood, anxiety, or burnout.</p>
+<p>Research has identified 13 workplace factors – known as psychosocial risk factors (PSR) – that can have an impact on organizational health, the health of individual employees, and the financial bottom line. The 13 PSR are listed below. The way work is carried out and the context in which work occurs can have a significant impact on an employee’s mental health – positively or negatively. When employees have a negative exposure to these factors, there is potential for the development of stress, demoralization, depressed mood, anxiety, or burnout.</p>
 <blockquote class="blockquote">
 <p>Based on the Canadian Mental Health Association (2018), Stress is a reaction to a situation – it isn’t about the actual situation. We usually feel stressed when we think that the demands of the situation are greater than our resources to deal with that situation. For example, someone who feels comfortable speaking in public may not worry about giving a presentation, while someone who isn’t confident in their skills may feel a lot of stress about an upcoming presentation. Common sources of stress may include major life events, like moving or changing jobs. Long-term worries, like a long-term illness or parenting, can also feel stressful. Even daily hassles like dealing with traffic can be a source of stress. (Retrieved from <a href="https://cmha.ca/brochure/stress/" target="_blank">https://cmha.ca/brochure/stress/</a>, para. 5)</p>
 </blockquote>
-<p>Organizations need to consider all of these in their efforts to create a mentally healthy workplace. The factors are:</p>
+<p>Organizations need to consider all of these factors in their efforts to create a mentally healthy workplace. The factors are:</p>
 <ul>
 <li>Psychological support;</li>
 <li>Organizational culture;</li>
@@ -579,7 +579,6 @@ ul.task-list li input[type="checkbox"] {
 <p><em>Source:</em> Pas et al.</p>
 <p>In Liu et al.&nbsp;article, use the following model to guide your reading. The three variables in the analysis are: Psychological Safety (PS); Work Engagement (WE); Employee Creativity (p.&nbsp;4).</p>
 <p><strong>What is the relationship between PS, WE, EC? Any take away points from this article?</strong></p>
-<p>//todo #12</p>
 <p><img src="assets/u8/model.JPG" class="img-fluid"></p>
 </div>
 </div>
@@ -708,6 +707,8 @@ window.document.addEventListener("DOMContentLoaded", function (event) {
   });
   clipboard.on('success', onCopySuccess);
   if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+    // For code content inside modals, clipBoardJS needs to be initialized with a container option
+    // TODO: Check when it could be a function (https://github.com/zenorocha/clipboard.js/issues/860)
     const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
       text: getTextToCopy,
       container: window.document.getElementById('quarto-embedded-source-code-modal')
@@ -818,6 +819,7 @@ window.document.addEventListener("DOMContentLoaded", function (event) {
       if (window.Quarto?.typesetMath) {
         window.Quarto.typesetMath(note);
       }
+      // TODO in 1.5, we should make sure this works without a callout special case
       if (note.classList.contains("callout")) {
         return note.outerHTML;
       } else {

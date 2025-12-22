@@ -6,7 +6,7 @@
 
 ## Overview {.unnumbered}
 
-Welcome back to LDRS 617 for students in the healthcare stream! The eighth unit of 617 will focus on the impact of COVID-19 on employee mental health in healthcare organizations. We will discuss employee engagement, productivity, and mental health management for healthcare organizations. In this discussion, we will explore what and how healthcare organizations can address the mental health needs of their employees. A healthy workforce is more likely to attract and retain top talent. In the end, it motivates employees to become more engaged at work and become more productive. It is a win-win situation for everyone. So let's get started.
+Welcome back to LDRS 617 for students in the healthcare stream!
 
 This unit is divided into the following topics:
 
@@ -41,11 +41,11 @@ There is no one "right way" to create a mentally healthy workplace because every
 
 ### Are There Any Specific Issues in The Workplace That Affect Employee Mental Health? {.unnumbered}
 
-Research has identified 13 workplace factors – known as psychosocial risk factors (PSR) – that can have an impact on organizational health, the health of individual employees, and the financial bottom line. The 13 PSR are listed in the following. The way work is carried out and the context in which work occurs can have a significant impact on an employee's mental health – positively or negatively. When employees have a negative exposure to these factors, there is potential for the development of stress, demoralization, depressed mood, anxiety, or burnout.
+Research has identified 13 workplace factors – known as psychosocial risk factors (PSR) – that can have an impact on organizational health, the health of individual employees, and the financial bottom line. The 13 PSR are listed below. The way work is carried out and the context in which work occurs can have a significant impact on an employee's mental health – positively or negatively. When employees have a negative exposure to these factors, there is potential for the development of stress, demoralization, depressed mood, anxiety, or burnout.
 
 > Based on the Canadian Mental Health Association (2018), Stress is a reaction to a situation – it isn't about the actual situation. We usually feel stressed when we think that the demands of the situation are greater than our resources to deal with that situation. For example, someone who feels comfortable speaking in public may not worry about giving a presentation, while someone who isn't confident in their skills may feel a lot of stress about an upcoming presentation. Common sources of stress may include major life events, like moving or changing jobs. Long-term worries, like a long-term illness or parenting, can also feel stressful. Even daily hassles like dealing with traffic can be a source of stress. (Retrieved from [https://cmha.ca/brochure/stress/](https://cmha.ca/brochure/stress/){target="_blank"}, para. 5)
 
-Organizations need to consider all of these in their efforts to create a mentally healthy workplace. The factors are:
+Organizations need to consider all of these factors in their efforts to create a mentally healthy workplace. The factors are:
 
 -   Psychological support;
 -   Organizational culture;
@@ -249,8 +249,6 @@ In Pas et al. article, use the following Table 2 to guide your reading. It shows
 In Liu et al. article, use the following model to guide your reading. The three variables in the analysis are: Psychological Safety (PS); Work Engagement (WE); Employee Creativity (p. 4).
 
 **What is the relationship between PS, WE, EC? Any take away points from this article?**
-
-//todo #12 
 
 ![](assets/u8/model.JPG)
 :::
