@@ -1,234 +1,205 @@
 # Mental Health
 
-![](assets/u8/mhU8overview.jpg "A woman and a man are sitting face to face. The man appears to be chatting and the woman appears to be taking notes.")
-
-*Photo by cottonbro from Pexels*
+This unit explores the importance of mental health in the workplace. This is not a peripheral concern; it is foundational to both individual well-being and organizational effectiveness, especially in the healthcare industry where employees routinely face high stress, emotional intensity, and critical decision-making. When mental health is supported through a culture of psychological safety, manageable workloads, and access to resources, employees are more likely to remain engaged, present, effective, and committed to their work. This, in turn, strengthens resilience, enabling healthcare professionals to adapt to ongoing challenges, recover from setbacks, and continue providing high-quality care. Neglecting mental health, by contrast, can lead to burnout, disengagement, and increased turnover. These negative outcomes directly impact both staff sustainability and patient wellbeing.
 
 ## Overview {.unnumbered}
 
-Welcome back to LDRS 617 for students in the healthcare stream!
+Welcome back to LDRS 617 students in the healthcare stream! In this unit, we will explore the importance of mental health in the workplace and its impact on both employee well-being and organizational effectiveness. We will examine workplace stress, psychological safety, Guarding Minds at Work, and strategies for building mental wellness and resilience. By exploring these topics, we will consider how leaders can create supportive work environments, strengthen employee engagement, and help healthcare professionals navigate challenges while maintaining their ability to provide high-quality care. Let’s get started.
+
+### Topics {.unnumbered}
 
 This unit is divided into the following topics:
 
-1.  What is mental health - Stress and Psychological Safety;
-2.  Guarding Minds at Work;
-3.  Mental wellness and resilience at work.
+1. What is Mental Health - Stress and Psychological Safety;
+2. Guarding Minds at Work;
+3. Mental Wellness and Resilience at Work.
 
-### Learning Outcomes {.unnumbered}
+### Unit Learning Outcomes {.unnumbered}
 
 When you have completed this unit, you will be able to:
 
--   Reflect critically on engagement practices and stewardship responsibilities of leaders in relation to their organization's human resources (people), including addressing both task and people factors in organizational culture.
--   Analyze the effectiveness and shortcomings of an organization's engagement and stewardship practices.
--   Consider the implementation of best practices to ensure employee loyalty within an organization.
--   Consider the critical roles that leadership, Human Resources, and immediate supervisors play in creating high employee loyalty.
--   Analyze the current practices of recognition and develop a standard of practice to effectively build a culture of loyalty and recognition.
--   Learn how to develop critical thinking skills and how to apply best practices to employee engagement and stewardship from the perspective of an operational leader.
+- Reflect critically on engagement practices and stewardship responsibilities of leaders in relation to their organization’s human resources (people), including addressing both task and people factors in organizational culture.
+- Analyze the effectiveness and shortcomings of an organization’s engagement and stewardship practices.
+- Consider the implementation of best practices to ensure employee loyalty within an organization.
+- Consider the critical roles that leadership, Human Resources, and immediate supervisors play in creating high employee loyalty.
+- Learn how to develop critical thinking skills and how to apply best practices to employee engagement and stewardship from the perspective of an operational leader.
 
-### Resources {.unnumbered}
+Required Texts and Materials
 
-Online resources will be provided throughout this unit.
+Here are the resources you will need to complete this unit.
+
+- Peters, J. (2019). *Employee engagement: Creating high positive energy at work* (eBook). KR Publishing company.
+- Bridger, E. (2022). *Employee engagement: A practical introduction* (3rd ed.). Kogan Page Limited.
+
+Other online resources will be provided in the unit. Refer to the References section at the end of the unit for the full list.
 
 ## What is Mental Health – Stress and Psychological Safety
 
-<!-- Source: [Canadian Center for Occupational Health and Safety](https://www.ccohs.ca/oshanswers/psychosocial/mentalhealth_address.html){target="_blank"}. -->
+#### Why Should Employers Be Concerned About Mental Health? {.unnumbered}
 
-### Why Should Employers Be Concerned About Mental Health? {.unnumbered}
+The overall health of a workplace includes both the physical and psychological well-being of its workers. By treating mental health and its psychological component equally with the physical environment, a workplace can support their workers’ overall well-being. Poor mental health not only hurts the individual; it also impacts organizational effectiveness and reduces corporate profits. Mental health important that all levels of the workplace – including the Board of Directors, management, finance, human resources, and health and safety committees and workers – we all have a shared responsibility for health and safety, including mental health.
 
-The overall health of a workplace includes both the physical and psychological well-being of its workers. By treating mental health and its psychological component equally with the physical environment, a workplace can support their workers' overall well-being. Poor mental health not only hurts the individual, it also reduces corporate profits. It's important that all levels of the workplace – including the Board of Directors, management, finance, and human resources departments – get involved to incorporate mental health at your workplace. It is also necessary to engage your health and safety committee and workers – we all have a shared responsibility for health and safety, including mental health.
+There is no single prescribed way to create a mentally healthy workplace because every workplace is different – from the people doing the work, to the work that needs to be done, to the leaders running the organization, the size of the organization, the external environment that influences the community, and the resources the available. All of these factors play a role in employee mental health.
 
-There is no one "right way" to create a mentally healthy workplace because every workplace is different – from the people doing the work, to the work that needs to be done, to the leaders running the organization, the size of the organization, the external environment that influences the community, and the external resources the company draws. All of these factors play a role in employee mental health. There is also a legislative requirement for employers to protect the mental and physical health of their employees. Many provincial occupational health and safety acts have been expanded to include harm to psychological well-being in the definition of harassment. In jurisdictions that do not have explicit legislation dealing with psychological health in the workplace, the general duty clause would apply.
+As unique as each individual workplace may be, what is held in common is the legislative requirement for employers to protect the mental and physical health of their employees. Many provincial occupational health and safety acts have been expanded to include harm to psychological well-being in the definition of harassment. Additionally, the general duty clause would apply in jurisdictions that do not have explicit legislation dealing with psychological health in the workplace.
 
-### Are There Any Specific Issues in The Workplace That Affect Employee Mental Health? {.unnumbered}
+#### Are there any specific issues in the workplace that affect employee mental health? {.unnumbered}
 
-Research has identified 13 workplace factors – known as psychosocial risk factors (PSR) – that can have an impact on organizational health, the health of individual employees, and the financial bottom line. The 13 PSR are listed below. The way work is carried out and the context in which work occurs can have a significant impact on an employee's mental health – positively or negatively. When employees have a negative exposure to these factors, there is potential for the development of stress, demoralization, depressed mood, anxiety, or burnout.
+Research has identified 13 workplace factors – known as psychosocial risk factors (PSR) – that can have an impact on organizational health, the health of individual employees, and the financial bottom line. The way work is carried out and the context in which work occurs can have a significant impact on an employee’s mental health – positively or negatively. When employees have a negative exposure to these factors, there is potential for the development of stress, demoralization, depressed mood, anxiety, or burnout.
 
-> Based on the Canadian Mental Health Association (2018), Stress is a reaction to a situation – it isn't about the actual situation. We usually feel stressed when we think that the demands of the situation are greater than our resources to deal with that situation. For example, someone who feels comfortable speaking in public may not worry about giving a presentation, while someone who isn't confident in their skills may feel a lot of stress about an upcoming presentation. Common sources of stress may include major life events, like moving or changing jobs. Long-term worries, like a long-term illness or parenting, can also feel stressful. Even daily hassles like dealing with traffic can be a source of stress. (Retrieved from [https://cmha.ca/brochure/stress/](https://cmha.ca/brochure/stress/){target="_blank"}, para. 5)
+> Based on the Canadian Mental Health Association (2018), Stress is a reaction to a situation – it is not about the actual situation. We usually feel stressed when we think that the demands of the situation are greater than our resources to deal with that situation. For example, someone who feels comfortable speaking in public may not worry about giving a presentation, while someone who is not confident in their skills may feel a lot of stress about an upcoming presentation. Common sources of stress may include major life events, like moving or changing jobs. Long-term worries, like a long-term illness or parenting, can also feel stressful. Even daily hassles like dealing with traffic can be a source of stress. (Retrieved from [https://cmha.ca/brochure/stress/](https://cmha.ca/brochure/stress/){target="_blank"}, para. 5)
 
-Organizations need to consider all of these factors in their efforts to create a mentally healthy workplace. The factors are:
+Organizations need to consider all of the 13 PSR factors in their efforts to create a mentally healthy workplace. The factors are:
 
--   Psychological support;
--   Organizational culture;
--   Clear Leadership & expectations;
--   Civility & respect;
--   Psychological competencies & requirements;
--   Growth & development;
--   Recognition & reward;
--   Involvement & influence;
--   Workload management;
--   Engagement;
--   Balance;
--   Psychological protection;
--   Protection of physical safety.
+- Psychological support;
+- Organizational culture;
+- Clear Leadership & expectations;
+- Civility & respect;
+- Psychological competencies & requirements;
+- Growth & development;
+- Recognition & reward;
+- Involvement & influence;
+- Workload management;
+- Engagement;
+- Balance;
+- Psychological protection;
+- Protection of physical safety.
 
-Workplace issues that affect mental health include:
+Common workplace issues that affect mental health include:
 
--   stigma and discrimination
--   demand/control and effort/reward relationships
--   presenteeism
--   job burnout
--   harassment, violence, bullying and mobbing
--   substance use, misuse and abuse at work
+- stigma and discrimination
+- demand/control and effort/reward relationships
+- presenteeism
+- job burnout
+- harassment, violence, bullying and mobbing
+- substance use, misuse and abuse at work
 
 For more information about these issues, please see the [OSH Answers Mental Health - Psychosocial Risk Factors](https://www.ccohs.ca/oshanswers/psychosocial/mentalhealth_risk.html){target="_blank"}.
 
-### What can workplaces do to support mental health? {.unnumbered}
+#### What can workplaces do to support mental health? {.unnumbered}
 
-A psychologically safe and healthy workplace is one that promotes workers' mental well-being and does not harm employee mental health through negligent, reckless or intentional ways. For example, a psychologically safe workplace would be free of excessive fear or chronic anxiety. An organization's commitment has to start at the top. One way to achieve a psychologically safe workplace is to create and implement a [Comprehensive Workplace Health and Safety (CWHS) Program](https://www.ccohs.ca/oshanswers/psychosocial/mentalhealth_work.html){target="_blank"}.
+A psychologically safe and healthy workplace is one that promotes workers’ mental well-being and does not harm employee mental health through negligent, reckless or intentional ways. For example, a psychologically safe workplace would be free of excessive fear or chronic anxiety. An organization’s commitment has to start at the top. One way to achieve a psychologically safe workplace is to create and implement a [Comprehensive Workplace Health and Safety (CWHS) Program](https://www.ccohs.ca/oshanswers/psychosocial/mentalhealth_work.html){target="_blank"}.
 
 The CWHS has four main components:
 
-1.  Occupational health and safety (the physical work environment);
-2.  Psychosocial work environment (organizational culture and the organization of work);
-3.  Workplace health promotion (wellness);
-4.  Organizational community involvement.
+1. Occupational health and safety (the physical work environment);
+2. Psychosocial work environment (organizational culture and the organization of work);
+3. Workplace health promotion (wellness);
+4. Organizational community involvement.
 
-This program is a series of strategies and related activities, initiatives and policies developed by the employer, in consultation with employees, to continually improve or maintain the quality of working life, health, and the well-being of the workforce. These activities are developed as part of a continual improvement process to improve the work environment (physical, psychosocial, organizational, economic), and to increase personal empowerment and personal growth.
+This program consists of a series of strategies and related activities, along with initiatives and policies developed by the employer, in consultation with employees, to continually improve or maintain the quality of work-life, health, and the well-being of the workforce. These activities are developed as part of a continual improvement process to improve the work environment (physical, psychosocial, organizational, economic), and to increase personal empowerment and personal growth.
 
-### How do I conduct a hazard analysis for mental health? {.unnumbered}
+#### How do I conduct a hazard analysis for mental health? {.unnumbered}
 
-A process to identify, assess and control psychosocial hazards proactively and on an ongoing basis must be established in the workplace. Employees must also be trained to report unhealthy psychosocial situations to their supervisor/manager, who will investigate and take corrective action, if required. The results of the assessments will help to set objectives and targets when developing programs or policies.
+A process to identify, assess, and control psychosocial hazards proactively, and on an ongoing basis, must be established in the workplace. Employees must also be trained to report unhealthy psychosocial situations to their supervisor/manager, who will investigate and take corrective action, if required. The results of the assessments will help to set objectives and targets when developing programs or policies.
 
-Sources of information for hazard and risk evaluation for the psychosocial work environment include:
+Sources of information for hazard and risk assessment for the psychosocial work environment include:
 
--   health and safety committee reports, minutes and/or recommendations
--   workplace health/well-being committee reports, minutes and/or recommendations
--   worker concerns and complaints during workplace inspections or other times
--   worker exit interviews
--   previous workplace risk assessments
--   incident investigations (if investigation probes deeply enough into root causes)
--   absenteeism, short- and long-term disability claim data
--   employee surveys such as perception surveys, employee engagement surveys
--   data regarding the nature of health benefit claims and EAP usage if available
+- health and safety committee reports, minutes and/or recommendations
+- workplace health/well-being committee reports, minutes and/or recommendations
+- worker concerns and complaints, especially during workplace inspections
+- worker exit interviews
+- previous workplace risk assessments
+- incident investigations (to confirm if investigations probe deeply enough into root causes)
+- absenteeism, short- and long-term disability claim data
+- employee surveys such as perception surveys, employee engagement surveys, etc.
+- data regarding the nature of health benefit claims and EAP usage if available
 
-::: {.note icon="true"}
+*Note:* Because psychosocial hazards are non-physical, they generally cannot be seen during inspections or audits. It is necessary to ask employees about the stressors they experience at work. This process must be confidential and anonymous whenever possible.
 
-*Note:* Because psychosocial hazards are non-physical, they generally cannot be seen during inspections or audits. It is necessary to ask employees about the stressors they experience at work. The process must be confidential and anonymous whenever possible.
-
-:::
-
-### What else can employers do? {.unnumbered}
+#### What else can employers do? {.unnumbered}
 
 Source: Adapted from Workplace Mental Health Promotion, [A How-To Guide](https://toronto.cmha.ca/wp-content/uploads/2017/03/WorkplaceMentalHealthPromotionGuide.pdf){target="_blank"}.
 
-Below are eight strategies that employers can use to encourage positive mental health:
+Below are eight strategies that employers can use to encourage positive mental health in the workplace:
 
--   Encourage active employee participation and decision making;
--   Clearly define employees' duties and responsibilities;
--   Promote work-life balance;
--   Encourage respectful and non-derogatory behaviours;
--   Manage workloads;
--   Allow continuous learning;
--   Have conflict resolution practices in place;
--   Recognize employees' contributions effectively.
+- Encourage active employee participation and decision making;
+- Clearly define employees’ duties and responsibilities;
+- Promote work-life balance;
+- Encourage respectful and non-derogatory behaviours;
+- Manage workloads;
+- Allow continuous learning;
+- Have conflict resolution practices in place;
+- Recognize employees’ contributions effectively.
 
 Additionally, employers can:
 
--   When implementing a new process or procedure, always consider the psychological impact of the change.
--   Assess psychological safety in your workplace and develop a plan to address it. See Guarding Minds \@ Work (in Activity 8.2.1) for more information.
--   Develop a policy statement reflecting your organization's commitment to making workplace mental health a priority. A policy demonstrates leadership and commitment. Alternatively, your health and safety policy should address commitment to addressing psychosocial risk factors as well as physical hazards.
--   Explicitly include mental health and psychological safety in your health and safety committee mandate.
--   Develop policies and practices for workplace harassment, violence and bullying. Review your current policies and procedures and consider how they might be positively or negatively contributing to issues of violence and harassment.
--   Provide education and training that ensures managers and employees know how to recognize hazards such as harassment, bullying, and psychologically unhealthy work conditions. This training provides concrete ways for co-workers to recognize and talk about mental health issues in general. Managers can additionally contribute to a positive work environment if they have the skills and knowledge to identify and respond to issues before they escalate.
--   Educate all health and safety committee members about the importance of mental health in the workplace.
--   Ask the worker representative(s) on the committee to bring forward general workplace mental health issues that affect their workforce rather than any individual's particular situation. Require that individual privacy and confidentiality be respected at all times.
--   Develop substance abuse policies (i.e., use of illicit drugs at work, alcohol consumption at work, inappropriate Internet use, etc.) and make sure that all employees are aware of them.
+- When implementing a new process or procedure, always consider the psychological impact of the change.
+- Assess psychological safety in your workplace and develop a plan to address it. (See Guarding Minds @ Work in Activity 8.2.1 for more information.)
+- Develop a policy statement reflecting your organization’s commitment to making workplace mental health a priority. A policy demonstrates leadership and commitment. Additionally, your health and safety policy should address commitment to addressing psychosocial risk factors, as well as physical hazards.
+- Explicitly include mental health and psychological safety in your health and safety committee mandate.
+- Develop policies and practices for workplace harassment, violence, and bullying. Review your current policies and procedures and consider how they might be positively or negatively contributing to issues of violence and harassment.
+- Provide education and training that ensures managers and employees know how to recognize hazards such as harassment, bullying, and psychologically unhealthy work conditions. This training provides concrete ways for co-workers to recognize and talk about mental health issues in general. Managers can additionally contribute to a positive work environment if they have the skills and knowledge to identify and respond to issues before they escalate.
+- Educate all health and safety committee members about the importance of mental health in the workplace.
+- Ask the worker representative(s) on the committee to bring forward general workplace mental health issues that affect their workforce rather than any individual’s particular situation. Require that individual privacy and confidentiality be respected at all times.
+- Develop substance abuse policies (i.e., use of illicit drugs at work, alcohol consumption at work, inappropriate Internet use, etc.) and make sure that all employees are aware of them.
 
 ### Activity: Questions to Consider
 
-::: learning-activity
+After completing the readings above, reflect on the following statement and question:
 
-After completing the reading of the topic, reflect on the statement and respond to the following question:
-
-<iframe src="https://create.twu.ca/h5p/wp-admin/admin-ajax.php?action=h5p_embed&amp;id=376" width="1108" height="603" frameborder="0" allowfullscreen="allowfullscreen" title="617 Reflect 8.1">
-
-</iframe>
-
-```{=html}
-<script src="https://create.twu.ca/h5p/wp-content/plugins/h5p/h5p-php-library/js/h5p-resizer.js" charset="UTF-8"></script>
-```
-:::
+<iframe src="https://create.twu.ca/h5p/wp-admin/admin-ajax.php?action=h5p_embed&id=376" width="1067" height="604" frameborder="0" allowfullscreen="allowfullscreen" title="617 Reflect 8.1"></iframe><script src="https://create.twu.ca/h5p/wp-content/plugins/h5p/h5p-php-library/js/h5p-resizer.js" charset="UTF-8"></script>
 
 ## Guarding Minds at Work
 
-In order to create a safe work environment, it is crucial to evaluate psychological health and safety. In addition to providing a report that identifies areas for improvement and suggests a process for action planning, Guarding Minds at Work is used for reviewing leadership processes through surveys and stress scans. Furthermore, it serves as a tool for evaluating progress.
+In order to create a safe work environment, it is crucial to evaluate psychological health and safety. In addition to providing a report that identifies areas for improvement and suggests a process for action planning, *Guarding Minds at Work* is used for reviewing leadership processes through surveys and stress scans. The information provided in the resources below can serve as a tool for evaluating the progress an organization is making in nurturing a healthy workplace environment.
 
-To ensure that employees' mental health is protected, Guarding Minds at Work promotes civility and respect in the workplace. In an effort to ensure employee safety, employers are required to ensure psychologically safe workplaces. Employers wishing to meet these new standards must implement policies and programs that comply with these new legal standards.
+To ensure that employees’ mental health is protected, *Guarding Minds at Work* promotes civility and respect in the workplace. In an effort to ensure employee safety, employers are required to foster psychologically safe workplaces. Employers wishing to meet these new standards must implement policies and programs that comply with these new legal standards.
 
-Find out more details of this resource at [https://www.guardingmindsatwork.ca/](https://www.guardingmindsatwork.ca/){target="_blank"} and [https://www.guardingmindsatwork.ca/about/about-psychosocial-factor](https://www.guardingmindsatwork.ca/about/about-psychosocial-factors){target="_blank"}.
+Find out more details about this resource at [https://www.guardingmindsatwork.ca/](https://www.guardingmindsatwork.ca/){target="_blank"} and [https://www.guardingmindsatwork.ca/about/about-psychosocial-factor](https://www.guardingmindsatwork.ca/about/about-psychosocial-factors){target="_blank"}.
 
-### Activity: Reflect about mental health
+### Activity: Reflect on mental health
 
-::: learning-activity
+After exploring the information on *Guarding Minds @ work* website, respond to the following questions:
 
-After completing the reading of the topic, and exploring the information on Guarding Minds \@ work website, respond to the following questions:
-
-<iframe src="https://create.twu.ca/h5p/wp-admin/admin-ajax.php?action=h5p_embed&amp;id=364" width="1108" height="1075" frameborder="0" allowfullscreen="allowfullscreen" title="617 Reflect 8.2.">
-
-</iframe>
-
-```{=html}
-<script src="https://create.twu.ca/h5p/wp-content/plugins/h5p/h5p-php-library/js/h5p-resizer.js" charset="UTF-8"></script>
-```
-:::
+<iframe src="https://create.twu.ca/h5p/wp-admin/admin-ajax.php?action=h5p_embed&id=364" width="1067" height="1111" frameborder="0" allowfullscreen="allowfullscreen" title="617 Reflect 8.2."></iframe><script src="https://create.twu.ca/h5p/wp-content/plugins/h5p/h5p-php-library/js/h5p-resizer.js" charset="UTF-8"></script>
 
 ## Mental Wellness and Resilience at Work
 
-### Resilience: Build Skills to Endure Hardship {.unnumbered}
+#### Resilience: Build Skills to Endure Hardship {.unnumbered}
 
-<!-- *source: [Mayo Clinic](https://www.mayoclinic.org/tests-procedures/resilience-training/in-depth/resilience/art-20046311){target="_blank"}* -->
+> Resilience means being able to adapt to life’s misfortunes and setbacks. Test your resilience level and get tips to build your own resilience at [Mayo Clinic Staff, para 1](https://www.mayoclinic.org/tests-procedures/resilience-training/in-depth/resilience/art-20046311){target="_blank"}.
 
-> Resilience means being able to adapt to life's misfortunes and setbacks. Test your resilience level and get tips to build your own resilience [Mayo Clinic Staff, para 1](https://www.mayoclinic.org/tests-procedures/resilience-training/in-depth/resilience/art-20046311){target="_blank"}.
+When something goes wrong at work or at home, do you tend to bounce back or fall apart? When you have resilience, you harness inner strength that helps you rebound from a setback or challenge, such as a job loss, an illness, a demotion at work, disaster or a loved one’s death. If you lack resilience, you might dwell on problems, feel victimized, become overwhelmed, or turn to unhealthy coping mechanisms, such as substance abuse.
 
-When something goes wrong at work/at home, do you tend to bounce back or fall apart? When you have resilience, you harness inner strength that helps you rebound from a setback or challenge, such as a job loss, an illness, a demotion at work, disaster or a loved one's death. If you lack resilience, you might dwell on problems, feel victimized, become overwhelmed or turn to unhealthy coping mechanisms, such as substance abuse.
+Resilience will not make your problems go away — but resilience can give you the ability to see past them, find enjoyment in life, and better handle stress. If you are not as resilient as you would like to be, you can develop skills to become more resilient.
 
-Resilience won't make your problems go away — but resilience can give you the ability to see past them, find enjoyment in life and better handle stress. If you aren't as resilient as you'd like to be, you can develop skills to become more resilient.
+Adapting to Adversity
 
-**Adapting to Adversity** 
+Resilience is the ability to adapt to difficult situations (Mayo Clinic, December 14, 2021). When stress, adversity, or trauma strikes, you still experience anger, grief, and pain, but a resilient person is able to keep functioning — both physically and psychologically. However, resilience is not simply about putting up with something difficult, being stoic, or figuring it out on your own. In fact, being able to reach out to others for support is a key part of being resilient.
 
-Resilience is the ability to adapt to difficult situations (Mayo Clinic, December 14, 2021). When stress, adversity or trauma strikes, you still experience anger, grief and pain, but you're able to keep functioning — both physically and psychologically. However, resilience isn't about putting up with something difficult, being stoic or figuring it out on your own. In fact, being able to reach out to others for support is a key part of being resilient.
-
-**Resilience and Mental Health** 
+Resilience and Mental Health
 
 Resilience can help protect you from various mental health conditions, such as depression and anxiety. Resilience can also help offset factors that increase the risk of mental health conditions, such as being bullied or previous trauma. If you have an existing mental health condition, being resilient can improve your coping ability.
 
-**Tips to Improve Your Resilience** 
+Tips to Improve Your Resilience
 
-If you'd like to become more resilient both professionally and personally, consider these tips:
+If you would like to become more resilient both professionally and personally, consider these tips:
 
--   Get connected. Building strong, positive relationships with loved ones, coworkers, and friends can provide you with needed support and acceptance in good and bad times. - Establish other important connections by volunteering or serving other people.
+- Get connected. Building strong, positive relationships with loved ones, coworkers, and friends can provide you with the needed support and acceptance in good and bad times. Establish other important connections by volunteering or serving other people.
+- Make every day meaningful. Do something that gives you a sense of accomplishment and purpose every day at work or at home. Set goals to help you look toward the future with meaning.
+- Learn from experience. Think of how you have coped with hardships in the past. Consider the skills and strategies that helped you through difficult times. You might even write about past experiences in a journal to help you identify positive and negative behaviour patterns, which can help guide your future behaviour.
+- Remain hopeful. You cannot change the past, but you can always look toward the future. Accepting and even anticipating change makes it easier to adapt and view new challenges with less anxiety.
+- Take care of yourself. Tend to your own needs and feelings. Participate in activities and hobbies you enjoy. Include physical activity in your daily routine. Get plenty of sleep. Eat a healthy diet. Practice stress management and relaxation techniques, such as yoga, meditation, guided imagery, deep breathing, or prayer.
+- Be proactive. Do not ignore your problems. Instead, figure out what needs to be done, make a plan, and take action. Although it can take time to recover from a major setback, traumatic event, or loss, know that your situation can improve if you work at it.
 
-Make every day meaningful. Do something that gives you a sense of accomplishment and purpose every day at work or at home. Set goals to help you look toward the future with meaning.
+When to Seek Professional Advice
 
--   Learn from experience. Think of how you've coped with hardships in the past. Consider the skills and strategies that helped you through difficult times. You might even write about past experiences in a journal to help you identify positive and negative behavior patterns — and guide your future behavior.
-
-Remain hopeful. You can't change the past, but you can always look toward the future. Accepting and even anticipating change makes it easier to adapt and view new challenges with less anxiety.
-
--   Take care of yourself. Tend to your own needs and feelings. Participate in activities and hobbies you enjoy. Include physical activity in your daily routine. Get plenty of sleep. Eat a healthy diet. Practice stress management and relaxation techniques, such as yoga, meditation, guided imagery, deep breathing or prayer.
--   Be proactive. Don't ignore your problems. Instead, figure out what needs to be done, make a plan, and take action. Although it can take time to recover from a major setback, traumatic event or loss, know that your situation can improve if you work at it.
-
-**When to Seek Professional Advice**
-
-Becoming more resilient takes time and practice. In most organizations, there are Employee Assistance Program (EAP) and/or Employee and Family Assistance Program (EFAP) available for employees. If you don't feel you're making progress — or you don't know where to start — consider talking to a mental health professional through the EAP or EFAP programs. With guidance, you can improve your resiliency and mental well-being. Activity 8.4 Read the following assigned 2 Articles by "Pas et al." and "Liu et al.".
+Becoming more resilient takes time and practice. In most organizations, there are Employee Assistance Programs (EAP) and/or Employee and Family Assistance Program (EFAP) available for employees. If you do not feel you are making progress — or you do not know where to start — consider talking to a mental health professional through the EAP or EFAP programs. With guidance, you can improve your resiliency and mental well-being.
 
 ### Activity: Reflect and Respond - Prevention of high workload
 
-::: learning-activity
-
 Read the following articles:
 
-- Pas et al. (2016). [*The prevalence of implementation of mental health measures in companies and its association with sickness absence.*](assets/u8/Pas-Mental_Health_and_EE.pdf){target="_blank"} Journal of Public Health, 132, 79-85.
-- Liu, K., & Ge, Y. (2020). [*How psychological safety influences employee creativity in China: Work engagement as a mediator.*](assets/u8/Liu-Psychological_Safety_Creativity.pdf){target="_blank"} Social Behavior and Personality: An International Journal, 48(8), e9211.
-<!-- Read assigned 2 Articles by "[Pas et al.](assets/u8/Pas-Mental_Health_and_EE.pdf){target="_blank"}" and "[Liu et al.](assets/u8/Liu-Psychological_Safety_Creativity.pdf){target="_blank"}". -->
+- Pas et al. (2016). [*The prevalence of implementation of mental health measures in companies and its association with sickness absence.*](https://twuonline.github.io/ldrs617-H/assets/u8/Pas-Mental_Health_and_EE.pdf){target="_blank"} Journal of Public Health, 132, 79-85.
+- Liu, K., & Ge, Y. (2020). [*How psychological safety influences employee creativity in China: Work engagement as a mediator.*](https://twuonline.github.io/ldrs617-H/assets/u8/Liu-Psychological_Safety_Creativity.pdf){target="_blank"} Social Behavior and Personality: An International Journal, 48(8), e9211.
 
-In Pas et al. article, use the following Table 2 to guide your reading. It shows for each sector the prevalence of implemented mental health measures (‘continuous or often’) aimed at the prevention of high workload and at the promotion of work engagement (p. 82).
+From the Pas, et al. article, use the following Table 2 to guide your reading. It shows for each sector the prevalence of implemented mental health measures (‘continuous or often’) aimed at the prevention of high workload and at the promotion of work engagement (p. 82).
 
-<!-- ![](assets/u8/Table.JPG) -->
+Table. Prevalence of Implemented Mental Health Measures (‘continuous or often’)
 
-**Table 8.1: Prevalence of Implemented Mental Health Measures ('continuous or often')**
-
-| Activities | Workload Total (n) | Workload Continuous or Often % (n) | Work Engagement Total (n) | Work Engagement Continuous or Often % (n) |
-|---------------|---------------|---------------|---------------|---------------|
+| **Activities** | **Workload Total (n)** | **Workload Continuous or Often % (n)** | **Work Engagement Total (n)** | **Work Engagement Continuous or Often % (n)** |
+|-----------------|----------|---------------|-------------|------------------|
 | Health care and welfare services | 215 | 49.3 (106) | 212 | 32.5 (69) |
 | Public administration and defense | 679 | 45.5 (309) | 618 | 24.9 (154) |
 | Education | 100 | 42.0 (42) | 97 | 36.1 (35) |
@@ -240,48 +211,36 @@ In Pas et al. article, use the following Table 2 to guide your reading. It shows
 | Transportation and storage | 165 | 24.2 (40) | 144 | 7.6 (11) |
 | Accommodation and food service activities | 174 | 21.8 (38) | 167 | 25.1 (42) |
 | Construction | 295 | 18.0 (53) | 282 | 16.3 (46) |
-| **Total (n)** | **3022** | **993** | **2864** | **621** |
+| Total (n) | 3022 | 993 | 2864 | 621 |
 
 *Data were weighted to ensure a representative picture of the companies across sectors and company size.*
 
-*Source:* Pas et al.
+*Source:* Pas et al. (2016).
 
-In Liu et al. article, use the following model to guide your reading. The three variables in the analysis are: Psychological Safety (PS); Work Engagement (WE); Employee Creativity (p. 4).
+From Liu & Ge’s (2020) article, use the following model to guide your reading. The three variables in the analysis are: Psychological Safety (PS); Work Engagement (WE); Employee Creativity (p. 4).
 
-**What is the relationship between PS, WE, EC? Any take away points from this article?**
-
-![](assets/u8/model.JPG)
-:::
+**What is the relationship between PS, WE, and EC? What are some key take away points from this article?**
 
 ### Activity: Watch and Respond - Secrets of resilient people
 
-:::: learning-activity
-To begin this learning activity, watch the following video *3 secrets of resilient people \| Lucy Hone* (15 minutes)
+To begin this learning activity, watch the following video *3 secrets of resilient people by Lucy Hone* (15 minutes)
 
-::: video-container
-{{< video https://www.youtube-nocookie.com/embed/9-5SMpg7Q0k >}}
-:::
+After watching the video, reflect on the following questions.
 
-After completing the activity above, reflect and include your analysis in this week’s Compendium.
-
-<iframe src="https://create.twu.ca/h5p/wp-admin/admin-ajax.php?action=h5p_embed&amp;id=372" width="928" height="932" frameborder="0" allowfullscreen="allowfullscreen" title="617 Reflect 8.4">
-
-</iframe>
-
-```{=html}
-<script src="https://create.twu.ca/h5p/wp-content/plugins/h5p/h5p-php-library/js/h5p-resizer.js" charset="UTF-8"></script>
-```
-::::
+<iframe src="https://create.twu.ca/h5p/wp-admin/admin-ajax.php?action=h5p_embed&id=372" width="1067" height="866" frameborder="0" allowfullscreen="allowfullscreen" title="617 Reflect 8.4"></iframe><script src="https://create.twu.ca/h5p/wp-content/plugins/h5p/h5p-php-library/js/h5p-resizer.js" charset="UTF-8"></script>
 
 ## Summary {.unnumbered}
 
-We examined psychological safety, mental health, and employee engagement in this unit. The Psychological Safety concept and application aim to prevent harm to the mental well-being of employees. In a psychologically safe and healthy workplace, workers' mental health is protected and no harm is done to their mental well-being through negligence, recklessness, or intentional actions, such as too much workload, no support, or not providing necessary resources for their work.
+In this unit, we examined psychological safety, mental health, and employee engagement. The application of Psychological Safety in the workplace aims to prevent harm to the mental well-being of employees. In a psychologically safe and healthy workplace, workers’ mental health is protected, and no harm is done to their mental well-being through negligence, recklessness, or intentional actions, such as excessive workload, lack of support, or not providing necessary resources to accomplish tasks.
 
-Employees value small gestures. Make support systems accessible to all employees, such as mental health days in the workplace, physical fitness promotion at work, supervisor check-ins, and more personal and flexible approaches to prevent and promote mental well-being at work. Thus, it may ultimately motivate employees' work productivity and creativity. Improving employee mental wellbeing at work for everyone's benefit.
+As Servant Leaders it is our duty and privilege to make support systems accessible to all employees, such as mental health days in the workplace, physical fitness promotion at work, supervisor check-ins, and more personal and flexible approaches to prevent harm and promote mental well-being at work. This typically results in motivating employees’ work productivity and creativity. Improving employee mental wellbeing at work is for everyone’s benefit.
 
 ## References {.unnumbered}
 
--   Bridger, E. (2018) (Chapter 8) - Employee engagement: A practical introduction.
--   Liu, K., & Ge, Y. (2020). How psychological safety influences employee creativity in China: Work engagement as a mediator. Social Behavior and Personality: An International Journal, 48(8), e9211. [https://www.ingentaconnect.com/content/sbp/sbp/2020/00000048/00000008/art00001;jsessionid=3hbicubfpq6vp.x-ic-live-02](https://www.ingentaconnect.com/content/sbp/sbp/2020/00000048/00000008/art00001;jsessionid=3hbicubfpq6vp.x-ic-live-02){target="_blank"}.
--   Pas, L.W., Boot, C., van der Beek, A., Proper, K. (2016). The prevalence of implementation of mental health measures in companies and its association with sickness absence. Journal of Public Health, 132, 79-85. [https://www.sciencedirect.com/science/article/abs/pii/S0033350615004874?via%3Dihub](https://www.sciencedirect.com/science/article/abs/pii/S0033350615004874?via%3Dihub){target="_blank"}.
--   Peters, J. (2019). Employee Engagement: Creating High Positive Energy at Work (eBook).
+Bridger, E. (2022). *Employee engagement: A practical introduction* (3rd ed.). Kogan Page Limited.
+
+Liu, K., & Ge, Y. (2020). How psychological safety influences employee creativity in China: Work engagement as a mediator. *Social Behavior and Personality: An International Journal*, 48(8), e9211. [https://www.ingentaconnect.com/content/sbp/sbp/2020/00000048/00000008/art00001;jsessionid=3hbicubfpq6vp.x-ic-live-02](https://www.ingentaconnect.com/content/sbp/sbp/2020/00000048/00000008/art00001;jsessionid=3hbicubfpq6vp.x-ic-live-02){target="_blank"}.
+
+Pas, L.W., Boot, C., van der Beek, A., Proper, K. (2016). The prevalence of implementation of mental health measures in companies and its association with sickness absence. *Journal of Public Health*, 132, 79-85. [https://www.sciencedirect.com/science/article/abs/pii/S0033350615004874?via%3Dihub](https://www.sciencedirect.com/science/article/abs/pii/S0033350615004874?via%3Dihub){target="_blank"}.
+
+Peters, J. (2019). *Employee engagement: Creating high positive energy at work.* (eBook).
