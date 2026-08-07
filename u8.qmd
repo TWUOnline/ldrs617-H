@@ -251,6 +251,10 @@ From Liu & Ge’s (2020) article, use the following model to guide your reading.
 
 To begin this learning activity, watch the following video *3 secrets of resilient people by Lucy Hone* (15 minutes)
 
+::: video-container
+{{< video https://www.youtube-nocookie.com/embed/9-5SMpg7Q0k >}}
+:::
+
 After watching the video, reflect on the following questions.
 
 <iframe src="https://create.twu.ca/h5p/wp-admin/admin-ajax.php?action=h5p_embed&id=372" width="1067" height="866" frameborder="0" allowfullscreen="allowfullscreen" title="617 Reflect 8.4"></iframe><script src="https://create.twu.ca/h5p/wp-content/plugins/h5p/h5p-php-library/js/h5p-resizer.js" charset="UTF-8"></script>
