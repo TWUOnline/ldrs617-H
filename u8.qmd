@@ -24,7 +24,7 @@ When you have completed this unit, you will be able to:
 - Consider the critical roles that leadership, Human Resources, and immediate supervisors play in creating high employee loyalty.
 - Learn how to develop critical thinking skills and how to apply best practices to employee engagement and stewardship from the perspective of an operational leader.
 
-Required Texts and Materials
+### Required Texts and Materials {.unnumbered}
 
 Here are the resources you will need to complete this unit.
 
@@ -105,7 +105,11 @@ Sources of information for hazard and risk assessment for the psychosocial work 
 - employee surveys such as perception surveys, employee engagement surveys, etc.
 - data regarding the nature of health benefit claims and EAP usage if available
 
+::: {.note icon="true"}
+
 *Note:* Because psychosocial hazards are non-physical, they generally cannot be seen during inspections or audits. It is necessary to ask employees about the stressors they experience at work. This process must be confidential and anonymous whenever possible.
+
+:::
 
 #### What else can employers do? {.unnumbered}
 
@@ -136,23 +140,31 @@ Additionally, employers can:
 
 ### Activity: Questions to Consider
 
+::: {.learning-activity}
+
 After completing the readings above, reflect on the following statement and question:
 
 <iframe src="https://create.twu.ca/h5p/wp-admin/admin-ajax.php?action=h5p_embed&id=376" width="1067" height="604" frameborder="0" allowfullscreen="allowfullscreen" title="617 Reflect 8.1"></iframe><script src="https://create.twu.ca/h5p/wp-content/plugins/h5p/h5p-php-library/js/h5p-resizer.js" charset="UTF-8"></script>
+
+:::
 
 ## Guarding Minds at Work
 
 In order to create a safe work environment, it is crucial to evaluate psychological health and safety. In addition to providing a report that identifies areas for improvement and suggests a process for action planning, *Guarding Minds at Work* is used for reviewing leadership processes through surveys and stress scans. The information provided in the resources below can serve as a tool for evaluating the progress an organization is making in nurturing a healthy workplace environment.
 
-To ensure that employees’ mental health is protected, *Guarding Minds at Work* promotes civility and respect in the workplace. In an effort to ensure employee safety, employers are required to foster psychologically safe workplaces. Employers wishing to meet these new standards must implement policies and programs that comply with these new legal standards.
+To ensure that employees’ mental health is protected, *Guarding Minds @ Work* promotes civility and respect in the workplace. In an effort to ensure employee safety, employers are required to foster psychologically safe workplaces. Employers wishing to meet these new standards must implement policies and programs that comply with these new legal standards.
 
 Find out more details about this resource at [https://www.guardingmindsatwork.ca/](https://www.guardingmindsatwork.ca/){target="_blank"} and [https://www.guardingmindsatwork.ca/about/about-psychosocial-factor](https://www.guardingmindsatwork.ca/about/about-psychosocial-factors){target="_blank"}.
 
 ### Activity: Reflect on mental health
 
+::: {.learning-activity}
+
 After exploring the information on *Guarding Minds @ work* website, respond to the following questions:
 
 <iframe src="https://create.twu.ca/h5p/wp-admin/admin-ajax.php?action=h5p_embed&id=364" width="1067" height="1111" frameborder="0" allowfullscreen="allowfullscreen" title="617 Reflect 8.2."></iframe><script src="https://create.twu.ca/h5p/wp-content/plugins/h5p/h5p-php-library/js/h5p-resizer.js" charset="UTF-8"></script>
+
+:::
 
 ## Mental Wellness and Resilience at Work
 
@@ -189,6 +201,8 @@ Becoming more resilient takes time and practice. In most organizations, there ar
 
 ### Activity: Reflect and Respond - Prevention of high workload
 
+::: {.learning-activity}
+
 Read the following articles:
 
 - Pas et al. (2016). [*The prevalence of implementation of mental health measures in companies and its association with sickness absence.*](https://twuonline.github.io/ldrs617-H/assets/u8/Pas-Mental_Health_and_EE.pdf){target="_blank"} Journal of Public Health, 132, 79-85.
@@ -196,7 +210,7 @@ Read the following articles:
 
 From the Pas, et al. article, use the following Table 2 to guide your reading. It shows for each sector the prevalence of implemented mental health measures (‘continuous or often’) aimed at the prevention of high workload and at the promotion of work engagement (p. 82).
 
-Table. Prevalence of Implemented Mental Health Measures (‘continuous or often’)
+::: {#fig-table_u8}
 
 | **Activities** | **Workload Total (n)** | **Workload Continuous or Often % (n)** | **Work Engagement Total (n)** | **Work Engagement Continuous or Often % (n)** |
 |-----------------|----------|---------------|-------------|------------------|
@@ -213,21 +227,35 @@ Table. Prevalence of Implemented Mental Health Measures (‘continuous or often�
 | Construction | 295 | 18.0 (53) | 282 | 16.3 (46) |
 | Total (n) | 3022 | 993 | 2864 | 621 |
 
+Prevalence of Implemented Mental Health Measures (‘continuous or often’)
+
+:::
+
 *Data were weighted to ensure a representative picture of the companies across sectors and company size.*
 
+::: text-source
+
 *Source:* Pas et al. (2016).
+
+:::
 
 From Liu & Ge’s (2020) article, use the following model to guide your reading. The three variables in the analysis are: Psychological Safety (PS); Work Engagement (WE); Employee Creativity (p. 4).
 
 **What is the relationship between PS, WE, and EC? What are some key take away points from this article?**
 
+:::
+
 ### Activity: Watch and Respond - Secrets of resilient people
+
+::: {.learning-activity}
 
 To begin this learning activity, watch the following video *3 secrets of resilient people by Lucy Hone* (15 minutes)
 
 After watching the video, reflect on the following questions.
 
 <iframe src="https://create.twu.ca/h5p/wp-admin/admin-ajax.php?action=h5p_embed&id=372" width="1067" height="866" frameborder="0" allowfullscreen="allowfullscreen" title="617 Reflect 8.4"></iframe><script src="https://create.twu.ca/h5p/wp-content/plugins/h5p/h5p-php-library/js/h5p-resizer.js" charset="UTF-8"></script>
+
+:::
 
 ## Summary {.unnumbered}
 

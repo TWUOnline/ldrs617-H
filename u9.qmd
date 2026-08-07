@@ -24,7 +24,7 @@ When you have completed this unit, you will be able to:
 - Investigate the critical roles of the leadership group and immediate supervisors towards creating high employee loyalty.
 - Develop critical thinking skills and best practices application in relation to employee engagement and stewardship from the operational leader’s point of view.
 
-Required Texts and Materials
+### Required Texts and Materials {.unnumbered}
 
 Here are the resources you will need to complete this unit.
 
@@ -35,6 +35,7 @@ Other online resources will be provided in the unit. Refer to the References sec
 
 ## Definition of Diversity, Equity, Inclusion
 
+![](assets/u9/diversity.JPG)
 *Image from [PeopleInsight](https://hireroad.com/platform){target="_blank"}.*
 
 Today, it is challenging to find an organization that does not discuss Diversity, Equity, and Inclusion (DEI). Focusing on DEI is important for organizations looking to create workplaces that reflect the world in which we live. Furthermore, investing in diversity, equity, and inclusion can also be associated with increased profits and organizational performance.
@@ -79,9 +80,13 @@ All of this points to an imperative to strive for belonging in the workplace. Es
 
 ### Activity: Reflect on Diversity, Equity, and Inclusion
 
+::: {.learning-activity}
+
 In this learning activity, reflect on the following questions.
 
 <iframe src="https://create.twu.ca/h5p/wp-admin/admin-ajax.php?action=h5p_embed&id=373" width="1067" height="877" frameborder="0" allowfullscreen="allowfullscreen" title="617 Questions to consider 9.1"></iframe><script src="https://create.twu.ca/h5p/wp-content/plugins/h5p/h5p-php-library/js/h5p-resizer.js" charset="UTF-8"></script>
+
+:::
 
 ## The Benefit of Diversity, Equity, Inclusion and Employee Engagement
 
@@ -134,9 +139,13 @@ The following areas are typically reduced in an organization where meaningful DE
 
 ### Activity: Reflect on implementing DEI
 
+::: {.learning-activity}
+
 In this learning activity, reflect on the following questions.
 
 <iframe src="https://create.twu.ca/h5p/wp-admin/admin-ajax.php?action=h5p_embed&id=374" width="1067" height="952" frameborder="0" allowfullscreen="allowfullscreen" title="617 Questions to consider 9.2"></iframe><script src="https://create.twu.ca/h5p/wp-content/plugins/h5p/h5p-php-library/js/h5p-resizer.js" charset="UTF-8"></script>
+
+:::
 
 ## How to Implement Diversity and Inclusion at Work?
 
@@ -150,11 +159,19 @@ In order to determine one of the routes to implementing these concepts in the wo
 
 ### Activity: Reading - The Role of Diversity Practices and Inclusion in Promoting Trust and Employee Engagement
 
+::: {.learning-activity}
+
 Read the assigned article [Downey et al. (2014)](https://openurl-ebsco-com.twu.idm.oclc.org/c/bljv25/openurl?sid=ebsco:plink&id=ebsco:a9h:100352243&crl=f&prompt=none){target="_blank"} on "The role of diversity practices and inclusion in promoting trust and employee engagement."
 
 Please use the following framework to review this article (p.41).
 
+![](assets/u9/diversity.gif)
+
+:::
+
 ### Activity: Reading - How Co-creation Increases Employee Corporate Social Responsibility and Organizational Engagement: The Moderating Role of Self-Construal
+
+::: {.learning-activity}
 
 Read the assigned article by ["Simpson et al."](https://onlinelibrary-wiley-com.twu.idm.oclc.org/doi/full/10.1111/jasp.12273){target="_blank"} on "How co-creation increases employee corporate social responsibility and organizational engagement: The moderating role of self-construal".
 
@@ -162,21 +179,25 @@ Please use the following theoretical model to review this article (p. 332).
 
 <iframe src="https://create.twu.ca/h5p/wp-admin/admin-ajax.php?action=h5p_embed&id=375" width="1067" height="1204" frameborder="0" allowfullscreen="allowfullscreen" title="617 Reflect 9.5"></iframe><script src="https://create.twu.ca/h5p/wp-content/plugins/h5p/h5p-php-library/js/h5p-resizer.js" charset="UTF-8"></script>
 
+:::
+
 ### Activity: Watch and Reflect - Colour Blind or Colour Brave
 
+::: {.learning-activity}
+
 To begin this learning activity, watch the following video *Color blind or color brave? by Mellody Hobson* (14 minutes)
+<div class="video-container">
 
-[Watch video](https://www.youtube.com/watch?v=oKtALHe3Y9Q&source_ve_path=NzY3NTg&embeds_referring_euri=https%3A%2F%2Flearn.twu.ca%2F){target="_blank"}
+{{< video https://www.youtube-nocookie.com/embed/oKtALHe3Y9Q >}}
 
-::: {.prote}
+</div>
 
-Bleep bloop: I couldn't find the above video.
-
-:::
 
 After watching the video, reflect on the following questions.
 
-##
+<iframe src="https://create.twu.ca/h5p/wp-admin/admin-ajax.php?action=h5p_embed&id=375" width="928" height="1195" frameborder="0" allowfullscreen="allowfullscreen" title="617 Reflect 9.5"></iframe><script src="https://create.twu.ca/h5p/wp-content/plugins/h5p/h5p-php-library/js/h5p-resizer.js" charset="UTF-8"></script>
+
+:::
 
 ## The REAL framework
 

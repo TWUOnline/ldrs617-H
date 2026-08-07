@@ -23,7 +23,7 @@ When you have completed this unit, you will be able to:
 - Examine ways to better manage crises.
 - Understand what type of "giver/taker" you are as an employee so to better understand what motivates you.
 
-Required Texts and Materials
+# Required Texts and Materials {.unnumbered}
 
 Here are the resources you will need to complete this unit.
 
@@ -33,8 +33,6 @@ Here are the resources you will need to complete this unit.
 Other online resources will be provided in the unit. Refer to the References section at the end of the unit for the full list.
 
 ## Framework for Crisis Intervention Management
-
-####
 
 #### Definition and Types of Crises {.unnumbered}
 
@@ -51,8 +49,6 @@ A crisis situation involves a sequence of events that leads individuals from equ
 3. The Precipitating Factor: The precipitating factor is the event that converts a vulnerable state into a crisis state. In some situations, the hazardous event and precipitating factor are identical; in other situations, the precipitating factor follows the hazardous event (i.e., the precipitating factor acts as the "last straw"). The precipitating factor may produce a variety of responses including, for example, a suicide attempt or, more constructively, a desire to seek help.
 4. Active Crisis State: The active crisis state is characterized by disequilibrium and normally involves the following: physical and psychological agitation (e.g., disturbed appetite and/or sleep, impaired concentration and problem-solving ability, anxiety, or depression), preoccupation with the events that led to the crisis, and, finally, a gradual return to a state of equilibrium. The individual ordinarily recognizes during the active crisis stage that their usual coping mechanisms are inadequate and, thus, is usually highly motivated to seek and accept outside help.
 5. Reintegration: Successful reintegration (restoration of equilibrium) is dependent on many factors including the individual’s ability to objectively evaluate the crisis situation and to develop and utilize effective coping strategies.
-
-####
 
 #### Crisis Management in Healthcare and Employee Engagement – Adapting to COVID-19 {.unnumbered}
 
@@ -89,9 +85,11 @@ The framework is a useful reference for crisis management in any healthcare orga
 
 ### Activity: Reflect on Crisis Management
 
+::: {.learning-activity}
+
 <iframe src="https://create.twu.ca/h5p/wp-admin/admin-ajax.php?action=h5p_embed&id=359" width="745" height="679" frameborder="0" allowfullscreen="allowfullscreen" title="617 Reflect 7.1"></iframe><script src="https://create.twu.ca/h5p/wp-content/plugins/h5p/h5p-php-library/js/h5p-resizer.js" charset="UTF-8"></script>
 
-##
+:::
 
 ## Mindfulness-based Interventions for Better Employee Engagement and Stewardship
 
@@ -99,15 +97,27 @@ In 2020, a National Mental Health Strategy was implemented in Mexico to identify
 
 ### Activity: Read and Reflect on post-traumatic stress symptoms in health workers
 
+::: {.learning-activity}
+
 <iframe src="https://create.twu.ca/h5p/wp-admin/admin-ajax.php?action=h5p_embed&id=361" width="745" height="838" frameborder="0" allowfullscreen="allowfullscreen" title="617 Reflect 7.2"></iframe><script src="https://create.twu.ca/h5p/wp-content/plugins/h5p/h5p-php-library/js/h5p-resizer.js" charset="UTF-8"></script>
+
+:::
 
 ### Activity: Read and Reflect on burn-out and worker engagement
 
+::: {.learning-activity}
+
 <iframe src="https://create.twu.ca/h5p/wp-admin/admin-ajax.php?action=h5p_embed&id=362" width="745" height="913" frameborder="0" allowfullscreen="allowfullscreen" title="617 Reflect 7.3"></iframe><script src="https://create.twu.ca/h5p/wp-content/plugins/h5p/h5p-php-library/js/h5p-resizer.js" charset="UTF-8"></script>
+
+:::
 
 ### Activity: Watch and Reflect – Ted Talk: Are You a Giver or Taker?
 
+::: {.learning-activity}
+
 <iframe src="https://create.twu.ca/h5p/wp-admin/admin-ajax.php?action=h5p_embed&id=363" width="745" height="1134" frameborder="0" allowfullscreen="allowfullscreen" title="617 Reflect 7.4"></iframe><script src="https://create.twu.ca/h5p/wp-content/plugins/h5p/h5p-php-library/js/h5p-resizer.js" charset="UTF-8"></script>
+
+:::
 
 ## Summary {.unnumbered}
 

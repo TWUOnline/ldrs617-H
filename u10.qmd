@@ -21,7 +21,7 @@ When you have completed this unit, you will be able to:
 - Investigate the critical roles of the leadership group, the Human Resources Department, and immediate supervisors towards creating high employee loyalty.
 - Develop critical thinking skills and best practices application in relation to employee engagement and stewardship from the operational leader’s point of view.
 
-Required Texts and Materials
+### Required Texts and Materials {.unnumbered}
 
 Here are the resources you will need to complete this unit.
 
@@ -50,11 +50,17 @@ The reading for this week published by *Deloitte Insights* (2021) will provide m
 
 ### Activity: Read about Tech Trends
 
+::: {.learning-activity}
+
 Please read the assigned article by Brodzik, et al. on ["Tech Trends 2021"](https://www2.deloitte.com/content/dam/insights/articles/6730_TT-Landing-page/DI_2021-Tech-Trends.pdf){target="_blank"} published by *Deloitte Insight*"
 
 Please use the framework on page 2 to assist your reading of the report. You will also find an executive summary on pages 6-9.
 
+:::
+
 ### Activity: Reflect and Respond
+
+::: {.learning-activity}
 
 To begin this learning activity, make sure you have completed the reading assigned above.
 
@@ -63,6 +69,8 @@ Assume that you are the leader of your organization and respond to the following
 *Reading the article above and completing these questions will likely aid your thinking for your final assignment.*
 
 <iframe src="https://create.twu.ca/h5p/wp-admin/admin-ajax.php?action=h5p_embed&id=377" width="1067" height="952" frameborder="0" allowfullscreen="allowfullscreen" title="617 Questions to consider 10.2"></iframe><script src="https://create.twu.ca/h5p/wp-content/plugins/h5p/h5p-php-library/js/h5p-resizer.js" charset="UTF-8"></script>
+
+:::
 
 ## Summary {.unnumbered}
 
