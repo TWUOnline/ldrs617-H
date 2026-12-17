@@ -205,8 +205,8 @@ Becoming more resilient takes time and practice. In most organizations, there ar
 
 Read the following articles:
 
-- Pas et al. (2016). [*The prevalence of implementation of mental health measures in companies and its association with sickness absence.*](assets/u8/Pas-Mental_Health_and_EE.pdf){target="_blank"} Journal of Public Health, 132, 79-85.
-- Liu, K., & Ge, Y. (2020). [*How psychological safety influences employee creativity in China: Work engagement as a mediator.*](assets/u8/Liu-Psychological_Safety_Creativity.pdf){target="_blank"} Social Behavior and Personality: An International Journal, 48(8), e9211.
+- Pas et al. (2016). [The prevalence of implementation of mental health measures in companies and its association with sickness absence.](assets/u8/Pas-Mental_Health_and_EE.pdf){target="_blank"} *Journal of Public Health*, 132, 79-85.
+- Liu, K., & Ge, Y. (2020). [*How psychological safety influences employee creativity in China: Work engagement as a mediator.*](assets/u8/Liu-Psychological_Safety_Creativity.pdf){target="_blank"} *Social Behavior and Personality: An International Journal*, 48(8), e9211.
 
 From the Pas, et al. article, use the following Table 2 to guide your reading. It shows for each sector the prevalence of implemented mental health measures (‘continuous or often’) aimed at the prevention of high workload and at the promotion of work engagement (p. 82).
 
